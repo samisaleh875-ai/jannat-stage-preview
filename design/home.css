@@ -584,15 +584,16 @@ html[data-jn-ds] .jn-card{
   width:calc(100% - 2 * var(--jn-pad));max-width:var(--jn-wrap);
   margin:var(--jn-s6) auto 0;
   min-height:clamp(320px,35vw,480px);
-  background:#061225;border:2px solid var(--gold);border-radius:var(--jn-r3);
-  box-shadow:var(--jn-shadow);
+  background:linear-gradient(160deg,#0b2440 0%,#061225 55%,#040d1a 100%);
+  border:2px solid var(--gold);border-radius:var(--jn-r3);
+  box-shadow:inset 0 0 0 1px rgba(226,193,118,.35),inset 0 0 60px rgba(4,13,26,.85),var(--jn-shadow);
 }
 html[data-jn-ds] .jn-card-art{
-  position:absolute;top:0;right:0;bottom:0;width:50%;
+  position:absolute;top:0;right:0;bottom:0;width:38%;
   background-color:#061225;
-  background-image:linear-gradient(to right,#061225 0%,rgba(6,18,37,.96) 14%,rgba(6,18,37,0) 52%),url('../brand/jannat-live/scene.jpg');
+  background-image:linear-gradient(to right,#061225 0%,rgba(6,18,37,.94) 16%,rgba(6,18,37,0) 56%),url('../brand/jannat-live/card-art.jpg');
   background-repeat:no-repeat,no-repeat;
-  background-position:left top,right top;
+  background-position:left top,right center;
   background-size:100% 100%,cover;
 }
 html[data-jn-ds] .jn-card-body{
@@ -618,26 +619,416 @@ html[data-jn-ds] .jn-card-nav{
 html[data-jn-ds] .jn-card-nav a{
   display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;
   min-height:calc(var(--jn-tap) + 8px);padding:11px 4px;
-  background:#122c4c;border:1px solid rgba(224,183,116,.42);border-radius:12px;
-  color:#f4dcaa;text-decoration:none;font-weight:600;line-height:1.2;
+  background:linear-gradient(180deg,#16405f 0%,#0d2a45 55%,#0a2036 100%);
+  border:1px solid #2f76a8;border-radius:12px;
+  box-shadow:inset 0 1px 0 rgba(140,200,240,.25),0 4px 10px rgba(0,0,0,.35);
+  color:#f4dcaa;text-decoration:none;font-weight:700;line-height:1.2;
   font-size:clamp(13px,1.05vw,16px);
 }
 html[data-jn-ds] .jn-card-nav a:hover,html[data-jn-ds] .jn-card-nav a:focus-visible{
-  background:#17375e;border-color:var(--gold);
+  background:linear-gradient(180deg,#1d5079 0%,#123552 60%,#0c2740 100%);border-color:#e9c98a;
 }
 html[data-jn-ds] .jn-card-nav svg{width:26px;height:26px;color:#e9c98a;flex:0 0 auto;display:block}
 @media (max-width:760px){
   html[data-jn-ds] .jn-card{display:block;min-height:0}
   html[data-jn-ds] .jn-card-art{position:relative;width:100%;height:42vw;min-height:150px;max-height:230px;
     background-image:linear-gradient(to top,#061225 0%,rgba(6,18,37,0) 42%),url('../brand/jannat-live/scene.jpg');
-    background-position:center bottom,right top;background-size:100% 100%,cover}
+    background-position:center bottom,right center;background-size:100% 100%,cover}
   html[data-jn-ds] .jn-card-body{width:auto;flex:none;padding:var(--jn-s5) var(--jn-s4) var(--jn-s6)}
   html[data-jn-ds] .jn-card-logo{width:52px;height:52px}
   html[data-jn-ds] .jn-card-nav{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none;gap:var(--jn-s3)}
 }
 
-/* معاينة: على الموبايل الصغير صورة كارت الموقع مكرّرة مع الجامع الكبير — تتشال */
-@media (max-width:600px){
-  html[data-jn-ds] .jn-card-art{display:none!important}
-  html[data-jn-ds] .jn-card{background:#061225!important;border-color:var(--gold)}
+/* ---------- ٢٤ ديسمبر: هيدر الموبايل — مفيش قص ومفيش تمرير ---------- */
+@media (max-width:650px){
+  html[data-jn-ds] .tools{overflow:visible!important;flex-wrap:wrap!important;justify-content:center!important;gap:4px!important;padding:0!important;width:100%!important}
+  html[data-jn-ds] .tools a,html[data-jn-ds] .tools button{width:42px!important;height:42px!important;flex:0 0 42px!important}
+  html[data-jn-ds] .tools .aa{width:46px!important;flex:0 0 46px!important}
+  html[data-jn-ds] .tools svg{width:20px!important;height:20px!important}
+  html[data-jn-ds] .navwrap{padding:0!important}
+  html[data-jn-ds] .nav{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:4px!important;
+    width:100%!important;overflow:visible!important;padding:0 8px!important;box-sizing:border-box!important}
+  html[data-jn-ds] .nav a{min-width:0!important;overflow:hidden;justify-content:center!important;gap:4px!important;
+    padding:8px 2px!important;font-size:13px!important;white-space:nowrap}
+  html[data-jn-ds] .nav a svg{width:15px!important;height:15px!important}
 }
+@media (max-width:380px){
+  html[data-jn-ds] .nav a{font-size:12px!important;padding:7px 0!important}
+  html[data-jn-ds] .nav a svg{width:13px!important;height:13px!important}
+}
+
+/* ---------- ٢٤ ديسمبر: الهيرو المركّب زي صورة سامي ---------- */
+html[data-jn-ds] .jn-hero{
+  position:relative;
+  background:#061225 url('../brand/jannat-live/scene.jpg') center top/cover no-repeat;
+  min-height:min(52vh,470px);
+  padding:0;
+  overflow:hidden;
+}
+html[data-jn-ds] .jn-hero > .jn-mosque{display:none!important}
+html[data-jn-ds] .jn-hero-in{
+  display:flex;flex-direction:row-reverse;justify-content:space-between;align-items:flex-start;
+  gap:var(--jn-s5);max-width:var(--jn-wrap);margin:0 auto;padding:var(--jn-s5) var(--jn-pad) var(--jn-s6);
+}
+html[data-jn-ds] .jn-htime{
+  flex:0 0 auto;width:min(330px,46%);background:rgba(6,18,37,.86);
+  border:1px solid rgba(226,193,118,.55);border-radius:var(--jn-r3);
+  box-shadow:0 18px 40px rgba(0,0,0,.35);
+  padding:var(--jn-s4) var(--jn-s4) var(--jn-s5);color:#eaf2fb;
+}
+html[data-jn-ds] .jn-ht-city,html[data-jn-ds] .jn-ht-lbl,html[data-jn-ds] .jn-ht-rem{
+  display:flex;align-items:center;gap:8px;font-size:15px;color:#cfe0f2}
+html[data-jn-ds] .jn-ht-city svg,html[data-jn-ds] .jn-ht-lbl svg,html[data-jn-ds] .jn-ht-rem svg{width:18px;height:18px;color:#e2c176;flex:0 0 auto}
+html[data-jn-ds] .jn-ht-city{font-weight:700;color:#fff;font-size:17px;padding-bottom:var(--jn-s3);border-bottom:1px solid rgba(226,193,118,.35);margin-bottom:var(--jn-s3)}
+html[data-jn-ds] .jn-ht-lbl{margin-bottom:10px}
+html[data-jn-ds] .jn-ht-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:10px}
+html[data-jn-ds] .jn-ht-row b{font-family:'AmiriJQ',serif;font-size:clamp(24px,2.4vw,34px);color:#f3e3bd;line-height:1.1}
+html[data-jn-ds] .jn-ht-row span{font-size:clamp(20px,2vw,28px);font-weight:700;color:#fff}
+html[data-jn-ds] .jn-ht-rem b{font-size:20px;color:#fff}
+html[data-jn-ds] .jn-hwelcome{flex:1 1 auto;max-width:640px;text-align:start;color:#f2f7fd;padding-top:var(--jn-s5)}
+html[data-jn-ds] .jn-hwelcome h2{margin:0 0 var(--jn-s3);font-size:clamp(28px,3.4vw,46px);line-height:1.25;font-weight:700;color:#fff}
+html[data-jn-ds] .jn-hwelcome h2 span{display:block;font-family:'AmiriJQ',serif;font-size:clamp(34px,4.4vw,58px);
+  background:linear-gradient(180deg,#fff3cf,#e9c98a 55%,#c79a45);-webkit-background-clip:text;background-clip:text;color:transparent}
+html[data-jn-ds] .jn-hwelcome p{margin:0 0 var(--jn-s4);font-size:clamp(15px,1.35vw,18px);line-height:1.9;color:#e6eefa}
+html[data-jn-ds] .jn-hbtn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  min-height:var(--jn-tap);padding:12px 26px;border-radius:var(--jn-r2);
+  background:linear-gradient(180deg,#f6e3b6,#dcb469 55%,#c39a44);color:#231903!important;
+  font-weight:700;font-size:17px;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+html[data-jn-ds] .jn-hbtn svg{width:24px;height:24px;color:#231903}
+html[data-jn-ds] .jn-hbtn:hover{filter:brightness(1.05)}
+
+@media (max-width:760px){
+  html[data-jn-ds] .jn-hero{min-height:0;background:#061225;padding:0}
+  html[data-jn-ds] .jn-hero > .jn-mosque{display:block!important;height:42vh;min-height:260px;
+    background:url('../brand/jannat-live/scene.jpg') center top/cover no-repeat}
+  html[data-jn-ds] .jn-hero-in{display:block;padding:var(--jn-s4) var(--jn-pad) var(--jn-s5)}
+  html[data-jn-ds] .jn-htime{width:auto;max-width:none;margin-bottom:var(--jn-s5)}
+  html[data-jn-ds] .jn-hwelcome{padding-top:0;max-width:none}
+  html[data-jn-ds] .jn-hbtn{width:100%}
+}
+
+/* ---------- ٢٤ ديسمبر: هيدر صف واحد زي صورة سامي (الشعار نص، التنقل يمين، الأدوات شمال) ---------- */
+@media (min-width:900px){
+  html[data-jn-ds] .topbar .topline{
+    display:grid!important;grid-template-columns:1fr auto 1fr!important;align-items:center!important;
+    gap:var(--jn-s4)!important;flex-wrap:nowrap!important;
+  }
+  html[data-jn-ds] .topbar .brand{grid-column:2!important;justify-self:center!important;width:auto!important;order:0!important}
+  html[data-jn-ds] .topbar .navwrap{grid-column:1!important;justify-self:end!important;width:auto!important;padding:0!important;background:none!important;border:0!important}
+  html[data-jn-ds] .topbar .navwrap .wrap{padding:0!important;display:block!important}
+  html[data-jn-ds] .topbar .nav{justify-content:flex-end!important}
+  html[data-jn-ds] .topbar .tools{grid-column:3!important;justify-self:start!important;justify-content:flex-start!important}
+}
+@media (min-width:900px){
+  html[data-jn-ds] .topbar .topline > .brand,
+  html[data-jn-ds] .topbar .topline > .navwrap,
+  html[data-jn-ds] .topbar .topline > .tools{grid-row:1!important}
+}
+@media (max-width:899px){
+  html[data-jn-ds] .topbar .topline > .navwrap{order:3!important;width:100%!important}
+}
+@media (min-width:1181px){ html[data-jn-ds] nav.tiles{grid-template-columns:repeat(7,minmax(0,1fr))!important;gap:var(--jn-s4)!important} }
+
+/* ---------- ٢٤ ديسمبر: الـ١٤ كارت بنفس ستايل صورة سامي (كحلي + أيقونة ذهبية، من غير صور) ---------- */
+html[data-jn-ds] nav.tiles{grid-auto-rows:1fr!important}
+html[data-jn-ds] .tile.jn-t{
+  display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:10px;
+  aspect-ratio:auto!important;height:158px!important;min-height:0!important;
+  padding:var(--jn-s3) 8px!important;text-align:center;
+  background:linear-gradient(180deg,rgba(12,32,58,.96),rgba(7,20,36,.98))!important;
+  border:1px solid rgba(226,193,118,.5)!important;border-radius:var(--jn-r3)!important;
+  box-shadow:0 10px 22px rgba(0,0,0,.18)!important;overflow:hidden!important}
+html[data-jn-ds] .tile.jn-t:hover,html[data-jn-ds] .tile.jn-t:focus-visible{
+  border-color:var(--gold)!important;transform:translateY(-2px)}
+html[data-jn-ds] .tile.jn-t .jn-ti{width:44px!important;height:44px!important;color:#e9c98a!important;flex:0 0 auto;display:block}
+html[data-jn-ds] .tile.jn-t .jn-tl{
+  display:block!important;font-size:15.5px!important;line-height:1.45!important;font-weight:700!important;
+  color:#eef4fb!important;background:none!important;position:static!important;
+  padding:0!important;margin:0!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important}
+@media (max-width:760px){
+  html[data-jn-ds] .tile.jn-t{height:132px!important;padding:var(--jn-s2) 6px!important;gap:8px}
+  html[data-jn-ds] .tile.jn-t .jn-ti{width:34px!important;height:34px!important}
+  html[data-jn-ds] .tile.jn-t .jn-tl{font-size:14px!important}
+}
+
+/* ---------- ٢٤ ديسمبر: رجوع لواجهة سامي المرجعية (design.jpg) ---------- */
+html[data-jn-ds] .jn-ht-count{
+  display:block;margin-top:6px;font-size:clamp(26px,2.6vw,34px);font-weight:800;
+  color:#fff;letter-spacing:1px;font-variant-numeric:tabular-nums;line-height:1.15}
+html[data-jn-ds] .jn-ht-rem span{font-size:16px;color:#cfe0f2}
+html[data-jn-ds] .jn-ht-rem b{font-size:18px;color:#fff;font-weight:800}
+/* الأقسام: ٧ في الصف على الديسكتوب زي الصورة */
+@media (min-width:1181px){ html[data-jn-ds] .tiles{grid-template-columns:repeat(7,minmax(0,1fr))!important} }
+@media (min-width:900px) and (max-width:1180px){ html[data-jn-ds] .tiles{grid-template-columns:repeat(5,minmax(0,1fr))!important} }
+@media (min-width:561px) and (max-width:899px){ html[data-jn-ds] .tiles{grid-template-columns:repeat(4,minmax(0,1fr))!important} }
+@media (max-width:560px){ html[data-jn-ds] .tiles{grid-template-columns:repeat(2,minmax(0,1fr))!important} }
+
+/* ---------- ٢٤ ديسمبر: هيدر زي المرجع — شعار في النص، عنوان فوقه أيقونة وتحت العنوان السطر الفرعي ---------- */
+@media (min-width:900px){
+  html[data-jn-ds] .topbar .brand{display:flex!important;flex-direction:column!important;align-items:center!important;
+    justify-content:center!important;text-align:center!important;min-width:0!important;padding:0 8px!important}
+  html[data-jn-ds] .topbar .brand .mark{display:flex!important;flex-direction:column!important;align-items:center!important;gap:0!important;line-height:0!important}
+  html[data-jn-ds] .topbar .brand .mark svg{width:32px!important;height:32px!important;margin:0 0 3px!important}
+  html[data-jn-ds] .topbar .brand h1{font-size:clamp(22px,2vw,30px)!important;line-height:1.2!important;margin:0!important;white-space:nowrap!important}
+  html[data-jn-ds] .topbar .brand .sub{display:flex!important;align-items:center!important;justify-content:center!important;
+    margin-top:3px!important;font-size:12.5px!important;white-space:nowrap!important}
+  html[data-jn-ds] .topbar .brand .arch{display:block!important;width:212px!important;height:56px!important;top:0!important}
+}
+@media (max-width:899px){
+  html[data-jn-ds] .topbar .brand .arch{display:none!important}
+}
+/* أيقونات الأقسام أكبر شوية زي المرجع */
+html[data-jn-ds] .tile.jn-t .jn-ti{width:48px!important;height:48px!important}
+html[data-jn-ds] .tile.jn-t{height:150px!important;justify-content:center!important;gap:12px!important}
+
+/* ---------- ٢٤ ديسمبر: تباين الأرقام على الخلفية الغامقة ---------- */
+html[data-jn-ds] .stats .n{color:#ffffff!important}
+html[data-jn-ds] .jn-clock-v{color:#ffffff!important}
+html[data-jn-ds] .stats .t{color:#dbe6f2!important}
+html[data-jn-ds] .jn-clock-d{color:#cfe0f2!important}
+
+/* ---------- ٢٤ ديسمبر: صورة الجامع تفضل في الهيرو على الموبايل كمان ---------- */
+@media (max-width:760px){
+  html[data-jn-ds] .jn-hero{background:#061225 url('../brand/jannat-live/scene.jpg') center top/cover no-repeat!important}
+  html[data-jn-ds] .jn-hero-in{padding-top:var(--jn-s5)!important}
+  html[data-jn-ds] .jn-htime{background:rgba(6,18,37,.9)!important}
+}
+
+/* ---------- ٢٤ ديسمبر: طبقة غامقة فوق صورة الجامع عشان الكلام يبان ---------- */
+html[data-jn-ds] .jn-hero::before{
+  content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(4,12,24,.18) 0%,rgba(4,12,24,.34) 45%,rgba(4,12,24,.74) 100%)}
+html[data-jn-ds] .jn-hero-in{position:relative;z-index:1}
+
+/* ---------- ٢٤ ديسمبر: الموبايل — طبقة أغمق عشان كلام الترحيب يبان فوق الصورة ---------- */
+@media (max-width:760px){
+  html[data-jn-ds] .jn-hero::before{background:linear-gradient(180deg,rgba(4,12,24,.42) 0%,rgba(4,12,24,.74) 42%,rgba(4,12,24,.94) 100%)!important}
+  html[data-jn-ds] .jn-hwelcome h2{text-shadow:0 2px 10px rgba(0,0,0,.85),0 0 22px rgba(0,0,0,.6)}
+  html[data-jn-ds] .jn-hwelcome p{color:#eaf2fb!important;text-shadow:0 1px 6px rgba(0,0,0,.9)}
+}
+
+/* ================= ٢٤ ديسمبر (تاني): ترتيب الواجهة ================= */
+html[data-jn-ds] .jn-hero{min-height:min(58vh,520px)!important}
+html[data-jn-ds] .jn-hero:after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:120px;z-index:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(6,18,37,0) 0%,rgba(6,18,37,.75) 60%,#061225 100%)}
+html[data-jn-ds] .jn-hero-in{align-items:center!important}
+html[data-jn-ds] .jn-hwelcome p{font-size:clamp(16px,1.45vw,19px)!important;line-height:1.95!important}
+html[data-jn-ds] .tile.jn-t{height:158px!important}
+html[data-jn-ds] .tile.jn-t .jn-tl{font-size:16px!important;line-height:1.5!important}
+html[data-jn-ds] .stats{align-items:center!important;gap:8px!important;padding:14px 22px!important}
+html[data-jn-ds] .stats .it{flex:1 1 0!important;justify-content:center!important;padding:0 8px!important;min-width:0!important}
+html[data-jn-ds] .stats .n{font-size:30px!important;line-height:1.15!important;white-space:nowrap!important}
+html[data-jn-ds] .stats .t{font-size:15px!important;line-height:1.45!important;white-space:nowrap!important;overflow:hidden;text-overflow:ellipsis}
+html[data-jn-ds] .stats svg{width:26px!important;height:26px!important}
+html[data-jn-ds] .jnd-wrap{align-items:stretch!important}
+html[data-jn-ds] .jnd-col{align-items:stretch!important}
+html[data-jn-ds] .jn-clock{
+  border:1px solid rgba(226,193,118,.45)!important;border-radius:20px!important;
+  padding:18px 22px!important;background:linear-gradient(180deg,rgba(10,28,51,.95),rgba(6,20,38,.95))!important}
+html[data-jn-ds] .jn-clock-hd{font-size:15px!important;color:#e8d3a0!important}
+html[data-jn-ds] .jn-clock-v{font-size:clamp(34px,3.4vw,44px)!important;line-height:1.1!important}
+html[data-jn-ds] .jn-clock-d{font-size:15px!important;margin-top:6px!important}
+html[data-jn-ds] .foot .sep{font-size:14px!important}
+html[data-jn-ds] .foot .copy,html[data-jn-ds] .foot .links a{font-size:15px!important}
+
+/* ---------- الساعة فوق بعض في النص + عمود المواقيت بنفس طول الكارت الكبير ---------- */
+html[data-jn-ds] .jn-clock{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:4px!important}
+html[data-jn-ds] .jn-clock-hd,html[data-jn-ds] .jn-clock-t,html[data-jn-ds] .jn-clock-d{width:100%!important;text-align:center!important;justify-content:center!important}
+html[data-jn-ds] .jnd-wrap{align-items:stretch!important}
+html[data-jn-ds] .jnd-col{align-self:stretch!important;height:100%!important;align-content:stretch!important;grid-template-rows:auto 1fr!important}
+
+/* ---------- الموبايل: شريط الأرقام قايمة تحت بعض بدل ما يتلخبط ---------- */
+@media (max-width:560px){
+  html[data-jn-ds] .stats{display:flex!important;flex-direction:column!important;align-items:stretch!important;border-radius:22px!important;gap:0!important;padding:6px 12px!important}
+  html[data-jn-ds] .stats .it{flex:0 0 auto!important;justify-content:flex-start!important;padding:10px 6px!important;border-right:0!important;border-top:1px solid rgba(226,193,118,.22)!important}
+  html[data-jn-ds] .stats .it:first-child{border-top:0!important}
+  html[data-jn-ds] .stats .n{font-size:24px!important}
+  html[data-jn-ds] .stats .t{font-size:14px!important;white-space:normal!important;overflow:visible!important}
+}
+
+/* ================= ٢٤ ديسمبر (رابع): كارت المواقيت ملزوق، سكريم للنص، موبايل أقصر ================= */
+/* ١) اسم الصلاة والوقت جنب بعض على اليمين */
+html[data-jn-ds] .jn-ht-row{justify-content:flex-start!important;gap:14px!important}
+html[data-jn-ds] .jnd-nc{display:flex!important;align-items:baseline!important;justify-content:flex-start!important;gap:16px!important;flex-wrap:wrap!important}
+html[data-jn-ds] .jnd-name{font-size:clamp(26px,2.6vw,38px)!important;text-align:start!important}
+html[data-jn-ds] .jnd-count{font-size:clamp(32px,3.6vw,50px)!important;text-align:start!important;margin:0!important}
+html[data-jn-ds] .jnd-hero{text-align:start!important}
+/* ٢) سكريم تحت كلام الترحيب */
+html[data-jn-ds] .jn-hwelcome{
+  background:linear-gradient(180deg,rgba(4,12,24,.52),rgba(4,12,24,.72))!important;
+  border:1px solid rgba(226,193,118,.22)!important;border-radius:22px!important;
+  padding:22px 24px!important}
+html[data-jn-ds] .jn-hwelcome h2{text-shadow:0 2px 12px rgba(0,0,0,.7)}
+html[data-jn-ds] .jn-hwelcome p{text-shadow:0 1px 6px rgba(0,0,0,.65)}
+/* ٣+٤) الموبايل: هيدر صفين + هيرو أقصر وكارت أصغر */
+@media (max-width:899px){
+  html[data-jn-ds] .topbar .topline{
+    display:grid!important;grid-template-columns:1fr auto!important;
+    grid-template-areas:"brand tools" "nav nav"!important;
+    gap:6px 10px!important;align-items:center!important;padding:6px 10px!important}
+  html[data-jn-ds] .topbar .brand{grid-area:brand!important;justify-self:start!important;
+    flex-direction:row!important;align-items:center!important;gap:8px!important;min-width:0!important;padding:0!important}
+  html[data-jn-ds] .topbar .brand .arch{display:none!important}
+  html[data-jn-ds] .topbar .brand .mark{flex-direction:row!important;align-items:center!important;gap:8px!important}
+  html[data-jn-ds] .topbar .brand .mark svg{width:26px!important;height:26px!important;margin:0!important}
+  html[data-jn-ds] .topbar .brand h1{font-size:21px!important;line-height:1!important}
+  html[data-jn-ds] .topbar .brand .sub{display:none!important}
+  html[data-jn-ds] .topbar .tools{grid-area:tools!important;justify-self:end!important;flex-wrap:nowrap!important}
+  html[data-jn-ds] .topbar .navwrap{grid-area:nav!important;width:100%!important;padding:0!important}
+}
+@media (max-width:760px){
+  html[data-jn-ds] .jn-hero{min-height:0!important}
+  html[data-jn-ds] .jn-hero-in{padding:14px var(--jn-pad) 20px!important}
+  html[data-jn-ds] .jn-htime{padding:12px 14px 14px!important;border-radius:18px!important}
+  html[data-jn-ds] .jn-ht-city{font-size:16px!important;padding-bottom:8px!important;margin-bottom:8px!important}
+  html[data-jn-ds] .jn-ht-lbl{font-size:14px!important;margin-bottom:6px!important}
+  html[data-jn-ds] .jn-ht-row b{font-size:24px!important}
+  html[data-jn-ds] .jn-ht-row span{font-size:20px!important}
+  html[data-jn-ds] .jn-ht-rem span{font-size:14px!important}
+  html[data-jn-ds] .jn-ht-count{font-size:26px!important;margin-top:2px!important}
+  html[data-jn-ds] .jn-hwelcome{padding:16px 16px!important;margin-top:12px!important;border-radius:18px!important}
+  html[data-jn-ds] .jn-hwelcome h2{font-size:26px!important;margin-bottom:8px!important}
+  html[data-jn-ds] .jn-hwelcome h2 span{font-size:32px!important}
+  html[data-jn-ds] .jn-hwelcome p{font-size:15px!important;line-height:1.85!important;margin-bottom:14px!important}
+}
+/* ================= ٢٤ ديسمبر (خامس): الهيدر مفيش فيه overflow + وضع نهاري كامل ================= */
+
+/* ١) الهيدر: صف واحد بس على ١١٨١+ ، صفين تحتها — مفيش عنصر يطلع بره الشاشة */
+html[data-jn-ds] .topbar{max-width:100vw!important}
+html[data-jn-ds] .topbar .topline{min-width:0!important}
+html[data-jn-ds] .topbar .nav,html[data-jn-ds] .topbar .tools{flex-wrap:nowrap!important;min-width:0!important}
+html[data-jn-ds] .topbar .brand{min-width:0!important;max-width:100%!important}
+html[data-jn-ds] .topbar .brand h1{overflow:hidden!important;text-overflow:ellipsis!important}
+
+@media (max-width:1180px){
+  html[data-jn-ds] .topbar .topline{
+    display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;
+    grid-template-areas:"brand tools" "nav nav"!important;
+    gap:6px 10px!important;align-items:center!important;padding:6px 10px!important}
+  html[data-jn-ds] .topbar .brand{grid-area:brand!important;justify-self:start!important;
+    flex-direction:row!important;align-items:center!important;gap:8px!important;padding:0!important}
+  html[data-jn-ds] .topbar .brand .arch{display:none!important}
+  html[data-jn-ds] .topbar .brand .mark{flex-direction:row!important;align-items:center!important;gap:8px!important}
+  html[data-jn-ds] .topbar .brand .mark svg{width:26px!important;height:26px!important;margin:0!important}
+  html[data-jn-ds] .topbar .brand h1{font-size:21px!important;line-height:1!important}
+  html[data-jn-ds] .topbar .brand .sub{display:none!important}
+  html[data-jn-ds] .topbar .tools{grid-area:tools!important;justify-self:end!important}
+  html[data-jn-ds] .topbar .navwrap{grid-area:nav!important;width:100%!important;padding:0!important}
+  html[data-jn-ds] .topbar .nav{justify-content:center!important;gap:2px!important}
+  html[data-jn-ds] .topbar .nav a{font-size:15px!important;padding:8px 12px!important}
+}
+@media (min-width:1181px){
+  html[data-jn-ds] .topbar .topline{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important}
+  html[data-jn-ds] .topbar .nav{justify-content:flex-end!important}
+}
+
+/* ٢) الوضع النهاري: خلفية فاتحة وكل حاجة مقروءة */
+html[data-jn-ds] body.light{
+  --bg:#eef3f9;--paper:#ffffff;--paper2:#e9eff6;--ink:#16273a;--muted:#4e6178;
+  --line:#d3dde8;--soft:#e6eef7;--navy:#102744;--gold:#a8813a;--gold2:#c9a24e;--gold-ink:#7a5f22;
+  background:var(--bg)!important;color:var(--ink)!important}
+html[data-jn-ds] body.light .topbar{background:linear-gradient(180deg,#ffffff,#e9f0f8)!important;border-bottom:1px solid #d3dde8!important}
+html[data-jn-ds] body.light .brand h1{color:#8a6620!important;-webkit-text-fill-color:#8a6620!important;background:none!important}
+html[data-jn-ds] body.light .brand .sub{color:#7a5f22!important}
+html[data-jn-ds] body.light .brand .mark svg{color:#8a6a2a!important}
+html[data-jn-ds] body.light .nav a{color:#24405e!important}
+html[data-jn-ds] body.light .nav a.on{background:linear-gradient(180deg,#f6e3b6,#dcb469)!important;color:#231903!important}
+html[data-jn-ds] body.light .tools a,html[data-jn-ds] body.light .tools button{
+  color:#8a6a2a!important;background:#fff!important;border-color:#d6e2f0!important}
+/* الأقسام */
+html[data-jn-ds] body.light .tile.jn-t{
+  background:linear-gradient(180deg,#ffffff,#eef4fb)!important;
+  border-color:rgba(176,134,67,.55)!important;box-shadow:0 8px 20px rgba(18,40,70,.10)!important}
+html[data-jn-ds] body.light .tile.jn-t .jn-tl{color:#16273a!important}
+html[data-jn-ds] body.light .tile.jn-t .jn-ti{color:#a8813a!important}
+/* شريط الأرقام */
+html[data-jn-ds] body.light .stats{
+  background-image:linear-gradient(#fff,#fff),linear-gradient(155deg,#e9dcbe,#c9a24d 60%,#e9dcbe)!important}
+html[data-jn-ds] body.light .stats .n{color:#16273a!important}
+html[data-jn-ds] body.light .stats .t{color:#4e6178!important}
+html[data-jn-ds] body.light .stats svg{color:#a8813a!important}
+/* الساعة */
+html[data-jn-ds] body.light .jn-clock{
+  background:linear-gradient(180deg,#ffffff,#eef4fb)!important;border-color:rgba(176,134,67,.55)!important}
+html[data-jn-ds] body.light .jn-clock-hd{color:#7a5f22!important}
+html[data-jn-ds] body.light .jn-clock-v{color:#16273a!important}
+html[data-jn-ds] body.light .jn-clock-d{color:#4e6178!important}
+/* لوحة المواقيت */
+html[data-jn-ds] body.light .jnd-hero{
+  background:linear-gradient(180deg,#ffffff,#eef4fb)!important;border-color:rgba(176,134,67,.55)!important}
+html[data-jn-ds] body.light .jnd-name,html[data-jn-ds] body.light .jnd-count{color:#16273a!important}
+html[data-jn-ds] body.light .jnd-sub{color:#4e6178!important}
+html[data-jn-ds] body.light .jnd-card,html[data-jn-ds] body.light .jnd-verse,html[data-jn-ds] body.light .jnd-times{
+  background:#ffffff!important;border-color:rgba(176,134,67,.45)!important}
+html[data-jn-ds] body.light .jnd-card *,html[data-jn-ds] body.light .jnd-verse *{color:#16273a!important}
+html[data-jn-ds] body.light .jnd-times .pt-cell,html[data-jn-ds] body.light .jnd-times .t{color:#16273a!important}
+/* الفوتر */
+html[data-jn-ds] body.light .foot{background:linear-gradient(180deg,#eef4fb,#e6eef7)!important}
+html[data-jn-ds] body.light .foot .sadaqa{color:#7a5f22!important}
+html[data-jn-ds] body.light .foot .copy,html[data-jn-ds] body.light .foot .sep{color:#3c5068!important}
+html[data-jn-ds] body.light .foot .links a{color:#8a6620!important}
+/* الهيرو: صورة الجامع تفضل زي ما هي، والنص أبيض عليها في الوضعين */
+html[data-jn-ds] body.light .jn-hwelcome{background:linear-gradient(180deg,rgba(4,12,24,.52),rgba(4,12,24,.72))!important}
+html[data-jn-ds] body.light .jn-hwelcome h2{color:#fff!important}
+html[data-jn-ds] body.light .jn-hwelcome h2 span{
+  background:linear-gradient(180deg,#fff3cf,#e9c98a 55%,#c79a45)!important;
+  -webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+html[data-jn-ds] body.light .jn-hwelcome p{color:#eaf2fb!important}
+
+/* ---------- الموبايل الصغير: الهيدر صفين بدون أي قص ---------- */
+@media (max-width:430px){
+  html[data-jn-ds] .topbar .brand{max-width:100%!important;overflow:hidden!important}
+  html[data-jn-ds] .topbar .brand .mark{min-width:0!important;gap:6px!important}
+  html[data-jn-ds] .topbar .brand .mark svg{width:22px!important;height:22px!important}
+  html[data-jn-ds] .topbar .brand h1{font-size:18px!important;max-width:100%!important}
+  html[data-jn-ds] .topbar .tools{gap:4px!important;padding:3px!important}
+  html[data-jn-ds] .topbar .tools a,html[data-jn-ds] .topbar .tools button{width:38px!important;height:38px!important;min-width:0!important}
+  html[data-jn-ds] .topbar .tools .jn-radio-tool{display:none!important}
+  html[data-jn-ds] .topbar .tools a[download]{display:none!important}
+}
+
+/* ---------- تصحيح: صفوف الهيدر تتحدد بالكولوم مش بـ grid-row:1 القديم ---------- */
+@media (max-width:1180px){
+  html[data-jn-ds] .topbar .topline > .brand{grid-row:1!important;grid-column:1!important}
+  html[data-jn-ds] .topbar .topline > .tools{grid-row:1!important;grid-column:2!important}
+  html[data-jn-ds] .topbar .topline > .navwrap{grid-row:2!important;grid-column:1 / -1!important}
+  html[data-jn-ds] .topbar .navwrap .wrap{padding:0!important;display:block!important}
+}
+
+/* ---------- الوضع النهاري: تباين أعلى للأرقام والشرائح ---------- */
+html[data-jn-ds] body.light .jnd-deg,
+html[data-jn-ds] body.light .jnd-card b,
+html[data-jn-ds] body.light .jnd-legend,
+html[data-jn-ds] body.light .stats .n,
+html[data-jn-ds] body.light .stats .t,
+html[data-jn-ds] body.light .jnd-times .n,
+html[data-jn-ds] body.light .jnd-times .t{color:#16273a!important}
+html[data-jn-ds] body.light .jnd-sub,
+html[data-jn-ds] body.light .jnd-verse .ref{color:#3c5068!important}
+html[data-jn-ds] body.light .jnd-chip{
+  background:#eef3f9!important;border-color:#c9d6e5!important}
+html[data-jn-ds] body.light .jnd-chip *{color:#16273a!important}
+html[data-jn-ds] body.light .jnd-qdir{color:#8a6620!important}
+
+/* ===== كروت الأقسام بصور cards-img (كل مربع = صورته) ===== */
+html[data-jn-ds] nav.tiles .tile.jn-t{
+  padding:0!important;height:auto!important;min-height:0!important;
+  aspect-ratio:307/341!important;overflow:hidden!important;display:block!important;
+  background:#0b1a2e!important;border:1px solid rgba(201,162,76,.5)!important;
+  border-radius:16px!important;position:relative!important;gap:0!important;
+  box-shadow:0 6px 18px rgba(3,10,22,.35)!important;
+}
+html[data-jn-ds] nav.tiles .tile.jn-t .jn-ti{
+  width:100%!important;height:100%!important;max-width:none!important;min-width:0!important;
+  object-fit:cover!important;object-position:50% 50%!important;display:block!important;
+  border-radius:0!important;color:inherit!important;flex:none!important;
+}
+html[data-jn-ds] nav.tiles .tile.jn-t .jn-tl{
+  position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;
+  padding:0!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;
+  clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important;
+}
+html[data-jn-ds] nav.tiles .tile.jn-t:hover{transform:translateY(-2px)!important;border-color:rgba(233,201,138,.9)!important}
+html[data-jn-ds] body.light nav.tiles .tile.jn-t{border-color:rgba(168,129,58,.55)!important;box-shadow:0 6px 16px rgba(20,35,55,.14)!important}
