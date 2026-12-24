@@ -20,7 +20,6 @@
   function apply(name, silent) {
     if (!OK[name]) name = 'royal';
     root.setAttribute('data-theme', name);
-    if (document.body) document.body.classList.remove('light');
     if (name !== 'midnight') write(LIGHT_KEY, name);
     write(KEY, name);
     var meta = document.querySelector('meta[name="theme-color"]');
@@ -47,7 +46,7 @@
   function setMode(dark) {
     apply(dark ? 'midnight' : lastLight());
     /* الشريط القديم (body.light) بنسيبه متزامن، وفي كل الأحوال إحنا آخر من يكتب */
-    document.body.classList.remove('light');   /* وضع نهاري متوقف — الموقع غامق بس */
+    document.body.classList.toggle('light', !dark);
   }
 
   /* ===== لوحة الألوان: ٤ ثيمات بس ===== */
@@ -90,19 +89,10 @@
   apply(OK[saved] ? saved : 'royal', true);
 
   function boot() {
-    document.body.classList.remove('light');
-    setTimeout(function () { document.body.classList.remove('light'); }, 0);
     buildGrid();
     paintMode();
     paintGrid();
-    var mode = document.getElementById('btnModeHome');
-    if (mode) {
-      mode.addEventListener('click', function () {
-        var target = !isDark();
-        /* بعد سكربت الشريط القديم بالظبط، عشان حالتنا هي اللي تثبت */
-        setTimeout(function () { setMode(target); }, 0);
-      });
-    }
+    /* زرار الليل/النهار بيتولّاه السكربت المضمّن في الصفحة — مش بنربط عليه تاني */
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot);
   else boot();

@@ -847,3 +847,167 @@ html[data-jn-ds] .jnd-col{align-self:stretch!important;height:100%!important;ali
   html[data-jn-ds] .stats .n{font-size:24px!important}
   html[data-jn-ds] .stats .t{font-size:14px!important;white-space:normal!important;overflow:visible!important}
 }
+
+/* ================= ٢٤ ديسمبر (رابع): كارت المواقيت ملزوق، سكريم للنص، موبايل أقصر ================= */
+/* ١) اسم الصلاة والوقت جنب بعض على اليمين */
+html[data-jn-ds] .jn-ht-row{justify-content:flex-start!important;gap:14px!important}
+html[data-jn-ds] .jnd-nc{display:flex!important;align-items:baseline!important;justify-content:flex-start!important;gap:16px!important;flex-wrap:wrap!important}
+html[data-jn-ds] .jnd-name{font-size:clamp(26px,2.6vw,38px)!important;text-align:start!important}
+html[data-jn-ds] .jnd-count{font-size:clamp(32px,3.6vw,50px)!important;text-align:start!important;margin:0!important}
+html[data-jn-ds] .jnd-hero{text-align:start!important}
+/* ٢) سكريم تحت كلام الترحيب */
+html[data-jn-ds] .jn-hwelcome{
+  background:linear-gradient(180deg,rgba(4,12,24,.52),rgba(4,12,24,.72))!important;
+  border:1px solid rgba(226,193,118,.22)!important;border-radius:22px!important;
+  padding:22px 24px!important}
+html[data-jn-ds] .jn-hwelcome h2{text-shadow:0 2px 12px rgba(0,0,0,.7)}
+html[data-jn-ds] .jn-hwelcome p{text-shadow:0 1px 6px rgba(0,0,0,.65)}
+/* ٣+٤) الموبايل: هيدر صفين + هيرو أقصر وكارت أصغر */
+@media (max-width:899px){
+  html[data-jn-ds] .topbar .topline{
+    display:grid!important;grid-template-columns:1fr auto!important;
+    grid-template-areas:"brand tools" "nav nav"!important;
+    gap:6px 10px!important;align-items:center!important;padding:6px 10px!important}
+  html[data-jn-ds] .topbar .brand{grid-area:brand!important;justify-self:start!important;
+    flex-direction:row!important;align-items:center!important;gap:8px!important;min-width:0!important;padding:0!important}
+  html[data-jn-ds] .topbar .brand .arch{display:none!important}
+  html[data-jn-ds] .topbar .brand .mark{flex-direction:row!important;align-items:center!important;gap:8px!important}
+  html[data-jn-ds] .topbar .brand .mark svg{width:26px!important;height:26px!important;margin:0!important}
+  html[data-jn-ds] .topbar .brand h1{font-size:21px!important;line-height:1!important}
+  html[data-jn-ds] .topbar .brand .sub{display:none!important}
+  html[data-jn-ds] .topbar .tools{grid-area:tools!important;justify-self:end!important;flex-wrap:nowrap!important}
+  html[data-jn-ds] .topbar .navwrap{grid-area:nav!important;width:100%!important;padding:0!important}
+}
+@media (max-width:760px){
+  html[data-jn-ds] .jn-hero{min-height:0!important}
+  html[data-jn-ds] .jn-hero-in{padding:14px var(--jn-pad) 20px!important}
+  html[data-jn-ds] .jn-htime{padding:12px 14px 14px!important;border-radius:18px!important}
+  html[data-jn-ds] .jn-ht-city{font-size:16px!important;padding-bottom:8px!important;margin-bottom:8px!important}
+  html[data-jn-ds] .jn-ht-lbl{font-size:14px!important;margin-bottom:6px!important}
+  html[data-jn-ds] .jn-ht-row b{font-size:24px!important}
+  html[data-jn-ds] .jn-ht-row span{font-size:20px!important}
+  html[data-jn-ds] .jn-ht-rem span{font-size:14px!important}
+  html[data-jn-ds] .jn-ht-count{font-size:26px!important;margin-top:2px!important}
+  html[data-jn-ds] .jn-hwelcome{padding:16px 16px!important;margin-top:12px!important;border-radius:18px!important}
+  html[data-jn-ds] .jn-hwelcome h2{font-size:26px!important;margin-bottom:8px!important}
+  html[data-jn-ds] .jn-hwelcome h2 span{font-size:32px!important}
+  html[data-jn-ds] .jn-hwelcome p{font-size:15px!important;line-height:1.85!important;margin-bottom:14px!important}
+}
+/* ================= ٢٤ ديسمبر (خامس): الهيدر مفيش فيه overflow + وضع نهاري كامل ================= */
+
+/* ١) الهيدر: صف واحد بس على ١١٨١+ ، صفين تحتها — مفيش عنصر يطلع بره الشاشة */
+html[data-jn-ds] .topbar{max-width:100vw!important}
+html[data-jn-ds] .topbar .topline{min-width:0!important}
+html[data-jn-ds] .topbar .nav,html[data-jn-ds] .topbar .tools{flex-wrap:nowrap!important;min-width:0!important}
+html[data-jn-ds] .topbar .brand{min-width:0!important;max-width:100%!important}
+html[data-jn-ds] .topbar .brand h1{overflow:hidden!important;text-overflow:ellipsis!important}
+
+@media (max-width:1180px){
+  html[data-jn-ds] .topbar .topline{
+    display:grid!important;grid-template-columns:minmax(0,1fr) auto!important;
+    grid-template-areas:"brand tools" "nav nav"!important;
+    gap:6px 10px!important;align-items:center!important;padding:6px 10px!important}
+  html[data-jn-ds] .topbar .brand{grid-area:brand!important;justify-self:start!important;
+    flex-direction:row!important;align-items:center!important;gap:8px!important;padding:0!important}
+  html[data-jn-ds] .topbar .brand .arch{display:none!important}
+  html[data-jn-ds] .topbar .brand .mark{flex-direction:row!important;align-items:center!important;gap:8px!important}
+  html[data-jn-ds] .topbar .brand .mark svg{width:26px!important;height:26px!important;margin:0!important}
+  html[data-jn-ds] .topbar .brand h1{font-size:21px!important;line-height:1!important}
+  html[data-jn-ds] .topbar .brand .sub{display:none!important}
+  html[data-jn-ds] .topbar .tools{grid-area:tools!important;justify-self:end!important}
+  html[data-jn-ds] .topbar .navwrap{grid-area:nav!important;width:100%!important;padding:0!important}
+  html[data-jn-ds] .topbar .nav{justify-content:center!important;gap:2px!important}
+  html[data-jn-ds] .topbar .nav a{font-size:15px!important;padding:8px 12px!important}
+}
+@media (min-width:1181px){
+  html[data-jn-ds] .topbar .topline{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)!important}
+  html[data-jn-ds] .topbar .nav{justify-content:flex-end!important}
+}
+
+/* ٢) الوضع النهاري: خلفية فاتحة وكل حاجة مقروءة */
+html[data-jn-ds] body.light{
+  --bg:#eef3f9;--paper:#ffffff;--paper2:#e9eff6;--ink:#16273a;--muted:#4e6178;
+  --line:#d3dde8;--soft:#e6eef7;--navy:#102744;--gold:#a8813a;--gold2:#c9a24e;--gold-ink:#7a5f22;
+  background:var(--bg)!important;color:var(--ink)!important}
+html[data-jn-ds] body.light .topbar{background:linear-gradient(180deg,#ffffff,#e9f0f8)!important;border-bottom:1px solid #d3dde8!important}
+html[data-jn-ds] body.light .brand h1{color:#8a6620!important;-webkit-text-fill-color:#8a6620!important;background:none!important}
+html[data-jn-ds] body.light .brand .sub{color:#7a5f22!important}
+html[data-jn-ds] body.light .brand .mark svg{color:#8a6a2a!important}
+html[data-jn-ds] body.light .nav a{color:#24405e!important}
+html[data-jn-ds] body.light .nav a.on{background:linear-gradient(180deg,#f6e3b6,#dcb469)!important;color:#231903!important}
+html[data-jn-ds] body.light .tools a,html[data-jn-ds] body.light .tools button{
+  color:#8a6a2a!important;background:#fff!important;border-color:#d6e2f0!important}
+/* الأقسام */
+html[data-jn-ds] body.light .tile.jn-t{
+  background:linear-gradient(180deg,#ffffff,#eef4fb)!important;
+  border-color:rgba(176,134,67,.55)!important;box-shadow:0 8px 20px rgba(18,40,70,.10)!important}
+html[data-jn-ds] body.light .tile.jn-t .jn-tl{color:#16273a!important}
+html[data-jn-ds] body.light .tile.jn-t .jn-ti{color:#a8813a!important}
+/* شريط الأرقام */
+html[data-jn-ds] body.light .stats{
+  background-image:linear-gradient(#fff,#fff),linear-gradient(155deg,#e9dcbe,#c9a24d 60%,#e9dcbe)!important}
+html[data-jn-ds] body.light .stats .n{color:#16273a!important}
+html[data-jn-ds] body.light .stats .t{color:#4e6178!important}
+html[data-jn-ds] body.light .stats svg{color:#a8813a!important}
+/* الساعة */
+html[data-jn-ds] body.light .jn-clock{
+  background:linear-gradient(180deg,#ffffff,#eef4fb)!important;border-color:rgba(176,134,67,.55)!important}
+html[data-jn-ds] body.light .jn-clock-hd{color:#7a5f22!important}
+html[data-jn-ds] body.light .jn-clock-v{color:#16273a!important}
+html[data-jn-ds] body.light .jn-clock-d{color:#4e6178!important}
+/* لوحة المواقيت */
+html[data-jn-ds] body.light .jnd-hero{
+  background:linear-gradient(180deg,#ffffff,#eef4fb)!important;border-color:rgba(176,134,67,.55)!important}
+html[data-jn-ds] body.light .jnd-name,html[data-jn-ds] body.light .jnd-count{color:#16273a!important}
+html[data-jn-ds] body.light .jnd-sub{color:#4e6178!important}
+html[data-jn-ds] body.light .jnd-card,html[data-jn-ds] body.light .jnd-verse,html[data-jn-ds] body.light .jnd-times{
+  background:#ffffff!important;border-color:rgba(176,134,67,.45)!important}
+html[data-jn-ds] body.light .jnd-card *,html[data-jn-ds] body.light .jnd-verse *{color:#16273a!important}
+html[data-jn-ds] body.light .jnd-times .pt-cell,html[data-jn-ds] body.light .jnd-times .t{color:#16273a!important}
+/* الفوتر */
+html[data-jn-ds] body.light .foot{background:linear-gradient(180deg,#eef4fb,#e6eef7)!important}
+html[data-jn-ds] body.light .foot .sadaqa{color:#7a5f22!important}
+html[data-jn-ds] body.light .foot .copy,html[data-jn-ds] body.light .foot .sep{color:#3c5068!important}
+html[data-jn-ds] body.light .foot .links a{color:#8a6620!important}
+/* الهيرو: صورة الجامع تفضل زي ما هي، والنص أبيض عليها في الوضعين */
+html[data-jn-ds] body.light .jn-hwelcome{background:linear-gradient(180deg,rgba(4,12,24,.52),rgba(4,12,24,.72))!important}
+html[data-jn-ds] body.light .jn-hwelcome h2{color:#fff!important}
+html[data-jn-ds] body.light .jn-hwelcome h2 span{
+  background:linear-gradient(180deg,#fff3cf,#e9c98a 55%,#c79a45)!important;
+  -webkit-background-clip:text!important;background-clip:text!important;color:transparent!important}
+html[data-jn-ds] body.light .jn-hwelcome p{color:#eaf2fb!important}
+
+/* ---------- الموبايل الصغير: الهيدر صفين بدون أي قص ---------- */
+@media (max-width:430px){
+  html[data-jn-ds] .topbar .brand{max-width:100%!important;overflow:hidden!important}
+  html[data-jn-ds] .topbar .brand .mark{min-width:0!important;gap:6px!important}
+  html[data-jn-ds] .topbar .brand .mark svg{width:22px!important;height:22px!important}
+  html[data-jn-ds] .topbar .brand h1{font-size:18px!important;max-width:100%!important}
+  html[data-jn-ds] .topbar .tools{gap:4px!important;padding:3px!important}
+  html[data-jn-ds] .topbar .tools a,html[data-jn-ds] .topbar .tools button{width:38px!important;height:38px!important;min-width:0!important}
+  html[data-jn-ds] .topbar .tools .jn-radio-tool{display:none!important}
+  html[data-jn-ds] .topbar .tools a[download]{display:none!important}
+}
+
+/* ---------- تصحيح: صفوف الهيدر تتحدد بالكولوم مش بـ grid-row:1 القديم ---------- */
+@media (max-width:1180px){
+  html[data-jn-ds] .topbar .topline > .brand{grid-row:1!important;grid-column:1!important}
+  html[data-jn-ds] .topbar .topline > .tools{grid-row:1!important;grid-column:2!important}
+  html[data-jn-ds] .topbar .topline > .navwrap{grid-row:2!important;grid-column:1 / -1!important}
+  html[data-jn-ds] .topbar .navwrap .wrap{padding:0!important;display:block!important}
+}
+
+/* ---------- الوضع النهاري: تباين أعلى للأرقام والشرائح ---------- */
+html[data-jn-ds] body.light .jnd-deg,
+html[data-jn-ds] body.light .jnd-card b,
+html[data-jn-ds] body.light .jnd-legend,
+html[data-jn-ds] body.light .stats .n,
+html[data-jn-ds] body.light .stats .t,
+html[data-jn-ds] body.light .jnd-times .n,
+html[data-jn-ds] body.light .jnd-times .t{color:#16273a!important}
+html[data-jn-ds] body.light .jnd-sub,
+html[data-jn-ds] body.light .jnd-verse .ref{color:#3c5068!important}
+html[data-jn-ds] body.light .jnd-chip{
+  background:#eef3f9!important;border-color:#c9d6e5!important}
+html[data-jn-ds] body.light .jnd-chip *{color:#16273a!important}
+html[data-jn-ds] body.light .jnd-qdir{color:#8a6620!important}
