@@ -5,8 +5,8 @@ var CSS=`<style>
 .jnh2{position:relative;overflow:hidden;background:#0B1A2E;display:flex;align-items:center;min-height:0;border-radius:0 0 20px 20px}
 .jnh2-orn{position:absolute;inset-block:0;inset-inline-end:0;width:min(34%,300px);z-index:1;pointer-events:none;
 background:url(hero/corner.png) no-repeat top right/contain,url(hero/corner.png) no-repeat bottom right/contain;opacity:.55;transform:scaleX(-1)}
-.jnh2-media{position:absolute;inset-block:0;right:0;left:auto;height:100%;width:auto;aspect-ratio:613/658;max-width:46%;z-index:2;overflow:hidden}
-.jnh2-media img{width:100%;height:100%;object-fit:cover;object-position:center 50%}
+.jnh2-media{position:absolute;top:0;bottom:0;right:0;left:auto;width:44%;height:100%;max-width:44%;z-index:2;overflow:hidden;background:#0B1A2E}
+.jnh2-media img{display:block;width:100%;height:100%;object-fit:contain;object-position:right center}
 .jnh2-media:after{content:"";position:absolute;inset:0;background:linear-gradient(to left,rgba(11,26,46,0) 45%,#0B1A2E 100%)}
 .jnh2-arch{position:absolute;inset-block:0;right:auto;left:50%;transform:translateX(-50%);width:min(44%,380px);z-index:0;pointer-events:none;opacity:.22;
 background:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDcyMCIgd2lkdGg9IjEwMjQiIGhlaWdodD0iNzIwIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZ29sZCIgeDE9IjAuMSIgeTE9IjAiIHgyPSIwLjkiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRkZFOUI0Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC4zMCIgc3RvcC1jb2xvcj0iI0Y2Q0U4NSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjAuNjIiIHN0b3AtY29sb3I9IiNFMEE5NDUiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjQkU4NjI5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cGF0aCBkPSJNIDQ0IDcxMgogICAgICAgICAgIEwgNDQgNDcwCiAgICAgICAgICAgQyA0NCAzMzYgMTQwIDI0NCAyNjggMjAyCiAgICAgICAgICAgQyAzNTYgMTcyIDQ1MiAxMzggNTEyIDYyCiAgICAgICAgICAgQyA1NzIgMTM4IDY2OCAxNzIgNzU2IDIwMgogICAgICAgICAgIEMgODg0IDI0NCA5ODAgMzM2IDk4MCA0NzAKICAgICAgICAgICBMIDk4MCA3MTIiCiAgICAgICAgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2dvbGQpIiBzdHJva2Utd2lkdGg9IjI2IiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbGluZWNhcD0iYnV0dCIvPgo8L3N2Zz4K) no-repeat center center/contain}
@@ -30,10 +30,10 @@ box-shadow:0 0 0 1px rgba(226,193,118,.5) inset,0 8px 20px rgba(0,0,0,.35);color
 .jnh2-prayer .jn-htime{background:linear-gradient(180deg,#0b1e36,#08172c);border:1px solid rgba(226,193,118,.4);border-radius:16px;padding:14px 18px;color:#eef4fc}
 @media(max-width:820px){
  .jnh2{flex-direction:column;min-height:0}
- .jnh2-media{position:relative;inset:auto;right:auto;left:auto;width:100%;height:210px;max-width:100%;aspect-ratio:auto;order:2}
+ .jnh2-media{position:relative;inset:auto;right:auto;left:auto;width:100%;height:210px;max-width:100%;order:2}
  .jnh2-media:after{background:linear-gradient(180deg,#0B1A2E 0%,rgba(11,26,46,0) 55%)}
  .jnh2-arch{display:none}
- .jnh2-media img{object-position:center 22%}
+ .jnh2-media img{object-fit:cover;object-position:center 22%}
  .jnh2-txt{order:1;padding:22px 14px 16px}
  .jnh2-orn{width:130px;opacity:.35}
  .jnh2-b{min-width:calc(33.33% - 8px);padding:8px 4px}
