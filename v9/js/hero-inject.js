@@ -76,6 +76,13 @@ function go(){
   old.parentNode.replaceChild(holder,old);
   var st=document.createElement('style');st.textContent=CSS;document.head.appendChild(st);
   var hh=document.querySelector('.jnh2');if(hh){hh.style.overflow='hidden';hh.style.contain='paint';hh.style.background='#0B1A2E';}
+  function paint(){var e=document.querySelector('.jnh2');if(!e)return;
+    var th=(document.documentElement.getAttribute('data-theme')||'').toLowerCase();
+    var night=th.indexOf('night')>=0||th.indexOf('dark')>=0||document.body.classList.contains('night');
+    if(night){e.style.borderRadius='0';e.style.maxWidth='100%';e.style.margin='0 auto';e.style.boxShadow='none';e.style.border='0';}
+    else{e.style.borderRadius='22px';e.style.maxWidth='1260px';e.style.margin='16px auto';e.style.boxShadow='0 14px 40px rgba(4,12,26,.28)';e.style.border='1px solid rgba(201,162,39,.45)';}}
+  paint();setTimeout(paint,600);setTimeout(paint,1800);
+  if(window.MutationObserver){new MutationObserver(paint).observe(document.documentElement,{attributes:true,attributeFilter:['data-theme','class']});}
   var w=document.querySelector('.jn-hwelcome');if(w){w.style.display='none';}
   var AR={t:'جنة القرءان',l1:'المصحف الشريف كاملاً بالرسم العثماني',l2:'التفسير، الأحاديث، الأذكار، والموسوعة الإسلامية',b:['القرآن','التفسير','الكتب','الأذكار','التلاوة','والمزيد']};
   var EN={t:'Jannat Al-Quran',l1:'The Holy Quran in the Uthmani script',l2:'Tafsir, Hadith, Adhkar and the Islamic Encyclopedia',b:['Quran','Tafsir','Books','Adhkar','Recitation','More']};
