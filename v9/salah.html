@@ -78,6 +78,7 @@ footer{border-top:1px solid var(--line);padding:18px;text-align:center;color:var
   <h2>مواقيت اليوم</h2>
   <p class="sub" id="mtxt">مواقيت محسوبة على طريقة الهيئة المصرية العامة للمساحة — دسوق.</p>
   <div class="times" id="times"></div>
+  <details id="mset" style="margin-top:10px;font-size:13px;opacity:.9"><summary style="cursor:pointer">طريقة الحساب</summary><div id="mrows" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px"></div><div id="arows" style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px"></div></details>
   <div class="now"><span>الوقت الآن <b id="clock">--:--</b></span><span id="next"></span><button class="btn" id="geo">حدّد مدينتي</button></div>
 </section>
 
@@ -139,9 +140,11 @@ footer{border-top:1px solid var(--line);padding:18px;text-align:center;color:var
 "use strict";
 var P=[["Fajr","الفجر"],["Dhuhr","الظهر"],["Asr","العصر"],["Maghrib","المغرب"],["Isha","العشاء"]];
 var KEY="jn-salah-v1";
-var S={days:{},tasbih:{},target:33,phrase:"سبحان الله",notify:false,loc:{lat:31.1333,lon:30.65,name:"دسوق"}};
+var S={days:{},tasbih:{},target:33,phrase:"سبحان الله",notify:false,method:"eg",asr:"std",loc:{lat:31.1333,lon:30.65,name:"دسوق"}};
 try{var raw=localStorage.getItem(KEY);if(raw){var o=JSON.parse(raw);for(var k in o){S[k]=o[k];}}}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+var METH={eg:{n:"الهيئة المصرية العامة للمساحة",f:19.5,i:17.5},mwl:{n:"رابطة العالم الإسلامي",f:18,i:17},umm:{n:"أم القرى",f:18.5,i:90},isna:{n:"الجمعية الإسلامية لأمريكا الشمالية",f:15,i:15},krt:{n:"جامعة العلوم الإسلامية بكراتشي",f:18,i:18}};
+function meth(){return METH[S.method]||METH.eg;}
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return "٠١٢٣٤٥٦٧٨٩"[+d];});}
 function pad(n){return (n<10?"0":"")+n;}
 function ymd(d){return d.getFullYear()+"-"+pad(d.getMonth()+1)+"-"+pad(d.getDate());}
@@ -154,10 +157,12 @@ function times(d,lat,lon){
   var la=lat*Math.PI/180;
   var dhuhr=12+tz-lon/15-eqt;
   function ha(alt){var c=(Math.sin(alt*Math.PI/180)-Math.sin(la)*Math.sin(dec))/(Math.cos(la)*Math.cos(dec));c=Math.max(-1,Math.min(1,c));return Math.acos(c)/Math.PI*180/15;}
-  var asrAlt=Math.atan(1/(1+Math.tan(Math.abs(la-dec))))*180/Math.PI;
+  var asrAlt=Math.atan(1/((S.asr==="hanafi"?2:1)+Math.tan(Math.abs(la-dec))))*180/Math.PI;
   var out={};
-  out.Fajr=dhuhr-ha(-19.5);out.Sunrise=dhuhr-ha(-0.833);out.Dhuhr=dhuhr;
-  out.Asr=dhuhr+ha(asrAlt);out.Maghrib=dhuhr+ha(-0.833);out.Isha=dhuhr+ha(-17.5);
+  var M=meth();
+  out.Fajr=dhuhr-ha(-M.f);out.Sunrise=dhuhr-ha(-0.833);out.Dhuhr=dhuhr;
+  out.Asr=dhuhr+ha(asrAlt);out.Maghrib=dhuhr+ha(-0.833);
+  out.Isha=(M.i>60)?(out.Maghrib+M.i/60):dhuhr+ha(-M.i);
   var r={};for(var k in out){var h=(out[k]+24)%24;r[k]=Math.round(h*60);}
   return r;
 }
@@ -177,7 +182,7 @@ function renderTimes(){
   if(!nextKey){nextKey=P[0];nextAt=T.Fajr+1440;}
   var el2=box.children[P.map(function(p){return p[0];}).indexOf(nextKey[0])];
   if(el2)el2.className="t next";
-  document.getElementById("mtxt").textContent="مواقيت محسوبة على طريقة الهيئة المصرية العامة للمساحة — "+S.loc.name+".";
+  document.getElementById("mtxt").textContent="مواقيت محسوبة على طريقة "+meth().n+" — "+S.loc.name+".";
   document.getElementById("next").innerHTML="الصلاة القادمة <b>"+nextKey[1]+" "+hmAr(nextAt%1440)+"</b>";
   window.__nextAt=nextAt;window.__nextName=nextKey[1];
 }
@@ -310,7 +315,20 @@ document.getElementById("imp").onchange=function(e){
   };
   r.readAsText(f);
 };
-renderTimes();window.__nextName=(function(){var n=nowMin();for(var i=0;i<P.length;i++){if(T[P[i][0]]>n)return P[i][1];}return P[0][1];})();
+renderTimes();
+(function(){var mr=document.getElementById("mrows"),aw=document.getElementById("arows");
+if(!mr)return;
+function sync(){T=times(new Date(),S.loc.lat,S.loc.lon);renderTimes();}
+function draw(){mr.innerHTML="";Object.keys(METH).forEach(function(k){
+var b=document.createElement("button");b.type="button";b.className="btn";b.textContent=METH[k].n;
+b.setAttribute("aria-pressed",S.method===k?"true":"false");if(S.method===k)b.style.borderColor="#c9a227";
+b.onclick=function(){S.method=k;save();draw();sync();};mr.appendChild(b);});
+aw.innerHTML="";[["std","العصر: قياسي"],["hanafi","العصر: حنفي"]].forEach(function(p){
+var b=document.createElement("button");b.type="button";b.className="btn";b.textContent=p[1];
+b.setAttribute("aria-pressed",S.asr===p[0]?"true":"false");if(S.asr===p[0])b.style.borderColor="#c9a227";
+b.onclick=function(){S.asr=p[0];save();draw();sync();};aw.appendChild(b);});}
+draw();})();
+window.__nextName=(function(){var n=nowMin();for(var i=0;i<P.length;i++){if(T[P[i][0]]>n)return P[i][1];}return P[0][1];})();
 renderRows();renderStats();renderTasbih();wire();tick();setInterval(tick,1000);
 })();
 </script>
