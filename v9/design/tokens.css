@@ -95,3 +95,37 @@ html[data-jn-ds]{
 }
 @media (max-width:650px){ html[data-jn-ds]{ --jn-pad:12px } }
 @media (min-width:900px){ html[data-jn-ds]{ --jn-pad:24px } }
+
+/* ---------- ٢٤ ديسمبر: كل الثيمات غامقة (مفيش وضع نهاري) ---------- */
+html[data-jn-ds][data-theme="royal"],html[data-jn-ds]:not([data-theme]){
+  color-scheme:dark;
+  --bg:#061225; --paper:#0a1c33; --paper2:#0f2540;
+  --ink:#eef4fb; --muted:#b9c7d6;
+  --navy:#102744; --navy2:#193a5e;
+  --gold:#d3b16c; --gold2:#e8d3a0; --gold-ink:#e0c383;
+  --line:#22364e; --soft:#0f2540;
+  --shadow:0 18px 48px rgba(0,0,0,.35);
+  --on-navy:#ffffff; --on-navy-2:#dfe7ef; --on-navy-muted:#b9c7d6;
+}
+html[data-jn-ds][data-theme="emerald"]{
+  color-scheme:dark;
+  --bg:#04140f; --paper:#08211a; --paper2:#0c2c22;
+  --ink:#eef7f2; --muted:#b3ccbf;
+  --navy:#0a2a20; --navy2:#14402f;
+  --gold:#cdb271; --gold2:#e6d7ab; --gold-ink:#e2c98d;
+  --line:#1d3f31; --soft:#0b2b21;
+  --shadow:0 18px 48px rgba(0,0,0,.35);
+  --on-navy:#ffffff; --on-navy-2:#dfeee6; --on-navy-muted:#b3ccbf;
+}
+html[data-jn-ds][data-theme="sand"]{
+  color-scheme:dark;
+  --bg:#140f09; --paper:#1d1710; --paper2:#272017;
+  --ink:#f6efe3; --muted:#cdbda6;
+  --navy:#2a2015; --navy2:#3d2f1f;
+  --gold:#d8b478; --gold2:#ecd9b3; --gold-ink:#e6cd9c;
+  --line:#3a2f22; --soft:#241c14;
+  --shadow:0 18px 48px rgba(0,0,0,.35);
+  --on-navy:#fffaf1; --on-navy-2:#ece1d0; --on-navy-muted:#cdbda6;
+}
+html[data-jn-ds] .stage{background:transparent!important}
+html[data-jn-ds] .stage-main{background:transparent!important}

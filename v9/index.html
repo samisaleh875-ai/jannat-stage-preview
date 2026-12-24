@@ -1120,7 +1120,7 @@ body.light .jnd-city b{color:#0d2745}
       <div class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quran"/></svg><h1>جنة القرءان</h1></div>
       <div class="sub"><i></i>الموسوعة الإسلامية الشاملة<i class="r"></i></div>
     </div>
-    <div class="tools"><button type="button" id="btnPalette" aria-label="لون الموقع" title="لون الموقع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="24" height="24"><circle cx="12" cy="12" r="9.1"/><path d="M12 2.9a9.1 9.1 0 0 1 0 18.2z" fill="currentColor" stroke="none"/></svg></button><button type="button" id="btnModeHome" aria-label="الوضع الليلي" title="الوضع الليلي"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="22" height="22"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+    <div class="tools"><button type="button" id="btnPalette" aria-label="لون الموقع" title="لون الموقع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="24" height="24"><circle cx="12" cy="12" r="9.1"/><path d="M12 2.9a9.1 9.1 0 0 1 0 18.2z" fill="currentColor" stroke="none"/></svg></button>
       <a href="https://samisaleh875-ai.github.io/search" aria-label="بحث في الموسوعة" title="بحث"><svg><use href="#i-search"/></svg></a>
       <a href="https://sami-apps.pages.dev/jannat-quran/app.apk" download aria-label="تحميل تطبيق الأندرويد" title="تحميل التطبيق"><svg><use href="#i-dl"/></svg></a>
       
@@ -1142,39 +1142,21 @@ body.light .jnd-city b{color:#0d2745}
   </header>
 
 <section class="jn-hero" aria-label="الجامع">
-  <section class="jn-mosque" role="img" aria-label="الجامع"></section>
-  <div class="jn-hero-in">
+    <div class="jn-hero-in">
     <div class="jn-htime">
       <div class="jn-ht-city"><svg><use href="#i-pin"/></svg><span>القاهرة</span></div>
       <div class="jn-ht-lbl"><svg><use href="#i-mosque"/></svg><span>مواقيت الصلاة اليوم</span></div>
       <div class="jn-ht-row"><b id="jnHeroName">—</b><span id="jnHeroTime">—</span></div>
-      <div class="jn-ht-rem"><svg><use href="#i-clock"/></svg><span>متبقي على</span><b id="jnHeroCount">—</b></div>
+      <div class="jn-ht-rem"><svg><use href="#i-clock"/></svg><span>متبقي على <b id="jnHeroName2">الفجر</b></span></div>
+      <div class="jn-ht-count" id="jnHeroCount">—</div>
     </div>
     <div class="jn-hwelcome">
       <h2>مرحبا بك في <span>جنة القرءان</span></h2>
       <p>موسوعة إسلامية رقمية شاملة .. للقرآن الكريم وعلومه .. والتفسير .. والحديث .. والعلوم الشرعية والمعرفة الإسلامية في مكان واحد</p>
-      <a class="jn-hbtn" href="https://samisaleh875-ai.github.io/quran/"><svg><use href="#i-quran"/></svg><span>ابدأ من القرآن الكريم</span></a>
+      <a class="jn-hbtn" href="https://samisaleh875-ai.github.io/quran/"><svg><use href="#i-quran"/></svg><span>ابدأ القراءة</span></a>
     </div>
   </div>
 </section>
-<!-- كارت الموقع: نسخة حيّة من كارت سامي (card-reference) — كل الكلام والأزرار HTML حقيقي -->
-<section class="jn-card" id="siteCard" aria-labelledby="siteCardTitle">
-  <div class="jn-card-art" aria-hidden="true"></div>
-  <div class="jn-card-body">
-    <svg class="jn-card-logo" aria-hidden="true"><use href="#i-quran"/></svg>
-    <h2 class="jn-card-title" id="siteCardTitle">جنة القرءان</h2>
-    <p class="jn-card-sub">المصحف الشريف كاملاً بالرسم العثماني<br>التفسير، الأحاديث، الأذكار، والموسوعة الإسلامية</p>
-    <nav class="jn-card-nav" aria-label="أقسام سريعة">
-      <a href="https://samisaleh875-ai.github.io/quran/"><svg aria-hidden="true"><use href="#i-quran"/></svg><span>القرآن</span></a>
-      <a href="https://samisaleh875-ai.github.io/tafsir.html"><svg aria-hidden="true"><use href="#i-scroll"/></svg><span>التفسير</span></a>
-      <a href="https://samisaleh875-ai.github.io/maktaba/"><svg aria-hidden="true"><use href="#i-books"/></svg><span>الكتب</span></a>
-      <a href="https://samisaleh875-ai.github.io/adhkar/"><svg aria-hidden="true"><use href="#i-beads"/></svg><span>الأذكار</span></a>
-      <a href="https://samisaleh875-ai.github.io/muraja3a/"><svg aria-hidden="true"><use href="#i-play"/></svg><span>التلاوة</span></a>
-      <a href="https://samisaleh875-ai.github.io/sections/"><svg aria-hidden="true"><use href="#i-grid"/></svg><span>والمزيد</span></a>
-    </nav>
-  </div>
-</section>
-<!-- كارت الموقع: المحتوى حقيقي (HTML). الشكل النهائي مستني تصميم سامي. -->
 
 </div>
 
@@ -1209,20 +1191,20 @@ body.light .jnd-city b{color:#0d2745}
       </aside>
       
 <nav class="tiles" aria-label="أقسام الموسوعة">
-<a class="tile jn-t jn-t-maktaba" href="https://samisaleh875-ai.github.io/maktaba/"><svg class="jn-ti" aria-hidden="true"><use href="#i-books"/></svg><span class="jn-tl">المكتبة الإسلامية</span></a>
-<a class="tile jn-t jn-t-ulama" href="https://samisaleh875-ai.github.io/ulama/"><svg class="jn-ti" aria-hidden="true"><use href="#i-people"/></svg><span class="jn-tl">موسوعة العلماء</span></a>
-<a class="tile jn-t jn-t-seera" href="https://samisaleh875-ai.github.io/seera/"><svg class="jn-ti" aria-hidden="true"><use href="#i-dome"/></svg><span class="jn-tl">السيرة والتاريخ</span></a>
-<a class="tile jn-t jn-t-hadith" href="https://samisaleh875-ai.github.io/hadith"><svg class="jn-ti" aria-hidden="true"><use href="#i-scroll"/></svg><span class="jn-tl">الحديث الشريف</span></a>
-<a class="tile jn-t jn-t-quran" href="https://samisaleh875-ai.github.io/quran/"><svg class="jn-ti" aria-hidden="true"><use href="#i-quran"/></svg><span class="jn-tl">القرآن والتفسير</span></a>
-<a class="tile jn-t jn-t-adhkar" href="https://samisaleh875-ai.github.io/adhkar/"><svg class="jn-ti" aria-hidden="true"><use href="#i-beads"/></svg><span class="jn-tl">الأذكار والرقية</span></a>
-<a class="tile jn-t jn-t-salah" href="https://samisaleh875-ai.github.io/prayer-times/"><svg class="jn-ti" aria-hidden="true"><use href="#i-clock"/></svg><span class="jn-tl">الصلاة ومواعيدها</span></a>
-<a class="tile jn-t jn-t-kids" href="https://samisaleh875-ai.github.io/kids/?v=2"><svg class="jn-ti" aria-hidden="true"><use href="#i-kids"/></svg><span class="jn-tl">ركن الأطفال</span></a>
-<a class="tile jn-t jn-t-radio" href="https://samisaleh875-ai.github.io/radio/"><svg class="jn-ti" aria-hidden="true"><use href="#i-radio"/></svg><span class="jn-tl">الإذاعة الإسلامية</span></a>
-<a class="tile jn-t jn-t-muraja3a" href="https://samisaleh875-ai.github.io/muraja3a/"><svg class="jn-ti" aria-hidden="true"><use href="#i-play"/></svg><span class="jn-tl">التسميع والتلاوات</span></a>
-<a class="tile jn-t jn-t-ulum" href="https://samisaleh875-ai.github.io/ulum/"><svg class="jn-ti" aria-hidden="true"><use href="#i-star8"/></svg><span class="jn-tl">العلوم الشرعية</span></a>
-<a class="tile jn-t jn-t-fatawa" href="https://samisaleh875-ai.github.io/fatawa/"><svg class="jn-ti" aria-hidden="true"><use href="#i-info"/></svg><span class="jn-tl">الفتاوى والإرشادات</span></a>
-<a class="tile jn-t jn-t-tadabbur" href="https://samisaleh875-ai.github.io/tadabbur/"><svg class="jn-ti" aria-hidden="true"><use href="#i-leaf"/></svg><span class="jn-tl">مقالات وخواطر</span></a>
-<a class="tile jn-t jn-t-sections" href="https://samisaleh875-ai.github.io/sections/"><svg class="jn-ti" aria-hidden="true"><use href="#i-grid"/></svg><span class="jn-tl">مزيد من الأقسام</span></a>
+<a class="tile jn-t jn-t-maktaba" href="https://samisaleh875-ai.github.io/maktaba/"><svg class="jn-ti" aria-hidden="true"><use href="#i-books"/></svg><span class="jn-tl">المكتبة<br>الإسلامية</span></a>
+<a class="tile jn-t jn-t-ulama" href="https://samisaleh875-ai.github.io/ulama/"><svg class="jn-ti" aria-hidden="true"><use href="#i-people"/></svg><span class="jn-tl">موسوعة<br>العلماء</span></a>
+<a class="tile jn-t jn-t-seera" href="https://samisaleh875-ai.github.io/seera/"><svg class="jn-ti" aria-hidden="true"><use href="#i-dome"/></svg><span class="jn-tl">السيرة<br>والتاريخ</span></a>
+<a class="tile jn-t jn-t-hadith" href="https://samisaleh875-ai.github.io/hadith"><svg class="jn-ti" aria-hidden="true"><use href="#i-scroll"/></svg><span class="jn-tl">الحديث<br>الشريف</span></a>
+<a class="tile jn-t jn-t-quran" href="https://samisaleh875-ai.github.io/quran/"><svg class="jn-ti" aria-hidden="true"><use href="#i-quran"/></svg><span class="jn-tl">القرآن الكريم<br>والتفسير</span></a>
+<a class="tile jn-t jn-t-adhkar" href="https://samisaleh875-ai.github.io/adhkar/"><svg class="jn-ti" aria-hidden="true"><use href="#i-beads"/></svg><span class="jn-tl">الأذكار<br>والرقية</span></a>
+<a class="tile jn-t jn-t-salah" href="https://samisaleh875-ai.github.io/prayer-times/"><svg class="jn-ti" aria-hidden="true"><use href="#i-clock"/></svg><span class="jn-tl">الصلاة<br>ومواعيدها</span></a>
+<a class="tile jn-t jn-t-kids" href="https://samisaleh875-ai.github.io/kids/?v=2"><svg class="jn-ti" aria-hidden="true"><use href="#i-kids"/></svg><span class="jn-tl">ركن<br>الأطفال</span></a>
+<a class="tile jn-t jn-t-radio" href="https://samisaleh875-ai.github.io/radio/"><svg class="jn-ti" aria-hidden="true"><use href="#i-radio"/></svg><span class="jn-tl">الإذاعة<br>الإسلامية</span></a>
+<a class="tile jn-t jn-t-muraja3a" href="https://samisaleh875-ai.github.io/muraja3a/"><svg class="jn-ti" aria-hidden="true"><use href="#i-play"/></svg><span class="jn-tl">التسميع<br>والتلاوات</span></a>
+<a class="tile jn-t jn-t-ulum" href="https://samisaleh875-ai.github.io/ulum/"><svg class="jn-ti" aria-hidden="true"><use href="#i-star8"/></svg><span class="jn-tl">العلوم<br>الشرعية</span></a>
+<a class="tile jn-t jn-t-fatawa" href="https://samisaleh875-ai.github.io/fatawa/"><svg class="jn-ti" aria-hidden="true"><use href="#i-info"/></svg><span class="jn-tl">الفتاوى<br>والإرشادات</span></a>
+<a class="tile jn-t jn-t-tadabbur" href="https://samisaleh875-ai.github.io/tadabbur/"><svg class="jn-ti" aria-hidden="true"><use href="#i-leaf"/></svg><span class="jn-tl">مقالات<br>وخواطر</span></a>
+<a class="tile jn-t jn-t-sections" href="https://samisaleh875-ai.github.io/sections/"><svg class="jn-ti" aria-hidden="true"><use href="#i-grid"/></svg><span class="jn-tl">مزيد<br>من الأقسام</span></a>
 </nav>
 <section class="stats" aria-label="أرقام الموسوعة">
     <div class="it"><svg><use href="#i-quran"/></svg><div><div class="n">١١٤</div><div class="t">سورة قرآنية</div></div></div>
@@ -1237,7 +1219,7 @@ body.light .jnd-city b{color:#0d2745}
       <span class="jnd-pill"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.6A8.5 8.5 0 1110.2 4.1a6.6 6.6 0 0010.3 10.5z"/></svg> الصلاة القادمة</span>
       <div class="jnd-name" id="jndName">الفجر</div>
       <div class="jnd-sub">باقي على الأذان</div>
-      <div class="jnd-count" id="jndCount">٧:١٧:٠٧</div>
+      <div class="jnd-count" id="jndCount">٦:٥٣:٤١</div>
       <div class="jnd-bar"><i id="jndFill" style="width:0%"></i><b id="jndDot" style="inset-inline-start:0%"></b></div>
       <div class="jnd-legend"><b id="jndEnd">—</b></div>
       <div class="jnd-foot">
