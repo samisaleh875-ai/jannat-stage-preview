@@ -1,5 +1,5 @@
 (function(){if(window.__jnHeroLoader)return;window.__jnHeroLoader=true;
-var s=document.createElement("script");s.src="js/hero-inject.js?v=9";s.async=false;document.head.appendChild(s);})();
+var s=document.createElement("script");s.src="js/hero-inject.js?v=11";s.async=false;document.head.appendChild(s);})();
 (function(){
 "use strict";
 function lang(){try{return localStorage.getItem("lg")==="en"?"en":"ar";}catch(e){return "ar";}}
