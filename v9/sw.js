@@ -1,6 +1,8 @@
 /* جَنَّة القرءان — Service Worker: العمل بدون إنترنت
    النسخة بتتغيّر مع كل تحديث للملف، والكاش القديم بيتشال لوحده. */
-var V = 'jannat-20261225-1';
+var V = 'jannat-v9-20261225-1';
+var AUDIO = 'jn-audio-v1';
+var KEEP = [V, AUDIO];
 
 var CORE = [
   './',
@@ -37,10 +39,16 @@ self.addEventListener('install', function (e) {
 self.addEventListener('activate', function (e) {
   e.waitUntil(
     caches.keys().then(function (ks) {
-      return Promise.all(ks.filter(function (k) { return k !== V; }).map(function (k) {
+      return Promise.all(ks.filter(function (k) { return KEEP.indexOf(k) < 0; }).map(function (k) {
         return caches.delete(k);
       }));
-    }).then(function () { return self.clients.claim(); })
+    })
+    .then(function () { return self.clients.claim(); })
+    .then(function () {
+      return self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(function (list) {
+        list.forEach(function (c) { try { c.postMessage({ type: 'sw-activated', v: V }); } catch (err) {} });
+      });
+    })
   );
 });
 
@@ -62,6 +70,22 @@ self.addEventListener('fetch', function (e) {
   /* مش بنتدخّل في أي مصدر خارجي، ولا في طلبات الصوت اللي فيها range. */
   if (u.origin !== location.origin) { return; }
   if (req.headers.get('range')) { return; }
+
+  /* الصوت: كاش أولًا، عشان التلاوة تشتغل أوفلاين بعد أول تشغيل. */
+  if (/\.mp3$/i.test(u.pathname)) {
+    e.respondWith(
+      caches.open(AUDIO).then(function (c) {
+        return c.match(req, { ignoreSearch: true }).then(function (hit) {
+          if (hit) { return hit; }
+          return fetch(req).then(function (res) {
+            if (res && res.ok) { c.put(req, res.clone()).catch(function () {}); }
+            return res;
+          });
+        });
+      })
+    );
+    return;
+  }
 
   if (req.mode === 'navigate') {
     e.respondWith(
