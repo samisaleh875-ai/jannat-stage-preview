@@ -1011,3 +1011,24 @@ html[data-jn-ds] body.light .jnd-chip{
   background:#eef3f9!important;border-color:#c9d6e5!important}
 html[data-jn-ds] body.light .jnd-chip *{color:#16273a!important}
 html[data-jn-ds] body.light .jnd-qdir{color:#8a6620!important}
+
+/* ===== كروت الأقسام بصور cards-img (كل مربع = صورته) ===== */
+html[data-jn-ds] nav.tiles .tile.jn-t{
+  padding:0!important;height:auto!important;min-height:0!important;
+  aspect-ratio:307/341!important;overflow:hidden!important;display:block!important;
+  background:#0b1a2e!important;border:1px solid rgba(201,162,76,.5)!important;
+  border-radius:16px!important;position:relative!important;gap:0!important;
+  box-shadow:0 6px 18px rgba(3,10,22,.35)!important;
+}
+html[data-jn-ds] nav.tiles .tile.jn-t .jn-ti{
+  width:100%!important;height:100%!important;max-width:none!important;min-width:0!important;
+  object-fit:cover!important;object-position:50% 50%!important;display:block!important;
+  border-radius:0!important;color:inherit!important;flex:none!important;
+}
+html[data-jn-ds] nav.tiles .tile.jn-t .jn-tl{
+  position:absolute!important;width:1px!important;height:1px!important;margin:-1px!important;
+  padding:0!important;overflow:hidden!important;clip:rect(0 0 0 0)!important;
+  clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important;
+}
+html[data-jn-ds] nav.tiles .tile.jn-t:hover{transform:translateY(-2px)!important;border-color:rgba(233,201,138,.9)!important}
+html[data-jn-ds] body.light nav.tiles .tile.jn-t{border-color:rgba(168,129,58,.55)!important;box-shadow:0 6px 16px rgba(20,35,55,.14)!important}
