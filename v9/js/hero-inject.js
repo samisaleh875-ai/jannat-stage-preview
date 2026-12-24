@@ -25,6 +25,7 @@ box-shadow:0 0 0 1px rgba(226,193,118,.5) inset,0 8px 20px rgba(0,0,0,.35);color
 .jnh2-b:hover{transform:translateY(-2px);border-color:rgba(150,210,255,.9)}
 .jnh2-b img{width:30px;height:30px}
 .jnh2-b span{font-size:clamp(12px,1.4vw,14px);color:#fff}
+.jnh2-prayer:empty{display:none}
 .jnh2-prayer{max-width:1100px;margin:16px auto 0;padding:0 16px}
 .jnh2-prayer .jn-htime{background:linear-gradient(180deg,#0b1e36,#08172c);border:1px solid rgba(226,193,118,.4);border-radius:16px;padding:14px 18px;color:#eef4fc}
 @media(max-width:820px){
@@ -42,8 +43,7 @@ box-shadow:0 0 0 1px rgba(226,193,118,.5) inset,0 8px 20px rgba(0,0,0,.35);color
 var HTML=`<section class="jnh2" aria-label="جنة القرءان">
   <div class="jnh2-orn" aria-hidden="true"></div>
   <div class="jnh2-media"><img src="hero/mosque.jpg" alt="" loading="eager" decoding="async"></div>
-  <div class="jnh2-arch" aria-hidden="true"></div>
-  <div class="jnh2-txt">
+    <div class="jnh2-txt">
     <img class="jnh2-em" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMDI0IDgyMCIgd2lkdGg9IjEwMjQiIGhlaWdodD0iODIwIj4KICA8ZGVmcz4KICAgIDxsaW5lYXJHcmFkaWVudCBpZD0iZ29sZCIgeDE9IjAuMSIgeTE9IjAiIHgyPSIwLjkiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRkZFOUI0Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC4zMCIgc3RvcC1jb2xvcj0iI0Y2Q0U4NSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjAuNjIiIHN0b3AtY29sb3I9IiNFMEE5NDUiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjQkU4NjI5Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJnb2xkMiIgeDE9IjAuMiIgeTE9IjAiIHgyPSIwLjgiIHkyPSIxIj4KICAgICAgPHN0b3Agb2Zmc2V0PSIwIiBzdG9wLWNvbG9yPSIjRkZERkEwIi8+CiAgICAgIDxzdG9wIG9mZnNldD0iMC40NSIgc3RvcC1jb2xvcj0iI0VGQzA3MiIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjEiIHN0b3AtY29sb3I9IiNDMDhCMkMiLz4KICAgIDwvbGluZWFyR3JhZGllbnQ+CiAgICA8bWFzayBpZD0iY3JlcyI+CiAgICAgIDxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSIxMDI0IiBoZWlnaHQ9IjgyMCIgZmlsbD0iI2ZmZiIvPgogICAgICA8Y2lyY2xlIGN4PSI1MjQiIGN5PSIyNzciIHI9IjE2IiBmaWxsPSIjMDAwIi8+CiAgICA8L21hc2s+CiAgPC9kZWZzPgoKICA8IS0tIG91dGVyIG9nZWUgYXJjaCAtLT4KICA8cGF0aCBkPSJNIDExNiA2MDYKICAgICAgICAgICBMIDExNiA0NDIKICAgICAgICAgICBDIDExNiAzMzAgMTk2IDI1MCAzMDAgMjEyCiAgICAgICAgICAgQyAzNzIgMTg2IDQ1MiAxNTQgNTEyIDg2CiAgICAgICAgICAgQyA1NzIgMTU0IDY1MiAxODYgNzI0IDIxMgogICAgICAgICAgIEMgODI4IDI1MCA5MDggMzMwIDkwOCA0NDIKICAgICAgICAgICBMIDkwOCA2MDYiCiAgICAgICAgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2dvbGQpIiBzdHJva2Utd2lkdGg9IjMwIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIiBzdHJva2UtbGluZWNhcD0iYnV0dCIvPgoKICA8IS0tIGlubmVyIG1paHJhYiAtLT4KICA8cGF0aCBkPSJNIDQwOCA1NTYgTCA0MDggNDUyIEMgNDA4IDQwMCA0NDIgMzcyIDQ3NiAzNDQgQyA0OTIgMzMwIDUwNCAzMTYgNTEyIDMwMAogICAgICAgICAgIEMgNTIwIDMxNiA1MzIgMzMwIDU0OCAzNDQgQyA1ODIgMzcyIDYxNiA0MDAgNjE2IDQ1MiBMIDYxNiA1NTYiCiAgICAgICAgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ1cmwoI2dvbGQyKSIgc3Ryb2tlLXdpZHRoPSIxNSIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciIvPgogIDxjaXJjbGUgY3g9IjUxMiIgY3k9IjI4MSIgcj0iMTciIGZpbGw9InVybCgjZ29sZDIpIiBtYXNrPSJ1cmwoI2NyZXMpIi8+CgogIDwhLS0gb3BlbiBib29rIC0tPgogIDxnIGZpbGw9InVybCgjZ29sZCkiPgogICAgPHBhdGggZD0iTSA1MTIgNTU2IEMgNDI0IDUyMCAzMDYgNTEyIDE5NiA1MzIgTCAzMCA2NzQgQyAxNzYgNjQ0IDM3NiA2NjggNTEyIDc1MiBaIi8+CiAgICA8cGF0aCBkPSJNIDUxMiA1NTYgQyA2MDAgNTIwIDcxOCA1MTIgODI4IDUzMiBMIDk5NCA2NzQgQyA4NDggNjQ0IDY0OCA2NjggNTEyIDc1MiBaIi8+CiAgPC9nPgogIDxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0ZGRjBDOSIgc3Ryb2tlLXdpZHRoPSI5IiBvcGFjaXR5PSIwLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCI+CiAgICA8cGF0aCBkPSJNIDUxMiA1NTYgQyA0MjQgNTIwIDMwNiA1MTIgMTk2IDUzMiIvPgogICAgPHBhdGggZD0iTSA1MTIgNTU2IEMgNjAwIDUyMCA3MTggNTEyIDgyOCA1MzIiLz4KICA8L2c+CiAgPGcgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOEE1QTE2IiBzdHJva2Utd2lkdGg9IjciIG9wYWNpdHk9IjAuMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0gMjQwIDU2MiBDIDMzNiA1NTIgNDQ0IDU4MiA1MTIgNjI2Ii8+CiAgICA8cGF0aCBkPSJNIDc4NCA1NjIgQyA2ODggNTUyIDU4MCA1ODIgNTEyIDYyNiIvPgogIDwvZz4KICA8ZyBmaWxsPSJub25lIiBzdHJva2U9IiNGRkYwQzkiIHN0cm9rZS13aWR0aD0iNyIgb3BhY2l0eT0iMC4zNSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIj4KICAgIDxwYXRoIGQ9Ik0gNTEyIDU5MCBDIDQzMiA1NjAgMzMwIDU1MCAyMzIgNTY2Ii8+CiAgICA8cGF0aCBkPSJNIDUxMiA1OTAgQyA1OTIgNTYwIDY5NCA1NTAgNzkyIDU2NiIvPgogIDwvZz4KICA8cGF0aCBkPSJNIDUxMiA3MDAgViA3NDQiIHN0cm9rZT0idXJsKCNnb2xkMikiIHN0cm9rZS13aWR0aD0iMTUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxwYXRoIGQ9Ik0gNzQgNDcwIFYgNTI4IiBzdHJva2U9InVybCgjZ29sZDIpIiBzdHJva2Utd2lkdGg9IjEyIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8cGF0aCBkPSJNIDk1MCA0NzAgViA1MjgiIHN0cm9rZT0idXJsKCNnb2xkMikiIHN0cm9rZS13aWR0aD0iMTIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K" alt="">
     <h1 class="jnh2-title">جنة القرءان</h1>
     <p class="jnh2-l1">المصحف الشريف كاملاً بالرسم العثماني</p>
@@ -65,7 +65,7 @@ function go(){
   var holder=document.createElement('div');holder.innerHTML=HTML;
   var prayerOld=old.querySelector('.jn-htime');
   var pbox=holder.querySelector('.jnh2-prayer');
-  if(prayerOld&&pbox){pbox.appendChild(prayerOld);}
+  if(prayerOld&&pbox&&prayerOld.textContent.trim().length>3){pbox.appendChild(prayerOld);}else if(pbox){pbox.style.display='none';}
   old.parentNode.replaceChild(holder,old);
   var st=document.createElement('style');st.textContent=CSS;document.head.appendChild(st);
   var w=document.querySelector('.jn-hwelcome');if(w){w.style.display='none';}
