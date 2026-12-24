@@ -8,6 +8,7 @@ var CORE = [
   'salah.html',
   'ayah.html',
   'daftar.html',
+  'zakat.html',
   'offline.html',
   'janna-theme.css',
   'sami-colors.css',
