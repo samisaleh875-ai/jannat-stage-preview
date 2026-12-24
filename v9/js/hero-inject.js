@@ -20,8 +20,8 @@ background-image:linear-gradient(180deg,#FFE9B4 0%,#E7C77F 48%,#B8812A 100%);
 filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
 .jnh2-l1,.jnh2-l2{margin:0;color:#fff;font-size:clamp(14px,2vw,21px);line-height:1.75}
 .jnh2-l2{color:#e9eff7}
-.jnh2-btns{display:inline-flex;gap:10px;flex-wrap:nowrap;justify-content:center;margin-top:20px;width:auto}
-.jnh2-b{display:flex;flex-direction:column;align-items:center;gap:9px;flex:0 0 auto;min-width:92px;max-width:118px;padding:10px 12px 8px;border-radius:14px;
+.jnh2-btns{display:flex;gap:10px;flex-wrap:nowrap;justify-content:center;margin-top:20px;width:100%}
+.jnh2-b{display:flex;flex-direction:column;align-items:center;gap:9px;flex:1 1 0;min-width:0;max-width:118px;padding:10px 12px 8px;border-radius:14px;
 background:linear-gradient(180deg,#0e2138,#0a1728);border:2px solid rgba(201,162,39,.85);
 box-shadow:0 0 0 1px rgba(226,193,118,.45) inset,0 0 14px rgba(120,180,255,.25),0 8px 20px rgba(0,0,0,.35);color:#fff;text-decoration:none;transition:transform .15s}
 .jnh2-b:hover{transform:translateY(-2px);border-color:rgba(150,210,255,.9)}
@@ -30,9 +30,12 @@ box-shadow:0 0 0 1px rgba(226,193,118,.45) inset,0 0 14px rgba(120,180,255,.25),
 .jnh2-prayer:empty{display:none}
 .jnh2-prayer{max-width:1100px;margin:16px auto 0;padding:0 16px}
 .jnh2-prayer .jn-htime{background:linear-gradient(180deg,#0b1e36,#08172c);border:1px solid rgba(226,193,118,.4);border-radius:16px;padding:14px 18px;color:#eef4fc}
+@media(max-width:1000px){.jnh2-b img{width:26px;height:26px}.jnh2-b span{font-size:12px}.jnh2-b{gap:6px;padding:8px 4px 6px}}
 @media(max-width:820px){
  .jnh2{flex-direction:column;min-height:0}
- .jnh2-media{position:relative;inset:auto;right:auto;left:auto;width:100%;height:210px;max-width:100%;order:2}
+ .jnh2-media{position:relative;inset:auto;right:auto;left:auto;width:100%;height:200px;max-width:100%;order:2}
+ .jnh2-archline{display:none}
+ .jnh2-media img{-webkit-mask-image:none;mask-image:none;object-fit:cover;object-position:center 25%}
  .jnh2-media:after{background:linear-gradient(180deg,#0B1A2E 0%,rgba(11,26,46,0) 55%)}
  .jnh2-arch{display:none}
  .jnh2-media img{object-fit:cover;object-position:center 22%}
