@@ -76,7 +76,7 @@ footer{border-top:1px solid var(--line);padding:18px;text-align:center;color:var
 
 <section class="card">
   <h2>مواقيت اليوم</h2>
-  <p class="sub" id="mtxt">مواقيت محسوبة على طريقة الهيئة المصرية العامة للمساحة — القاهرة.</p>
+  <p class="sub" id="mtxt">مواقيت محسوبة على طريقة الهيئة المصرية العامة للمساحة — دسوق.</p>
   <div class="times" id="times"></div>
   <div class="now"><span>الوقت الآن <b id="clock">--:--</b></span><span id="next"></span><button class="btn" id="geo">حدّد مدينتي</button></div>
 </section>
@@ -139,7 +139,7 @@ footer{border-top:1px solid var(--line);padding:18px;text-align:center;color:var
 "use strict";
 var P=[["Fajr","الفجر"],["Dhuhr","الظهر"],["Asr","العصر"],["Maghrib","المغرب"],["Isha","العشاء"]];
 var KEY="jn-salah-v1";
-var S={days:{},tasbih:{},target:33,phrase:"سبحان الله",notify:false,loc:{lat:30.0444196,lon:31.2357116,name:"القاهرة"}};
+var S={days:{},tasbih:{},target:33,phrase:"سبحان الله",notify:false,loc:{lat:31.1333,lon:30.65,name:"دسوق"}};
 try{var raw=localStorage.getItem(KEY);if(raw){var o=JSON.parse(raw);for(var k in o){S[k]=o[k];}}}catch(e){}
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
 function ar(n){return String(n).replace(/[0-9]/g,function(d){return "٠١٢٣٤٥٦٧٨٩"[+d];});}
