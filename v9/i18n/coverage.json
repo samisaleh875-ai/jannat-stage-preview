@@ -1,0 +1,412 @@
+{
+ "generated_from": "i18n/ar-en.json",
+ "keys_total": 2237,
+ "pages_total": 67,
+ "strings_total": 5141,
+ "strings_keyed": 2364,
+ "strings_arabic_left": 2777,
+ "pages": [
+  {
+   "page": "qaall/index.html",
+   "visible": 395,
+   "keyed": 23,
+   "arabic_left": 372
+  },
+  {
+   "page": "map/index.html",
+   "visible": 405,
+   "keyed": 118,
+   "arabic_left": 287
+  },
+  {
+   "page": "fatawa/index.html",
+   "visible": 218,
+   "keyed": 23,
+   "arabic_left": 195
+  },
+  {
+   "page": "asbab/index.html",
+   "visible": 186,
+   "keyed": 3,
+   "arabic_left": 183
+  },
+  {
+   "page": "m3jam/index.html",
+   "visible": 159,
+   "keyed": 9,
+   "arabic_left": 150
+  },
+  {
+   "page": "alam/index.html",
+   "visible": 163,
+   "keyed": 24,
+   "arabic_left": 139
+  },
+  {
+   "page": "masader/index.html",
+   "visible": 176,
+   "keyed": 42,
+   "arabic_left": 134
+  },
+  {
+   "page": "nawawi/index.html",
+   "visible": 174,
+   "keyed": 42,
+   "arabic_left": 132
+  },
+  {
+   "page": "qiraat/index.html",
+   "visible": 129,
+   "keyed": 5,
+   "arabic_left": 124
+  },
+  {
+   "page": "quran.html",
+   "visible": 224,
+   "keyed": 121,
+   "arabic_left": 103
+  },
+  {
+   "page": "asmaa/index.html",
+   "visible": 107,
+   "keyed": 6,
+   "arabic_left": 101
+  },
+  {
+   "page": "app/index.html",
+   "visible": 275,
+   "keyed": 177,
+   "arabic_left": 98
+  },
+  {
+   "page": "hadith/index.html",
+   "visible": 126,
+   "keyed": 39,
+   "arabic_left": 87
+  },
+  {
+   "page": "mawsu/index.html",
+   "visible": 89,
+   "keyed": 4,
+   "arabic_left": 85
+  },
+  {
+   "page": "langs/index.html",
+   "visible": 66,
+   "keyed": 10,
+   "arabic_left": 56
+  },
+  {
+   "page": "khaled-mohamed-khaled/index.html",
+   "visible": 57,
+   "keyed": 8,
+   "arabic_left": 49
+  },
+  {
+   "page": "books/index.html",
+   "visible": 71,
+   "keyed": 26,
+   "arabic_left": 45
+  },
+  {
+   "page": "lugha/index.html",
+   "visible": 48,
+   "keyed": 3,
+   "arabic_left": 45
+  },
+  {
+   "page": "learn/index.html",
+   "visible": 50,
+   "keyed": 10,
+   "arabic_left": 40
+  },
+  {
+   "page": "ad3iya/index.html",
+   "visible": 35,
+   "keyed": 3,
+   "arabic_left": 32
+  },
+  {
+   "page": "irth/index.html",
+   "visible": 36,
+   "keyed": 6,
+   "arabic_left": 30
+  },
+  {
+   "page": "duaa/index.html",
+   "visible": 40,
+   "keyed": 12,
+   "arabic_left": 28
+  },
+  {
+   "page": "privacy.html",
+   "visible": 35,
+   "keyed": 10,
+   "arabic_left": 25
+  },
+  {
+   "page": "manasik/index.html",
+   "visible": 28,
+   "keyed": 8,
+   "arabic_left": 20
+  },
+  {
+   "page": "muraja3a/index.html",
+   "visible": 30,
+   "keyed": 11,
+   "arabic_left": 19
+  },
+  {
+   "page": "muhtadi/index.html",
+   "visible": 20,
+   "keyed": 3,
+   "arabic_left": 17
+  },
+  {
+   "page": "charity/index.html",
+   "visible": 18,
+   "keyed": 4,
+   "arabic_left": 14
+  },
+  {
+   "page": "apps (2).html",
+   "visible": 27,
+   "keyed": 14,
+   "arabic_left": 13
+  },
+  {
+   "page": "copyright.html",
+   "visible": 16,
+   "keyed": 3,
+   "arabic_left": 13
+  },
+  {
+   "page": "fatwa/index.html",
+   "visible": 22,
+   "keyed": 10,
+   "arabic_left": 12
+  },
+  {
+   "page": "preview-prayer/index.html",
+   "visible": 19,
+   "keyed": 7,
+   "arabic_left": 12
+  },
+  {
+   "page": "radio.html",
+   "visible": 286,
+   "keyed": 276,
+   "arabic_left": 10
+  },
+  {
+   "page": "search.html",
+   "visible": 15,
+   "keyed": 6,
+   "arabic_left": 9
+  },
+  {
+   "page": "tasbeeh.html",
+   "visible": 18,
+   "keyed": 9,
+   "arabic_left": 9
+  },
+  {
+   "page": "about/index.html",
+   "visible": 23,
+   "keyed": 15,
+   "arabic_left": 8
+  },
+  {
+   "page": "heritage/index.html",
+   "visible": 11,
+   "keyed": 3,
+   "arabic_left": 8
+  },
+  {
+   "page": "adhkar/index.html",
+   "visible": 184,
+   "keyed": 177,
+   "arabic_left": 7
+  },
+  {
+   "page": "ayah/index.html",
+   "visible": 23,
+   "keyed": 16,
+   "arabic_left": 7
+  },
+  {
+   "page": "contact.html",
+   "visible": 10,
+   "keyed": 4,
+   "arabic_left": 6
+  },
+  {
+   "page": "khatma/index.html",
+   "visible": 17,
+   "keyed": 11,
+   "arabic_left": 6
+  },
+  {
+   "page": "terms.html",
+   "visible": 13,
+   "keyed": 7,
+   "arabic_left": 6
+  },
+  {
+   "page": "kids/index.html",
+   "visible": 26,
+   "keyed": 21,
+   "arabic_left": 5
+  },
+  {
+   "page": "stats.html",
+   "visible": 7,
+   "keyed": 2,
+   "arabic_left": 5
+  },
+  {
+   "page": "qasas/index.html",
+   "visible": 6,
+   "keyed": 3,
+   "arabic_left": 3
+  },
+  {
+   "page": "adhkar.html",
+   "visible": 10,
+   "keyed": 8,
+   "arabic_left": 2
+  },
+  {
+   "page": "apps/index.html",
+   "visible": 2,
+   "keyed": 0,
+   "arabic_left": 2
+  },
+  {
+   "page": "ayah-week/index.html",
+   "visible": 6,
+   "keyed": 4,
+   "arabic_left": 2
+  },
+  {
+   "page": "favorites/index.html",
+   "visible": 24,
+   "keyed": 22,
+   "arabic_left": 2
+  },
+  {
+   "page": "kids.html",
+   "visible": 2,
+   "keyed": 0,
+   "arabic_left": 2
+  },
+  {
+   "page": "lib.html",
+   "visible": 2,
+   "keyed": 0,
+   "arabic_left": 2
+  },
+  {
+   "page": "moallem/index.html",
+   "visible": 123,
+   "keyed": 121,
+   "arabic_left": 2
+  },
+  {
+   "page": "offline.html",
+   "visible": 4,
+   "keyed": 2,
+   "arabic_left": 2
+  },
+  {
+   "page": "prayer.html",
+   "visible": 2,
+   "keyed": 0,
+   "arabic_left": 2
+  },
+  {
+   "page": "problems/index.html",
+   "visible": 6,
+   "keyed": 4,
+   "arabic_left": 2
+  },
+  {
+   "page": "404.html",
+   "visible": 3,
+   "keyed": 2,
+   "arabic_left": 1
+  },
+  {
+   "page": "asma/index.html",
+   "visible": 306,
+   "keyed": 305,
+   "arabic_left": 1
+  },
+  {
+   "page": "balad/index.html",
+   "visible": 12,
+   "keyed": 11,
+   "arabic_left": 1
+  },
+  {
+   "page": "contact/index.html",
+   "visible": 2,
+   "keyed": 1,
+   "arabic_left": 1
+  },
+  {
+   "page": "hadith.html",
+   "visible": 1,
+   "keyed": 0,
+   "arabic_left": 1
+  },
+  {
+   "page": "hifz/index.html",
+   "visible": 311,
+   "keyed": 310,
+   "arabic_left": 1
+  },
+  {
+   "page": "prayer-now/index.html",
+   "visible": 1,
+   "keyed": 0,
+   "arabic_left": 1
+  },
+  {
+   "page": "ruqya.html",
+   "visible": 23,
+   "keyed": 22,
+   "arabic_left": 1
+  },
+  {
+   "page": "index.html",
+   "visible": 99,
+   "keyed": 99,
+   "arabic_left": 0
+  },
+  {
+   "page": "maktaba/index.html",
+   "visible": 76,
+   "keyed": 76,
+   "arabic_left": 0
+  },
+  {
+   "page": "cards/index.html",
+   "visible": 2,
+   "keyed": 2,
+   "arabic_left": 0
+  },
+  {
+   "page": "prayer-times/index.html",
+   "visible": 30,
+   "keyed": 30,
+   "arabic_left": 0
+  },
+  {
+   "page": "tafsir.html",
+   "visible": 11,
+   "keyed": 11,
+   "arabic_left": 0
+  }
+ ]
+}
