@@ -1032,3 +1032,8 @@ html[data-jn-ds] nav.tiles .tile.jn-t .jn-tl{
 }
 html[data-jn-ds] nav.tiles .tile.jn-t:hover{transform:translateY(-2px)!important;border-color:rgba(233,201,138,.9)!important}
 html[data-jn-ds] body.light nav.tiles .tile.jn-t{border-color:rgba(168,129,58,.55)!important;box-shadow:0 6px 16px rgba(20,35,55,.14)!important}
+
+/* v9 card fix: الصورة تملأ الكارت، الأيقونة الخطية تختفي */
+.tiles .tile{position:relative!important;overflow:hidden!important}
+.tiles .tile img.jn-ti{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover!important;display:block!important}
+.tiles .tile svg.jn-ti{display:none!important}
