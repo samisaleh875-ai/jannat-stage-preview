@@ -451,7 +451,9 @@ function bind(){
   };
   ['ssel','asel'].forEach(function(id){var el=document.getElementById(id);if(el){el.addEventListener('change',function(){setTimeout(render,400);});}});
 }
-function start(){render();bind();setTimeout(render,1500);}
+var lastKey="";
+function poll(){var k=key();if(k!==lastKey){lastKey=k;render();}}
+function start(){render();bind();lastKey=key();setInterval(poll,700);setTimeout(function(){lastKey="";},1200);}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
 </script>
