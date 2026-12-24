@@ -1,0 +1,1898 @@
+{
+ "home.hero.welcome": {
+  "ar": "مرحبًا بك في",
+  "en": "Welcome to"
+ },
+ "home.hero.brand": {
+  "ar": "جنة القرءان",
+  "en": "Jannat Al-Quran"
+ },
+ "home.hero.lead": {
+  "ar": "موسوعة إسلامية رقمية شاملة .. للقرآن الكريم وعلومه .. والتفسير .. والحديث .. والعلوم الشرعية والمعرفة الإسلامية في مكان واحد",
+  "en": "A complete digital Islamic encyclopedia: the Holy Quran and its sciences, tafsir, hadith, the Islamic sciences and Islamic knowledge, all in one place."
+ },
+ "chrome.tagline": {
+  "ar": "الموسوعة الإسلامية الشاملة",
+  "en": "The comprehensive Islamic encyclopedia"
+ },
+ "nav.sections": {
+  "ar": "الأقسام",
+  "en": "Sections"
+ },
+ "nav.favorites": {
+  "ar": "المفضلة",
+  "en": "Favorites"
+ },
+ "nav.about": {
+  "ar": "عن الموقع",
+  "en": "About"
+ },
+ "home.hero.city": {
+  "ar": "القاهرة",
+  "en": "Cairo"
+ },
+ "home.hero.prayer_label": {
+  "ar": "مواقيت الصلاة اليوم",
+  "en": "Today's prayer times"
+ },
+ "home.hero.next_prayer": {
+  "ar": "متبقي على الفجر",
+  "en": "Time left until Fajr"
+ },
+ "prayer.fajr": {
+  "ar": "الفجر",
+  "en": "Fajr"
+ },
+ "home.hero.title": {
+  "ar": "مرحبا بك في جنة القرءان",
+  "en": "Welcome to Jannat Al-Quran"
+ },
+ "btn.start_reading": {
+  "ar": "ابدأ القراءة",
+  "en": "Start reading"
+ },
+ "btn.use_my_location": {
+  "ar": "استخدم موقعي",
+  "en": "Use my location"
+ },
+ "label.city": {
+  "ar": "المدينة",
+  "en": "City"
+ },
+ "label.calc_method": {
+  "ar": "طريقة الحساب",
+  "en": "Calculation method"
+ },
+ "geo.egypt": {
+  "ar": "مصر",
+  "en": "Egypt"
+ },
+ "geo.umm_al_qura": {
+  "ar": "أم القرى",
+  "en": "Umm al-Qura"
+ },
+ "geo.mwl": {
+  "ar": "رابطة العالم الإسلامي",
+  "en": "Muslim World League"
+ },
+ "home.prayer.now_time": {
+  "ar": "العشاء٠٧:١٩ م",
+  "en": "Isha 07:19 PM"
+ },
+ "prayer.isha": {
+  "ar": "العشاء",
+  "en": "Isha"
+ },
+ "common.time_example": {
+  "ar": "٠٧:١٩ م",
+  "en": "07:19 PM"
+ },
+ "home.prayer.remaining_until": {
+  "ar": "متبقى على الفجر",
+  "en": "Time left until Fajr"
+ },
+ "common.clock_example": {
+  "ar": "٨:١٧:٢٦",
+  "en": "8:17:26"
+ },
+ "tile.maktaba": {
+  "ar": "المكتبةالإسلامية",
+  "en": "Islamic Library"
+ },
+ "tile.ulama": {
+  "ar": "موسوعةالعلماء",
+  "en": "Scholars' Encyclopedia"
+ },
+ "tile.seera": {
+  "ar": "السيرةوالتاريخ",
+  "en": "Seerah & History"
+ },
+ "tile.hadith": {
+  "ar": "الحديثالشريف",
+  "en": "Hadith"
+ },
+ "tile.quran": {
+  "ar": "القرآن الكريموالتفسير",
+  "en": "The Quran & Tafsir"
+ },
+ "tile.adhkar": {
+  "ar": "الأذكاروالرقية",
+  "en": "Adhkar & Ruqyah"
+ },
+ "tile.salah": {
+  "ar": "الصلاةومواعيدها",
+  "en": "Prayer & Its Times"
+ },
+ "tile.kids": {
+  "ar": "ركنالأطفال",
+  "en": "Kids' Corner"
+ },
+ "tile.radio": {
+  "ar": "الإذاعةالإسلامية",
+  "en": "Islamic Radio"
+ },
+ "tile.tasmi3": {
+  "ar": "التسميعوالتلاوات",
+  "en": "Recitation & Tasmi'"
+ },
+ "tile.ulum": {
+  "ar": "العلومالشرعية",
+  "en": "Islamic Sciences"
+ },
+ "tile.fatawa": {
+  "ar": "الفتاوىوالإرشادات",
+  "en": "Fatwas & Guidance"
+ },
+ "tile.tadabbur": {
+  "ar": "مقالاتوخواطر",
+  "en": "Articles & Reflections"
+ },
+ "tile.sections": {
+  "ar": "مزيدمن الأقسام",
+  "en": "More Sections"
+ },
+ "stats.surahs_value": {
+  "ar": "١١٤",
+  "en": "114"
+ },
+ "stats.surahs": {
+  "ar": "سورة قرآنية",
+  "en": "Surahs"
+ },
+ "stats.ayahs_value": {
+  "ar": "٦٢٣٦",
+  "en": "6,236"
+ },
+ "stats.ayahs": {
+  "ar": "آية كريمة",
+  "en": "Verses"
+ },
+ "stats.hundreds": {
+  "ar": "مئات",
+  "en": "Hundreds"
+ },
+ "stats.books": {
+  "ar": "من الكتب والمراجع",
+  "en": "of books and references"
+ },
+ "stats.encyclopedia": {
+  "ar": "موسوعة",
+  "en": "Encyclopedia"
+ },
+ "stats.growing": {
+  "ar": "متجددة ومتطورة باستمرار",
+  "en": "Always growing and improving"
+ },
+ "home.prayer.next_label": {
+  "ar": "الصلاة القادمة",
+  "en": "Next prayer"
+ },
+ "home.prayer.time_to_adhan": {
+  "ar": "باقي على الأذان",
+  "en": "Time left until the adhan"
+ },
+ "home.prayer.adhan_chip": {
+  "ar": "أذان ——",
+  "en": "Adhan"
+ },
+ "home.prayer.adhan_chip_short": {
+  "ar": "أذان —",
+  "en": "Adhan"
+ },
+ "btn.enable_adhan": {
+  "ar": "تفعيل الأذان",
+  "en": "Enable adhan"
+ },
+ "home.hijri.title": {
+  "ar": "التقويم الهجري",
+  "en": "Hijri calendar"
+ },
+ "home.hijri.gregorian": {
+  "ar": "الميلادي—",
+  "en": "Gregorian"
+ },
+ "label.gregorian": {
+  "ar": "الميلادي",
+  "en": "Gregorian"
+ },
+ "home.qibla.title": {
+  "ar": "القبلة",
+  "en": "Qibla"
+ },
+ "home.qibla.degrees": {
+  "ar": "١٣٦°",
+  "en": "136°"
+ },
+ "home.qibla.degrees_short": {
+  "ar": "١٣٦",
+  "en": "136"
+ },
+ "home.qibla.from_north": {
+  "ar": "من الشمال",
+  "en": "from north"
+ },
+ "home.qibla.towards_makkah": {
+  "ar": "باتجاه مكة المكرمة",
+  "en": "Towards Makkah"
+ },
+ "home.prayer_times.title": {
+  "ar": "مواقيت الصلاة",
+  "en": "Prayer times"
+ },
+ "btn.view_all": {
+  "ar": "عرض الكل",
+  "en": "See all"
+ },
+ "home.prayer_times.in_city": {
+  "ar": "بتوقيت القاهرة",
+  "en": "Cairo time"
+ },
+ "home.clock.title": {
+  "ar": "الساعة الآن",
+  "en": "Current time"
+ },
+ "home.cta.quran": {
+  "ar": "القرءان الكريمالقرءان الكريم",
+  "en": "The Holy Quran"
+ },
+ "home.cta.quran_short": {
+  "ar": "القرءان الكريم",
+  "en": "The Holy Quran"
+ },
+ "footer.sadaqa": {
+  "ar": "صدقة جارية عن سامي صالح ووالديه وإخوته، تقبل الله منهم",
+  "en": "A continuing charity on behalf of Sami Saleh, his parents and his siblings. May Allah accept it from them."
+ },
+ "footer.copyright": {
+  "ar": "© ٢٠٢٦ سامي صالح — جميع الحقوق محفوظة",
+  "en": "© 2026 Sami Saleh — All rights reserved."
+ },
+ "footer.apps": {
+  "ar": "تطبيقاتي",
+  "en": "My apps"
+ },
+ "footer.contact": {
+  "ar": "اتصل بنا",
+  "en": "Contact us"
+ },
+ "footer.copyright_page": {
+  "ar": "حقوق الملكية",
+  "en": "Copyright"
+ },
+ "footer.privacy": {
+  "ar": "الخصوصية",
+  "en": "Privacy"
+ },
+ "footer.terms": {
+  "ar": "الشروط",
+  "en": "Terms"
+ },
+ "footer.app": {
+  "ar": "التطبيق",
+  "en": "The app"
+ },
+ "footer.all_links": {
+  "ar": "كل روابطي",
+  "en": "All my links"
+ },
+ "footer.counts": {
+  "ar": "٠زائر·٠اليوم·٠تحميل",
+  "en": "0 visitors · 0 today · 0 downloads"
+ },
+ "footer.visitors": {
+  "ar": "زائر",
+  "en": "visitors"
+ },
+ "footer.today": {
+  "ar": "اليوم",
+  "en": "today"
+ },
+ "footer.downloads": {
+  "ar": "تحميل",
+  "en": "downloads"
+ },
+ "palette.title": {
+  "ar": "لون الموقع",
+  "en": "Site theme"
+ },
+ "palette.desc": {
+  "ar": "اختار اللي يريّح عينك. الاختيار بيتحفظ على جهازك.",
+  "en": "Pick whichever is easiest on your eyes. Your choice is saved on your device."
+ },
+ "meta.description": {
+  "ar": "جنة القرءان: موسوعة إسلامية رقمية شاملة للقرآن الكريم وعلومه والتفسير والحديث والعلوم الشرعية والمعرفة الإسلامية في مكان واحد.",
+  "en": "Jannat Al-Quran: a complete digital Islamic encyclopedia covering the Holy Quran and its sciences, tafsir, hadith, the Islamic sciences and Islamic knowledge in one place."
+ },
+ "btn.day_mode": {
+  "ar": "الوضع النهاري",
+  "en": "Light mode"
+ },
+ "aria.search": {
+  "ar": "بحث",
+  "en": "Search"
+ },
+ "aria.search_encyclopedia": {
+  "ar": "بحث في الموسوعة",
+  "en": "Search the encyclopedia"
+ },
+ "aria.download_app": {
+  "ar": "تحميل التطبيق",
+  "en": "Download the app"
+ },
+ "aria.download_android": {
+  "ar": "تحميل تطبيق الأندرويد",
+  "en": "Download the Android app"
+ },
+ "btn.font_size": {
+  "ar": "حجم الخط",
+  "en": "Text size"
+ },
+ "btn.share": {
+  "ar": "مشاركة",
+  "en": "Share"
+ },
+ "aria.share_page": {
+  "ar": "مشاركة الصفحة",
+  "en": "Share this page"
+ },
+ "aria.radio": {
+  "ar": "إذاعة القرآن الكريم",
+  "en": "Quran radio"
+ },
+ "aria.main_menu": {
+  "ar": "القائمة الرئيسية",
+  "en": "Main menu"
+ },
+ "aria.hero": {
+  "ar": "الجامع",
+  "en": "Mosque"
+ },
+ "input.search_city": {
+  "ar": "ابحث عن مدينة",
+  "en": "Search for a city"
+ },
+ "input.search_city_placeholder": {
+  "ar": "ابحث عن مدينة…",
+  "en": "Search for a city…"
+ },
+ "aria.sections_nav": {
+  "ar": "أقسام الموسوعة",
+  "en": "Encyclopedia sections"
+ },
+ "aria.stats": {
+  "ar": "أرقام الموسوعة",
+  "en": "Encyclopedia figures"
+ },
+ "aria.prayer_panel": {
+  "ar": "لوحة الصلاة اليومية",
+  "en": "Daily prayer panel"
+ },
+ "btn.listen_adhan": {
+  "ar": "استمع للأذان",
+  "en": "Listen to the adhan"
+ },
+ "btn.close": {
+  "ar": "إغلاق",
+  "en": "Close"
+ },
+ "cards.moved": {
+  "ar": "الصفحة اتنقلت لمكانها الصح.",
+  "en": "This page has moved to its correct place."
+ },
+ "cards.open_index": {
+  "ar": "افتح فهرس الأقسام",
+  "en": "Open the sections index"
+ },
+ "adhkar.title": {
+  "ar": "أذكار الصباح والمساء وأذكار اليوم والليلة",
+  "en": "Morning and Evening Adhkar, and the Adhkar of Day and Night"
+ },
+ "adhkar.intro": {
+  "ar": "٢٦٧ ذكرًا ودعاءً في ٩ أبواب، تحتها ١٣٢ بابًا فرعيًا، من أذكار الصباح والمساء وأذكار النوم والصلاة إلى أذكار السفر وأدعية الهم والكرب، كما ذكره المؤلف.وتخريج كل ذكر مكتوب معه",
+  "en": "267 adhkar and supplications in 9 chapters, with 132 sub-chapters: morning and evening adhkar, sleep and prayer, travel, and supplications for anxiety and distress, exactly as the author recorded them, with the source of every dhikr written beside it."
+ },
+ "adhkar.intro_sources": {
+  "ar": "وتخريج كل ذكر مكتوب معه",
+  "en": "and the source of every dhikr is written beside it"
+ },
+ "adhkar.link_tafsir": {
+  "ar": "التفسير",
+  "en": "Tafsir"
+ },
+ "adhkar.chapters": {
+  "ar": "الأبواب",
+  "en": "Chapters"
+ },
+ "adhkar.ch_day": {
+  "ar": "أذكار اليوم والليلة (٤٥)",
+  "en": "Adhkar of day and night"
+ },
+ "adhkar.ch_prayer": {
+  "ar": "أذكار الصلاة (٦٢)",
+  "en": "Adhkar of the prayer"
+ },
+ "adhkar.ch_home_food": {
+  "ar": "أذكار المنزل والطعام (٢٢)",
+  "en": "Adhkar of the home and food"
+ },
+ "adhkar.ch_masjid": {
+  "ar": "أذكار المسجد (٣)",
+  "en": "Adhkar of the mosque"
+ },
+ "adhkar.ch_travel": {
+  "ar": "أذكار السفر (١٢)",
+  "en": "Adhkar of travel"
+ },
+ "adhkar.ch_distress": {
+  "ar": "أدعية الهم والكرب والشدائد (٢٨)",
+  "en": "Supplications for anxiety, distress and hardship"
+ },
+ "adhkar.ch_sick": {
+  "ar": "أدعية المريض والميت (٢٠)",
+  "en": "Supplications for the sick and the deceased"
+ },
+ "adhkar.ch_hajj": {
+  "ar": "أذكار الحج والعمرة (٧)",
+  "en": "Adhkar of Hajj and Umrah"
+ },
+ "adhkar.ch_misc": {
+  "ar": "أذكار وأدعية متنوعة (٦٨)",
+  "en": "Various adhkar and supplications"
+ },
+ "adhkar.ch_num_day": {
+  "ar": "أذكار اليوم والليلة ١(٤٥ ذكرًا في ٦ بابًا)",
+  "en": "1. Adhkar of day and night"
+ },
+ "adhkar.count_day": {
+  "ar": "(٤٥ ذكرًا في ٦ بابًا)",
+  "en": "45 adhkar in 6 sub-chapters"
+ },
+ "adhkar.sub_morning_evening": {
+  "ar": "أذكار الصباح والمساء",
+  "en": "Morning and evening adhkar"
+ },
+ "adhkar.repeat_3": {
+  "ar": "يُقال: ٣",
+  "en": "Say it 3 times"
+ },
+ "adhkar.repeat_4": {
+  "ar": "يُقال: ٤",
+  "en": "Say it 4 times"
+ },
+ "adhkar.repeat_100": {
+  "ar": "يُقال: ١٠٠",
+  "en": "Say it 100 times"
+ },
+ "adhkar.repeat_10": {
+  "ar": "يُقال: ١٠",
+  "en": "Say it 10 times"
+ },
+ "adhkar.sub_sleep": {
+  "ar": "أذكار النوم",
+  "en": "Adhkar of sleep"
+ },
+ "adhkar.sub_waking": {
+  "ar": "أذكار الاستيقاظ من النوم",
+  "en": "Adhkar on waking from sleep"
+ },
+ "adhkar.sub_turning_night": {
+  "ar": "الدعاء إذا تقلب ليلا",
+  "en": "Supplication when turning over at night"
+ },
+ "adhkar.sub_fright_sleep": {
+  "ar": "دعاء الفزع في النوم و من بُلِيَ بالوحشة",
+  "en": "Supplication for fright in sleep and for loneliness"
+ },
+ "adhkar.sub_dream": {
+  "ar": "ما يفعل من رأى الرؤيا أو الحلم",
+  "en": "What to do on seeing a dream"
+ },
+ "adhkar.ch_num_prayer": {
+  "ar": "أذكار الصلاة ٢(٦٢ ذكرًا في ١٧ بابًا)",
+  "en": "2. Adhkar of the prayer"
+ },
+ "adhkar.count_prayer": {
+  "ar": "(٦٢ ذكرًا في ١٧ بابًا)",
+  "en": "62 adhkar in 17 sub-chapters"
+ },
+ "adhkar.sub_before_wudu": {
+  "ar": "الذكر قبل الوضوء",
+  "en": "Dhikr before ablution"
+ },
+ "adhkar.sub_after_wudu": {
+  "ar": "الذكر بعد الفراغ من الوضوء",
+  "en": "Dhikr after finishing ablution"
+ },
+ "adhkar.sub_adhan": {
+  "ar": "أذكار الآذان",
+  "en": "Adhkar of the call to prayer"
+ },
+ "adhkar.sub_opening": {
+  "ar": "دعاء الاستفتاح",
+  "en": "Supplication for opening the prayer"
+ },
+ "adhkar.sub_ruku": {
+  "ar": "دعاء الركوع",
+  "en": "Supplication while bowing"
+ },
+ "adhkar.sub_rising": {
+  "ar": "دعاء الرفع من الركوع",
+  "en": "Supplication on rising from bowing"
+ },
+ "adhkar.sub_sujud": {
+  "ar": "دعاء السجود",
+  "en": "Supplication in prostration"
+ },
+ "adhkar.sub_between_sujud": {
+  "ar": "دعاء الجلسة بين السجدتين",
+  "en": "Supplication between the two prostrations"
+ },
+ "adhkar.sub_sujud_tilawa": {
+  "ar": "دعاء سجود التلاوة",
+  "en": "Supplication of the prostration of recitation"
+ },
+ "adhkar.sub_tashahhud": {
+  "ar": "التشهد",
+  "en": "The tashahhud"
+ },
+ "adhkar.sub_salawat": {
+  "ar": "الصلاة على النبي بعد التشهد",
+  "en": "Blessings on the Prophet after the tashahhud"
+ },
+ "adhkar.sub_before_salam": {
+  "ar": "الدعاء بعد التشهد الأخير قبل السلام",
+  "en": "Supplication after the final tashahhud, before the closing salaam"
+ },
+ "adhkar.sub_after_salam": {
+  "ar": "الأذكار بعد السلام من الصلاة",
+  "en": "Adhkar after the closing salaam"
+ },
+ "adhkar.repeat_33": {
+  "ar": "يُقال: ٣٣",
+  "en": "Say it 33 times"
+ },
+ "adhkar.sub_istikhara": {
+  "ar": "دعاء صلاة الاستخارة",
+  "en": "Supplication of the istikhara prayer"
+ },
+ "adhkar.sub_qunut": {
+  "ar": "دعاء قنوت الوتر",
+  "en": "Supplication of qunut in witr"
+ },
+ "adhkar.sub_after_witr": {
+  "ar": "الذكر عقب السلام من الوتر",
+  "en": "Dhikr after the salaam of witr"
+ },
+ "adhkar.sub_waswas_prayer": {
+  "ar": "دعاء الوسوسة في الصلاة و القراءة",
+  "en": "Supplication for whisperings in the prayer and recitation"
+ },
+ "adhkar.ch_num_home": {
+  "ar": "أذكار المنزل والطعام ٣(٢٢ ذكرًا في ١٨ بابًا)",
+  "en": "3. Adhkar of the home and food"
+ },
+ "adhkar.count_home": {
+  "ar": "(٢٢ ذكرًا في ١٨ بابًا)",
+  "en": "22 adhkar in 18 sub-chapters"
+ },
+ "adhkar.sub_leaving_home": {
+  "ar": "الذكر عند الخروج من المنزل",
+  "en": "Dhikr when leaving the house"
+ },
+ "adhkar.sub_entering_home": {
+  "ar": "الذكر عند دخول المنزل",
+  "en": "Dhikr when entering the house"
+ },
+ "adhkar.sub_wearing": {
+  "ar": "دعاء ُلبْس الثوب",
+  "en": "Supplication when putting on a garment"
+ },
+ "adhkar.sub_new_garment": {
+  "ar": "دعاء ُلبْس الثوب الجديد",
+  "en": "Supplication when putting on a new garment"
+ },
+ "adhkar.sub_for_new_garment": {
+  "ar": "الدعاء لمن لبس ثوبا جديدا",
+  "en": "Supplication for one who puts on a new garment"
+ },
+ "adhkar.sub_taking_off": {
+  "ar": "ما يقول إذا وضع ثوبه",
+  "en": "What to say when taking off a garment"
+ },
+ "adhkar.sub_toilet_in": {
+  "ar": "دعاء دخول الخلاء",
+  "en": "Supplication on entering the toilet"
+ },
+ "adhkar.sub_toilet_out": {
+  "ar": "دعاء الخروج من الخلاء",
+  "en": "Supplication on leaving the toilet"
+ },
+ "adhkar.sub_before_food": {
+  "ar": "الدعاء قبل الطعام",
+  "en": "Supplication before eating"
+ },
+ "adhkar.sub_after_food": {
+  "ar": "الدعاء عند الفراغ من الطعام",
+  "en": "Supplication after finishing food"
+ },
+ "adhkar.sub_guest": {
+  "ar": "دعاء الضيف لصاحب الطعام",
+  "en": "Supplication of the guest for the host"
+ },
+ "adhkar.sub_asking_food": {
+  "ar": "التعريض بالدعاء لطلب الطعام أو الشراب",
+  "en": "Hinting in supplication when asking for food or drink"
+ },
+ "adhkar.sub_iftar_host": {
+  "ar": "الدعاء إذا أفطر عند أهل بيت",
+  "en": "Supplication when breaking the fast in someone's house"
+ },
+ "adhkar.sub_fasting_food": {
+  "ar": "دعاء الصائم إذا حضر الطعام ولم يفطر",
+  "en": "Supplication of a fasting person when food is served and he does not break the fast"
+ },
+ "adhkar.sub_fasting_insult": {
+  "ar": "ما يقول الصائم إذا سابه أحد",
+  "en": "What a fasting person says when someone insults him"
+ },
+ "adhkar.sub_first_fruit": {
+  "ar": "الدعاء عند رؤية باكورة الثمر",
+  "en": "Supplication on seeing the first fruit of the season"
+ },
+ "adhkar.sub_sneeze": {
+  "ar": "دعاء العطاس",
+  "en": "Supplication for sneezing"
+ },
+ "adhkar.sub_sneeze_nonmuslim": {
+  "ar": "ما يقال للكافر إذا عطس فحمد الله",
+  "en": "What is said to a non-Muslim who sneezes and praises Allah"
+ },
+ "adhkar.ch_num_masjid": {
+  "ar": "أذكار المسجد ٤(٣ ذكرًا في ٣ بابًا)",
+  "en": "4. Adhkar of the mosque"
+ },
+ "adhkar.count_masjid": {
+  "ar": "(٣ ذكرًا في ٣ بابًا)",
+  "en": "3 adhkar in 3 sub-chapters"
+ },
+ "adhkar.sub_going_masjid": {
+  "ar": "دعاء الذهاب إلى المسجد",
+  "en": "Supplication when going to the mosque"
+ },
+ "adhkar.sub_enter_masjid": {
+  "ar": "دعاء دخول المسجد",
+  "en": "Supplication on entering the mosque"
+ },
+ "adhkar.sub_leave_masjid": {
+  "ar": "دعاء الخروج من المسجد",
+  "en": "Supplication on leaving the mosque"
+ },
+ "adhkar.ch_num_travel": {
+  "ar": "أذكار السفر ٥(١٢ ذكرًا في ١١ بابًا)",
+  "en": "5. Adhkar of travel"
+ },
+ "adhkar.count_travel": {
+  "ar": "(١٢ ذكرًا في ١١ بابًا)",
+  "en": "12 adhkar in 11 sub-chapters"
+ },
+ "adhkar.sub_riding": {
+  "ar": "دعاء الركوب",
+  "en": "Supplication when riding"
+ },
+ "adhkar.sub_travel": {
+  "ar": "دعاء السفر",
+  "en": "Supplication of travel"
+ },
+ "adhkar.sub_entering_town": {
+  "ar": "دعاء دخول القرية أو البلدة",
+  "en": "Supplication on entering a village or town"
+ },
+ "adhkar.sub_market": {
+  "ar": "دعاء دخول السوق",
+  "en": "Supplication on entering the market"
+ },
+ "adhkar.sub_mount_stumbles": {
+  "ar": "الدعاء إذا تعس المركوب",
+  "en": "Supplication when the mount stumbles"
+ },
+ "adhkar.sub_traveller_for_resident": {
+  "ar": "دعاء المسافر للمقيم",
+  "en": "Supplication of the traveller for the one staying behind"
+ },
+ "adhkar.sub_resident_for_traveller": {
+  "ar": "دعاء المقيم للمسافر",
+  "en": "Supplication of the one staying behind for the traveller"
+ },
+ "adhkar.sub_takbir_travel": {
+  "ar": "التكبير و التسبيح في سير السفر",
+  "en": "Takbir and tasbih while travelling"
+ },
+ "adhkar.sub_traveller_dawn": {
+  "ar": "دعاء المسافر إذا أسحر",
+  "en": "Supplication of the traveller at the last part of the night"
+ },
+ "adhkar.sub_halting": {
+  "ar": "الدعاء إذا نزل مترلا في سفر أو غيره",
+  "en": "Supplication when halting at a place on a journey or otherwise"
+ },
+ "adhkar.sub_returning": {
+  "ar": "ذكر الرجوع من السفر",
+  "en": "Dhikr on returning from travel"
+ },
+ "adhkar.ch_num_distress": {
+  "ar": "أدعية الهم والكرب والشدائد ٦(٢٨ ذكرًا في ١٦ بابًا)",
+  "en": "6. Supplications for anxiety, distress and hardship"
+ },
+ "adhkar.count_distress": {
+  "ar": "(٢٨ ذكرًا في ١٦ بابًا)",
+  "en": "28 adhkar in 16 sub-chapters"
+ },
+ "adhkar.sub_anxiety_sorrow": {
+  "ar": "دعاء الهم والحزن",
+  "en": "Supplication for anxiety and sorrow"
+ },
+ "adhkar.sub_distress": {
+  "ar": "دعاء الكرب",
+  "en": "Supplication in distress"
+ },
+ "adhkar.sub_facing_enemy": {
+  "ar": "دعاء لقاء العدو و ذي السلطان",
+  "en": "Supplication on meeting an enemy or a person in authority"
+ },
+ "adhkar.sub_fearing_ruler": {
+  "ar": "دعاء من خاف ظلم السلطان",
+  "en": "Supplication of one who fears a ruler's injustice"
+ },
+ "adhkar.sub_against_enemy": {
+  "ar": "الدعاء على العدو",
+  "en": "Supplication against an enemy"
+ },
+ "adhkar.sub_fearing_people": {
+  "ar": "ما يقول من خاف قوما",
+  "en": "What is said by one who fears a people"
+ },
+ "adhkar.sub_waswas_faith": {
+  "ar": "دعاء من أصابه وسوسة في الإيمان",
+  "en": "Supplication for one troubled by whisperings about faith"
+ },
+ "adhkar.sub_debt": {
+  "ar": "دعاء قضاء الدين",
+  "en": "Supplication for settling debt"
+ },
+ "adhkar.sub_hard_matter": {
+  "ar": "دعاء من استصعب عليه أمر",
+  "en": "Supplication when a matter becomes difficult"
+ },
+ "adhkar.sub_after_sin": {
+  "ar": "ما يقول ويفعل من أذنب ذنبا",
+  "en": "What is said and done by one who commits a sin"
+ },
+ "adhkar.sub_shaytan": {
+  "ar": "دعاء طرد الشيطان و وساوسه",
+  "en": "Supplication to drive away Shaytan and his whisperings"
+ },
+ "adhkar.sub_dislike": {
+  "ar": "الدعاء حينما يقع ما لا يرضاه أو ُ غلب على أمره",
+  "en": "Supplication when something disliked happens or one is overwhelmed"
+ },
+ "adhkar.sub_calamity": {
+  "ar": "دعاء من أصيب بمصيبة",
+  "en": "Supplication for one struck by a calamity"
+ },
+ "adhkar.sub_afflicted": {
+  "ar": "دعاء من رأى مبتلى",
+  "en": "Supplication on seeing someone afflicted"
+ },
+ "adhkar.sub_fright": {
+  "ar": "ما يقال عند الفزع",
+  "en": "What is said at a time of alarm"
+ },
+ "adhkar.sub_slaughter": {
+  "ar": "ما يقول عند الذبح أو النحر",
+  "en": "What is said when slaughtering or sacrificing"
+ },
+ "adhkar.ch_num_sick": {
+  "ar": "أدعية المريض والميت ٧(٢٠ ذكرًا في ١٣ بابًا)",
+  "en": "7. Supplications for the sick and the deceased"
+ },
+ "adhkar.count_sick": {
+  "ar": "(٢٠ ذكرًا في ١٣ بابًا)",
+  "en": "20 adhkar in 13 sub-chapters"
+ },
+ "adhkar.sub_visiting_sick": {
+  "ar": "الدعاء للمريض في عيادته",
+  "en": "Supplication for the sick when visiting him"
+ },
+ "adhkar.sub_merit_visiting": {
+  "ar": "فضل عيادة المريض",
+  "en": "The merit of visiting the sick"
+ },
+ "adhkar.sub_despairing": {
+  "ar": "دعاء المريض الذي يئس من حياته",
+  "en": "Supplication for a sick person who has despaired of his life"
+ },
+ "adhkar.sub_dying_prompt": {
+  "ar": "تلقين المحتضر",
+  "en": "Prompting the dying to say the testimony"
+ },
+ "adhkar.sub_closing_eyes": {
+  "ar": "الدعاء عند إغماض الميت",
+  "en": "Supplication when closing the eyes of the deceased"
+ },
+ "adhkar.sub_funeral_prayer": {
+  "ar": "الدعاء للميت في الصلاة عليه",
+  "en": "Supplication for the deceased in the funeral prayer"
+ },
+ "adhkar.sub_child_deceased": {
+  "ar": "الدعاء للفرط في الصلاة عليه",
+  "en": "Supplication for a child who died before his parents"
+ },
+ "adhkar.sub_condolence": {
+  "ar": "دعاء التعزية",
+  "en": "Supplication of condolence"
+ },
+ "adhkar.sub_into_grave": {
+  "ar": "الدعاء عند إدخال الميت القبر",
+  "en": "Supplication when placing the deceased in the grave"
+ },
+ "adhkar.sub_after_burial": {
+  "ar": "الدعاء بعد دفن الميت",
+  "en": "Supplication after burying the deceased"
+ },
+ "adhkar.sub_visiting_graves": {
+  "ar": "دعاء زيارة القبور",
+  "en": "Supplication for visiting graves"
+ },
+ "adhkar.sub_body_pain": {
+  "ar": "ما يقول من أحس وجعا في جسده",
+  "en": "What is said by one who feels pain in his body"
+ },
+ "adhkar.sub_evil_eye": {
+  "ar": "دعاء من خشي أن يصيب شيئا بعينه",
+  "en": "Supplication of one who fears he has struck something with the eye"
+ },
+ "adhkar.ch_num_hajj": {
+  "ar": "أذكار الحج والعمرة ٨(٧ ذكرًا في ٧ بابًا)",
+  "en": "8. Adhkar of Hajj and Umrah"
+ },
+ "adhkar.count_hajj": {
+  "ar": "(٧ ذكرًا في ٧ بابًا)",
+  "en": "7 adhkar in 7 sub-chapters"
+ },
+ "adhkar.sub_talbiya": {
+  "ar": "كيف يلبي المحرم في الحج أو العمرة",
+  "en": "How the one in ihram says the talbiya for Hajj or Umrah"
+ },
+ "adhkar.sub_black_stone": {
+  "ar": "التكبير إذا أتى الركن الأسود",
+  "en": "Takbir when reaching the Black Stone"
+ },
+ "adhkar.sub_yemeni_corner": {
+  "ar": "الدعاء بين الركن اليماني والحجر الأسود",
+  "en": "Supplication between the Yemeni Corner and the Black Stone"
+ },
+ "adhkar.sub_safa_marwa": {
+  "ar": "دعاء الوقوف على الصفا والمروة",
+  "en": "Supplication at Safa and Marwa"
+ },
+ "adhkar.sub_arafah": {
+  "ar": "الدعاء يوم عرفة",
+  "en": "Supplication on the day of Arafah"
+ },
+ "adhkar.sub_mashar": {
+  "ar": "الذكر عند المشعر الحرام",
+  "en": "Dhikr at al-Mash'ar al-Haram"
+ },
+ "adhkar.sub_stoning": {
+  "ar": "التكبير عند رمي الجمار مع كل حصاة",
+  "en": "Takbir when stoning the pillars with each pebble"
+ },
+ "adhkar.ch_num_misc": {
+  "ar": "أذكار وأدعية متنوعة ٩(٦٨ ذكرًا في ٤١ بابًا)",
+  "en": "9. Various adhkar and supplications"
+ },
+ "adhkar.count_misc": {
+  "ar": "(٦٨ ذكرًا في ٤١ بابًا)",
+  "en": "68 adhkar in 41 sub-chapters"
+ },
+ "adhkar.sub_newborn": {
+  "ar": "تهنئة المولود له وجوابه",
+  "en": "Congratulating the parents of a newborn, and their reply"
+ },
+ "adhkar.sub_refuge_children": {
+  "ar": "ما يعوذ به الأولاد",
+  "en": "What is used to seek refuge for children"
+ },
+ "adhkar.sub_wind": {
+  "ar": "دعاء الريح",
+  "en": "Supplication for the wind"
+ },
+ "adhkar.sub_thunder": {
+  "ar": "دعاء الرعد",
+  "en": "Supplication for thunder"
+ },
+ "adhkar.sub_rain_prayer": {
+  "ar": "من أدعية الاستسقاء",
+  "en": "Some supplications for seeking rain"
+ },
+ "adhkar.sub_rain": {
+  "ar": "الدعاء إذا نزل المطر",
+  "en": "Supplication when rain falls"
+ },
+ "adhkar.sub_after_rain": {
+  "ar": "الذكر بعد نزول المطر",
+  "en": "Dhikr after the rain falls"
+ },
+ "adhkar.sub_stop_rain": {
+  "ar": "من أدعية الاستصحاء",
+  "en": "Some supplications for the rain to stop"
+ },
+ "adhkar.sub_new_moon": {
+  "ar": "دعاء رؤية الهلال",
+  "en": "Supplication on sighting the new moon"
+ },
+ "adhkar.sub_iftar_other": {
+  "ar": "الدعاء عند إفطار الصائم",
+  "en": "Supplication when a fasting person breaks his fast"
+ },
+ "adhkar.sub_newlywed": {
+  "ar": "الدعاء للمتزوج",
+  "en": "Supplication for the newly married"
+ },
+ "adhkar.sub_newlywed_animal": {
+  "ar": "دعاء المتزوج و شراء الدابة",
+  "en": "Supplication of the newly married, and when buying an animal"
+ },
+ "adhkar.sub_intimacy": {
+  "ar": "الدعاء قبل إتيان الزوجة",
+  "en": "Supplication before intimacy with one's wife"
+ },
+ "adhkar.sub_anger": {
+  "ar": "دعاء الغضب",
+  "en": "Supplication for anger"
+ },
+ "adhkar.sub_gathering": {
+  "ar": "ما يقال في المجلس",
+  "en": "What is said in a gathering"
+ },
+ "adhkar.sub_gathering_expiation": {
+  "ar": "كفارة المجلس",
+  "en": "Expiation for a gathering"
+ },
+ "adhkar.sub_forgiveness_reply": {
+  "ar": "الدعاء لمن قال غفر الله لك",
+  "en": "Supplication for one who says: may Allah forgive you"
+ },
+ "adhkar.sub_favour": {
+  "ar": "الدعاء لمن صنع إليك معروفا",
+  "en": "Supplication for one who has done you a favour"
+ },
+ "adhkar.sub_dajjal": {
+  "ar": "ما يعصم الله به من الدجال",
+  "en": "What Allah protects with from the Dajjal"
+ },
+ "adhkar.sub_love_for_allah": {
+  "ar": "الدعاء لمن قال إني أحبك في الله",
+  "en": "Supplication for one who says: I love you for Allah's sake"
+ },
+ "adhkar.sub_offered_wealth": {
+  "ar": "الدعاء لمن عرض عليك ماله",
+  "en": "Supplication for one who offers you his wealth"
+ },
+ "adhkar.sub_lender": {
+  "ar": "الدعاء لمن أقرض عند القضاء",
+  "en": "Supplication for one who lent money, at repayment"
+ },
+ "adhkar.sub_fear_shirk": {
+  "ar": "دعاء الخوف من الشرك",
+  "en": "Supplication for fear of shirk"
+ },
+ "adhkar.sub_blessing_reply": {
+  "ar": "الدعاء لمن قال بارك الله فيك",
+  "en": "Supplication for one who says: may Allah bless you"
+ },
+ "adhkar.sub_bad_omen": {
+  "ar": "دعاء كراهية الطيرة",
+  "en": "Supplication for disliking bad omens"
+ },
+ "adhkar.sub_news": {
+  "ar": "ما يقول من أتاه أمر يسره أو يكرهه",
+  "en": "What is said when something pleasing or displeasing comes"
+ },
+ "adhkar.sub_merit_salawat": {
+  "ar": "فضل الصلاة على النبي صلى الله عليه و سلم",
+  "en": "The merit of sending blessings on the Prophet, peace be upon him"
+ },
+ "adhkar.sub_spread_salam": {
+  "ar": "إفشاء السلام",
+  "en": "Spreading the greeting of peace"
+ },
+ "adhkar.sub_return_salam": {
+  "ar": "كيف يرد السلام على الكافر إذا سلم",
+  "en": "How to return the greeting to a non-Muslim who greets"
+ },
+ "adhkar.sub_rooster_donkey": {
+  "ar": "الدُّعاءُ عِنْدَ سَمَاعِ صِياحِ الدِّيكِ ونَهِيقِ الْحِمَارِ",
+  "en": "Supplication on hearing a rooster crow or a donkey bray"
+ },
+ "adhkar.sub_dogs_barking": {
+  "ar": "دعاء نباح الكلاب بالليل",
+  "en": "Supplication for dogs barking at night"
+ },
+ "adhkar.sub_reviled": {
+  "ar": "الدعاء لمن سببته",
+  "en": "Supplication for someone you have reviled"
+ },
+ "adhkar.sub_praising_muslim": {
+  "ar": "ما يقول المسلم إذا مدح المسلم",
+  "en": "What a Muslim says when he praises another Muslim"
+ },
+ "adhkar.sub_praised": {
+  "ar": "ما يقول المسلم إذا زكي",
+  "en": "What a Muslim says when he is praised"
+ },
+ "adhkar.sub_wonder": {
+  "ar": "دعاء التعجب والأمر السار",
+  "en": "Supplication of wonder and of good news"
+ },
+ "adhkar.sub_pleasing_news": {
+  "ar": "ما يفعل من أتاه أمر يسره",
+  "en": "What is done when something pleasing comes"
+ },
+ "adhkar.sub_devils": {
+  "ar": "ما يقول لرد كيد مردة الشياطين",
+  "en": "What is said to repel the plots of rebellious devils"
+ },
+ "adhkar.sub_istighfar": {
+  "ar": "الاستغفار و التوبة",
+  "en": "Seeking forgiveness and repentance"
+ },
+ "adhkar.sub_merit_tasbih": {
+  "ar": "فضل التسبيح و التحميد، و التهليل، و التكبير",
+  "en": "The merit of tasbih, tahmid, tahlil and takbir"
+ },
+ "adhkar.sub_prophet_tasbih": {
+  "ar": "كيف كان النبي يسبح",
+  "en": "How the Prophet used to glorify Allah"
+ },
+ "adhkar.sub_good_manners": {
+  "ar": "من أنواع الخير والآداب الجامعة",
+  "en": "Kinds of good and comprehensive etiquettes"
+ },
+ "adhkar.empty_search": {
+  "ar": "مفيش ذكر فيه الكلمة دي. جرّب كلمة أقصر.",
+  "en": "No dhikr contains that word. Try a shorter word."
+ },
+ "adhkar.about_section": {
+  "ar": "عن القسم",
+  "en": "About the section"
+ },
+ "adhkar.contact": {
+  "ar": "كلّمنا",
+  "en": "Contact us"
+ },
+ "adhkar.home": {
+  "ar": "الرئيسية",
+  "en": "Home"
+ },
+ "adhkar.library": {
+  "ar": "المكتبة",
+  "en": "Library"
+ },
+ "adhkar.meta_description": {
+  "ar": "٢٦٧ ذكرًا ودعاءً في ٩ أبواب و١٣٢ بابًا فرعيًا: أذكار الصباح والمساء والنوم والصلاة والمنزل والسفر وأدعية الهم والكرب، مع تخريج كل ذكر كما ذكره المؤلف.",
+  "en": "267 adhkar and supplications in 9 chapters and 132 sub-chapters: morning and evening adhkar, sleep, prayer, the home, travel, and supplications for anxiety and distress, with the source of every dhikr as the author recorded it."
+ },
+ "adhkar.search_label": {
+  "ar": "بحث في الأذكار",
+  "en": "Search the adhkar"
+ },
+ "adhkar.search_placeholder": {
+  "ar": "دوّر على ذكر… (مثال: الصباح، النوم، الكرب)",
+  "en": "Search for a dhikr… (e.g. morning, sleep, distress)"
+ },
+ "quran.title": {
+  "ar": "المصحف",
+  "en": "The Mushaf"
+ },
+ "quran.intro": {
+  "ar": "١١٤ سورة كاملة بالرسم العثماني. اضغط أي سورة لتقرأها، ويُحفظ موضع قراءتك على جهازك لتعود إليه في أي وقت.",
+  "en": "All 114 surahs in the Uthmani script. Tap any surah to read it, and your place is saved on your device so you can return to it at any time."
+ },
+ "quran.footer": {
+  "ar": "النص بالرسم العثماني كما في المصحف · جنة القرءان",
+  "en": "Text in the Uthmani script, as in the Mushaf · Jannat Al-Quran"
+ },
+ "quran.meta_description": {
+  "ar": "اقرأ سور القرءان الكريم كاملة بالرسم العثماني: ١١٤ سورة بأرقام الآيات، مع موضع القراءة المحفوظ على جهازك.",
+  "en": "Read all the surahs of the Holy Quran in the Uthmani script: 114 surahs with verse numbers, and your reading place saved on your device."
+ },
+ "maktaba.title": {
+  "ar": "المكتبة — كتب إسلامية كاملة للتحميل",
+  "en": "The Library — complete Islamic books to download"
+ },
+ "maktaba.intro": {
+  "ar": "· — في التفسير والحديث والفقه واللغة والتاريخ، كلها طبعات حقوقها منتهية أو مرخّصة، مع بيانات الطبعة والمصدر الأصلي. كل كارت مكتوب عليه: «تحميل مباشر» أو «قراءة خارجية على المصدر».٢ تحميل مباشر (PDF)٢٤ كتابًا بروابط قراءة موثّقة",
+  "en": "In tafsir, hadith, fiqh, language and history: editions whose rights have expired or that are licensed, with the edition data and the original source. Every card is marked either “Direct download” or “Read externally at the source”."
+ },
+ "maktaba.direct_count": {
+  "ar": "٢ تحميل مباشر (PDF)",
+  "en": "2 direct downloads (PDF)"
+ },
+ "maktaba.linked_count": {
+  "ar": "٢٤ كتابًا بروابط قراءة موثّقة",
+  "en": "24 books with documented reading links"
+ },
+ "maktaba.book1.title": {
+  "ar": "تفسير الجلالين — الجزء الأول",
+  "en": "Tafsir al-Jalalayn — Part One"
+ },
+ "maktaba.book1.meta": {
+  "ar": "جلال الدين المحلي وجلال الدين السيوطي · تفسير · طهران، مصنع عبد المحمد الطهراني · ٢٢٩ صفحة · ٨٫٦ ميجا",
+  "en": "Jalal al-Din al-Mahalli and Jalal al-Din al-Suyuti · Tafsir · Tehran, Abd al-Muhammad al-Tehrani press · 229 pages · 8.6 MB"
+ },
+ "maktaba.book1.note": {
+  "ar": "طبعة تاريخية صدرت في طهران سنة ١٢٧٦هـ، كما يسجلها فهرس مكتبة جامعة مكغيل. النص والتعليقات المطبوعة من هذه الطبعة القديمة في الملكية العامة.",
+  "en": "A historic edition printed in Tehran in 1276 AH, as recorded in the McGill University Library catalogue. The text and the printed annotations of this old edition are in the public domain."
+ },
+ "maktaba.source_archive": {
+  "ar": "المصدر: archive.org",
+  "en": "Source: archive.org"
+ },
+ "maktaba.read_archive": {
+  "ar": "قراءة خارجية على archive.org",
+  "en": "Read externally at archive.org"
+ },
+ "maktaba.book2.title": {
+  "ar": "تفسير الجلالين — الجزء الثاني",
+  "en": "Tafsir al-Jalalayn — Part Two"
+ },
+ "maktaba.book2.meta": {
+  "ar": "جلال الدين المحلي وجلال الدين السيوطي · تفسير · طهران، مصنع عبد المحمد الطهراني · ٢٢٩ صفحة · ٧٫٢ ميجا",
+  "en": "Jalal al-Din al-Mahalli and Jalal al-Din al-Suyuti · Tafsir · Tehran, Abd al-Muhammad al-Tehrani press · 229 pages · 7.2 MB"
+ },
+ "maktaba.book3.title": {
+  "ar": "رياض الصالحين من كلام سيد المرسلين",
+  "en": "Riyad al-Salihin, from the words of the Master of the Messengers"
+ },
+ "maktaba.book3.meta": {
+  "ar": "النووي · حديث · طبعة ١٩٢٧م · ٤٠٨ صفحة · ٩ ميجا",
+  "en": "al-Nawawi · Hadith · 1927 edition · 408 pages · 9 MB"
+ },
+ "maktaba.book3.note": {
+  "ar": "طبعة ١٩٢٧م لمؤلف متوفى سنة ٦٧٦هـ",
+  "en": "1927 edition, by an author who died in 676 AH"
+ },
+ "maktaba.book4.title": {
+  "ar": "بلوغ المرام من أدلة الأحكام",
+  "en": "Bulugh al-Maram, from the evidences of the rulings"
+ },
+ "maktaba.book4.meta": {
+  "ar": "ابن حجر العسقلاني · حديث · مطبعة مصطفى البابي الحلبي وأولاده بمصر · ٢٠٤ صفحة · ١٥٫٨ ميجا",
+  "en": "Ibn Hajar al-Asqalani · Hadith · Mustafa al-Babi al-Halabi and Sons press, Egypt · 204 pages · 15.8 MB"
+ },
+ "maktaba.book4.note": {
+  "ar": "طبعة الحلبي ١٩٣٢م، وصفحة العنوان تحمل تاريخ الطبع والناشر، والمؤلف متوفى سنة ٨٥٢هـ",
+  "en": "The al-Halabi edition of 1932; the title page carries the printing date and the publisher, and the author died in 852 AH"
+ },
+ "maktaba.book5.title": {
+  "ar": "الكلم الطيب",
+  "en": "Al-Kalim al-Tayyib"
+ },
+ "maktaba.book5.meta": {
+  "ar": "ابن تيمية · أذكار · مطبعة التضامن الأخوي · ١١٣ صفحة · ١٠٫٤ ميجا",
+  "en": "Ibn Taymiyyah · Adhkar · al-Tadamun al-Akhawi press · 113 pages · 10.4 MB"
+ },
+ "maktaba.book5.note": {
+  "ar": "طبعة قديمة (١٩٣٠م) لمؤلف متوفى سنة ٧٢٨هـ، والنسخة مصورة من مكتبة الإسكندرية",
+  "en": "An old edition (1930) by an author who died in 728 AH; the copy is a scan from the Alexandria Library"
+ },
+ "maktaba.book6.title": {
+  "ar": "الوابل الصيب من الكلم الطيب",
+  "en": "Al-Wabil al-Sayyib, from al-Kalim al-Tayyib"
+ },
+ "maktaba.book6.meta": {
+  "ar": "ابن القيم الجوزية · أذكار · الطباعة المنيرية · ٢٣٠ صفحة · ٣٫٣ ميجا",
+  "en": "Ibn al-Qayyim al-Jawziyyah · Adhkar · al-Muniriyyah press · 230 pages · 3.3 MB"
+ },
+ "maktaba.book6.note": {
+  "ar": "طبعة منيرية قديمة لمؤلف متوفى سنة ٧٥١هـ، والنسخة مصورة من مكتبة الإسكندرية",
+  "en": "An old Muniriyyah edition by an author who died in 751 AH; the copy is a scan from the Alexandria Library"
+ },
+ "maktaba.book7.title": {
+  "ar": "دلائل الخيرات وشوارق الأنوار",
+  "en": "Dala'il al-Khayrat wa Shawariq al-Anwar"
+ },
+ "maktaba.book7.meta": {
+  "ar": "الجزولي · أذكار · مطبع علوي · ١٤٩ صفحة · ١٤٫٦ ميجا",
+  "en": "al-Jazuli · Adhkar · Alawi press · 149 pages · 14.6 MB"
+ },
+ "maktaba.book7.note": {
+  "ar": "طبعة ١٨٦٤م لمؤلف متوفى سنة ٨٧٠هـ",
+  "en": "1864 edition, by an author who died in 870 AH"
+ },
+ "maktaba.book8.title": {
+  "ar": "متن الغاية والتقريب",
+  "en": "Matn al-Ghayah wa al-Taqrib"
+ },
+ "maktaba.book8.meta": {
+  "ar": "أبو شجاع الأصفهاني · فقه · المطبعة الرحمانية · ٥٤ صفحة · ٦٫٥ ميجا",
+  "en": "Abu Shuja al-Isfahani · Fiqh · al-Rahmaniyyah press · 54 pages · 6.5 MB"
+ },
+ "maktaba.book8.note": {
+  "ar": "طبعة رحمانية ١٩٣١م لمؤلف متوفى سنة ٥٩٣هـ",
+  "en": "The Rahmani edition of 1931, by an author who died in 593 AH"
+ },
+ "maktaba.book9.title": {
+  "ar": "منهاج الطالبين وعمدة المفتين",
+  "en": "Minhaj al-Talibin wa 'Umdat al-Muftin"
+ },
+ "maktaba.book9.meta": {
+  "ar": "النووي · فقه · المطبعة الميمنية · ١١٨ صفحة · ١٤٫٨ ميجا",
+  "en": "al-Nawawi · Fiqh · al-Maymaniyyah press · 118 pages · 14.8 MB"
+ },
+ "maktaba.book9.note": {
+  "ar": "طبعة ميمنية ١٨٩٠م لمؤلف متوفى سنة ٦٧٦هـ",
+  "en": "The Maymaniyyah edition of 1890, by an author who died in 676 AH"
+ },
+ "maktaba.book10.title": {
+  "ar": "كفاية الأخيار في حل غاية الاختصار",
+  "en": "Kifayat al-Akhyar fi Hall Ghayat al-Ikhtisar"
+ },
+ "maktaba.book10.meta": {
+  "ar": "الحصني · فقه · مصطفى البابي الحلبي · ٢٠٤ صفحة · ١٨٫٦ ميجا",
+  "en": "al-Hisni · Fiqh · Mustafa al-Babi al-Halabi · 204 pages · 18.6 MB"
+ },
+ "maktaba.book10.note": {
+  "ar": "طبعة الحلبي ١٩٣١م لمؤلف متوفى سنة ٨٢٩هـ",
+  "en": "The al-Halabi edition of 1931, by an author who died in 829 AH"
+ },
+ "maktaba.book11.title": {
+  "ar": "الرسالة",
+  "en": "Al-Risalah"
+ },
+ "maktaba.book11.meta": {
+  "ar": "الشافعي · فقه · مطبعة الفخر النظامي · ٦٦ صفحة · ٦ ميجا",
+  "en": "al-Shafi'i · Fiqh · al-Fakhr al-Nizami press · 66 pages · 6 MB"
+ },
+ "maktaba.book11.note": {
+  "ar": "طبعة ١٨٩٥م لمؤلف متوفى سنة ٢٠٤هـ",
+  "en": "1895 edition, by an author who died in 204 AH"
+ },
+ "maktaba.book12.title": {
+  "ar": "الكبائر",
+  "en": "Al-Kaba'ir"
+ },
+ "maktaba.book12.meta": {
+  "ar": "الذهبي · فقه · المكتبة التجارية الكبرى · ٢٤٠ صفحة · ١٧٫٤ ميجا",
+  "en": "al-Dhahabi · Fiqh · al-Maktabah al-Tijariyyah al-Kubra · 240 pages · 17.4 MB"
+ },
+ "maktaba.book12.note": {
+  "ar": "طبعة ١٩٤٨م لمؤلف متوفى سنة ٧٤٨هـ",
+  "en": "1948 edition, by an author who died in 748 AH"
+ },
+ "maktaba.book13.title": {
+  "ar": "سيرة ابن هشام — الجزء الأول",
+  "en": "The Seerah of Ibn Hisham — Part One"
+ },
+ "maktaba.book13.meta": {
+  "ar": "ابن هشام · سيرة · مطبعة مصطفى البابي الحلبي بمصر · ٨٣٤ صفحة · ١٨٫٥ ميجا",
+  "en": "Ibn Hisham · Seerah · Mustafa al-Babi al-Halabi press, Egypt · 834 pages · 18.5 MB"
+ },
+ "maktaba.book13.note": {
+  "ar": "طبعة الحلبي ١٩٣٦م بتحقيق مصطفى السقا وإبراهيم الأبياري وعبد الحفيظ الشلبي، والمؤلف متوفى سنة ٢١٨هـ",
+  "en": "The al-Halabi edition of 1936, edited by Mustafa al-Saqqa, Ibrahim al-Abyari and Abd al-Hafiz al-Shalabi; the author died in 218 AH"
+ },
+ "maktaba.direct_download": {
+  "ar": "تحميل مباشر (PDF)",
+  "en": "Direct download (PDF)"
+ },
+ "maktaba.book14.title": {
+  "ar": "سيرة ابن هشام — الجزء الثاني",
+  "en": "The Seerah of Ibn Hisham — Part Two"
+ },
+ "maktaba.book14.meta": {
+  "ar": "ابن هشام · سيرة · مطبعة مصطفى البابي الحلبي بمصر · ٧٦٦ صفحة · ١٦٫٨ ميجا",
+  "en": "Ibn Hisham · Seerah · Mustafa al-Babi al-Halabi press, Egypt · 766 pages · 16.8 MB"
+ },
+ "maktaba.book14.note": {
+  "ar": "الجزء الثاني من طبعة الحلبي ١٩٣٦م نفسها",
+  "en": "Part two of the same al-Halabi edition of 1936"
+ },
+ "maktaba.book15.title": {
+  "ar": "الشفا بتعريف حقوق المصطفى",
+  "en": "Al-Shifa bi-Ta'rif Huquq al-Mustafa"
+ },
+ "maktaba.book15.meta": {
+  "ar": "القاضي عياض · سيرة · المطبعة الشركة الصحافية · ٦٢٠ صفحة · ١٤٫١ ميجا",
+  "en": "al-Qadi Iyad · Seerah · al-Sharikah al-Sahafiyyah press · 620 pages · 14.1 MB"
+ },
+ "maktaba.book15.note": {
+  "ar": "طبعة ١٩٠٧م لمؤلف متوفى سنة ٥٤٤هـ",
+  "en": "1907 edition, by an author who died in 544 AH"
+ },
+ "maktaba.book16.title": {
+  "ar": "تذكرة السامع والمتكلم في أدب العالم والمتعلم",
+  "en": "Tadhkirat al-Sami' wa al-Mutakallim fi Adab al-Alim wa al-Muta'allim"
+ },
+ "maktaba.book16.meta": {
+  "ar": "ابن جماعة · سيرة · دائرة المعارف العثمانية · ٣٤٤ صفحة · ١٨٫٥ ميجا",
+  "en": "Ibn Jama'ah · Seerah · Da'irat al-Ma'arif al-Uthmaniyyah · 344 pages · 18.5 MB"
+ },
+ "maktaba.book16.note": {
+  "ar": "طبعة ١٩٣٤م لمؤلف متوفى سنة ٧٣٣هـ",
+  "en": "1934 edition, by an author who died in 733 AH"
+ },
+ "maktaba.book17.title": {
+  "ar": "شمائل النبي صلى الله عليه وسلم",
+  "en": "Shama'il al-Nabi, peace be upon him"
+ },
+ "maktaba.book17.meta": {
+  "ar": "محمد بن عيسى الترمذي · حديث · المطبعة الفاسية، فاس · ٩٨ صفحة · ١٣٫٩ ميجا",
+  "en": "Muhammad ibn Isa al-Tirmidhi · Hadith · al-Fasiyyah press, Fez · 98 pages · 13.9 MB"
+ },
+ "maktaba.book17.note": {
+  "ar": "نسخة مصورة من مقتنيات مكتبات جامعة برنستون ضمن مشروع المجموعات العربية على الإنترنت. تصنف مكتبات جامعة نيويورك مواد المشروع ضمن الملكية العامة بعد مراجعة حقوق النشر في بلدان النشر.",
+  "en": "A scanned copy from Princeton University Library holdings within the Arabic Collections Online project. New York University Libraries classify the project's material as public domain after reviewing copyright in the countries of publication."
+ },
+ "maktaba.read_aco": {
+  "ar": "قراءة خارجية في المجموعات العربية",
+  "en": "Read externally in the Arabic Collections"
+ },
+ "maktaba.book18.title": {
+  "ar": "شرح الأربعين النووية في الأحاديث الصحيحة النبوية",
+  "en": "Sharh al-Arba'in al-Nawawiyyah fi al-Ahadith al-Sahihah al-Nabawiyyah"
+ },
+ "maktaba.book18.meta": {
+  "ar": "ابن دقيق العيد · حديث · القاهرة، يطلب من المكتبة التجارية الكبرى، الطبعة الأولى · ١٢٠ صفحة · ٦٫٥ ميجا",
+  "en": "Ibn Daqiq al-Id · Hadith · Cairo, ordered from al-Maktabah al-Tijariyyah al-Kubra, first edition · 120 pages · 6.5 MB"
+ },
+ "maktaba.book18.note": {
+  "ar": "نسخة مصورة من مقتنيات مكتبات جامعة نيويورك ضمن مشروع المجموعات العربية على الإنترنت. تصنف مكتبات جامعة نيويورك مواد المشروع ضمن الملكية العامة بعد مراجعة حقوق النشر في بلدان النشر.",
+  "en": "A scanned copy from New York University Library holdings within the Arabic Collections Online project. New York University Libraries classify the project's material as public domain after reviewing copyright in the countries of publication."
+ },
+ "maktaba.book19.title": {
+  "ar": "مقاصد الإمام النووي",
+  "en": "Maqasid al-Imam al-Nawawi"
+ },
+ "maktaba.book19.meta": {
+  "ar": "يحيى بن شرف النووي · فقه · المطبعة الأدبية، بيروت · ٢٨ صفحة · ٢٫٣ ميجا",
+  "en": "Yahya ibn Sharaf al-Nawawi · Fiqh · al-Maktabah al-Adabiyyah, Beirut · 28 pages · 2.3 MB"
+ },
+ "maktaba.book19.note": {
+  "ar": "نسخة مصورة من مقتنيات الجامعة الأمريكية في بيروت ضمن مشروع المجموعات العربية على الإنترنت. تصنف مكتبات جامعة نيويورك مواد المشروع ضمن الملكية العامة بعد مراجعة حقوق النشر في بلدان النشر.",
+  "en": "A scanned copy from the American University of Beirut holdings within the Arabic Collections Online project. New York University Libraries classify the project's material as public domain after reviewing copyright in the countries of publication."
+ },
+ "maktaba.book20.title": {
+  "ar": "الرسالة المستطرفة",
+  "en": "Al-Risalah al-Mustatrafah"
+ },
+ "maktaba.book20.meta": {
+  "ar": "محمد بن جعفر الكتاني · حديث · مكتبة عرفة، بيروت · ١٨٨ صفحة · ١٨٫٣ ميجا",
+  "en": "Muhammad ibn Ja'far al-Kattani · Hadith · Maktabat Arifah, Beirut · 188 pages · 18.3 MB"
+ },
+ "maktaba.book21.title": {
+  "ar": "حاشية الأجهوري على شرح منظومة البيقونية",
+  "en": "Hashiyat al-Ajhuri on the Sharh of the Bayquniyyah poem"
+ },
+ "maktaba.book21.meta": {
+  "ar": "عطية الله الأجهوري · حديث · مصطفى البابي الحلبي وأولاده، مصر · ٩٦ صفحة · ١٢٫٩ ميجا",
+  "en": "Atiyyat Allah al-Ajhuri · Hadith · Mustafa al-Babi al-Halabi and Sons, Egypt · 96 pages · 12.9 MB"
+ },
+ "maktaba.book22.title": {
+  "ar": "رسالة في اصطلاحات الحديث",
+  "en": "A treatise on hadith terminology"
+ },
+ "maktaba.book22.meta": {
+  "ar": "حبيب محمد الكندي · حديث · مكتبة ومطبعة محمد علي صبيح وأولاده، مصر · ٥٦ صفحة · ٥٫٤ ميجا",
+  "en": "Habib Muhammad al-Kindi · Hadith · Muhammad Ali Sabih and Sons library and press, Egypt · 56 pages · 5.4 MB"
+ },
+ "maktaba.book23.title": {
+  "ar": "طراز البيقونية في علم مصطلح الحديث",
+  "en": "Tiraz al-Bayquniyyah in the science of hadith terminology"
+ },
+ "maktaba.book23.meta": {
+  "ar": "محمود أحمد عمر النشوي · حديث · مكتبة ومطبعة محمد علي صبيح وأولاده، مصر · ٢٤ صفحة · ١٫٩ ميجا",
+  "en": "Mahmud Ahmad Umar al-Nashawi · Hadith · Muhammad Ali Sabih and Sons library and press, Egypt · 24 pages · 1.9 MB"
+ },
+ "maktaba.book24.title": {
+  "ar": "رسالة التوحيد",
+  "en": "Risalat al-Tawhid"
+ },
+ "maktaba.book24.meta": {
+  "ar": "محمد عبده · فقه · المطبعة الخيرية، القاهرة · ١٣٠ صفحة · ١١٫٢ ميجا",
+  "en": "Muhammad Abduh · Fiqh · al-Khayriyyah press, Cairo · 130 pages · 11.2 MB"
+ },
+ "maktaba.external_libraries": {
+  "ar": "مكتبات خارجية",
+  "en": "External libraries"
+ },
+ "maktaba.meta_description": {
+  "ar": "كتب إسلامية كاملة: ما هو متاح للتحميل المباشر (PDF) وما هو موثّق برابط قراءة على أرشيف الإنترنت والمجموعات الرقمية، مع بيانات الطبعة والمصدر وحقوق كل كتاب.",
+  "en": "Complete Islamic books: what is available for direct download (PDF) and what is documented with a reading link on the Internet Archive and digital collections, with the edition data, source and rights of each book."
+ },
+ "quran.map_link": {
+  "ar": "خريطة المصحف",
+  "en": "Mushaf map"
+ },
+ "quran.ayah_link": {
+  "ar": "صفحة الآية والتفسير",
+  "en": "Verse and tafsir page"
+ },
+ "quran.surah.1.name": {
+  "ar": "الفاتحة",
+  "en": "Al-Fatihah"
+ },
+ "quran.surah.2.name": {
+  "ar": "البقرة",
+  "en": "Al-Baqarah"
+ },
+ "quran.surah.3.name": {
+  "ar": "آل عمران",
+  "en": "Aal-Imran"
+ },
+ "quran.surah.4.name": {
+  "ar": "النساء",
+  "en": "An-Nisa"
+ },
+ "quran.surah.5.name": {
+  "ar": "المائدة",
+  "en": "Al-Ma'idah"
+ },
+ "quran.surah.6.name": {
+  "ar": "الأنعام",
+  "en": "Al-An'am"
+ },
+ "quran.surah.7.name": {
+  "ar": "الأعراف",
+  "en": "Al-A'raf"
+ },
+ "quran.surah.8.name": {
+  "ar": "الأنفال",
+  "en": "Al-Anfal"
+ },
+ "quran.surah.9.name": {
+  "ar": "التوبة",
+  "en": "At-Tawbah"
+ },
+ "quran.surah.10.name": {
+  "ar": "يونس",
+  "en": "Yunus"
+ },
+ "quran.surah.11.name": {
+  "ar": "هود",
+  "en": "Hud"
+ },
+ "quran.surah.12.name": {
+  "ar": "يوسف",
+  "en": "Yusuf"
+ },
+ "quran.surah.13.name": {
+  "ar": "الرعد",
+  "en": "Ar-Ra'd"
+ },
+ "quran.surah.14.name": {
+  "ar": "إبراهيم",
+  "en": "Ibrahim"
+ },
+ "quran.surah.15.name": {
+  "ar": "الحجر",
+  "en": "Al-Hijr"
+ },
+ "quran.surah.16.name": {
+  "ar": "النحل",
+  "en": "An-Nahl"
+ },
+ "quran.surah.17.name": {
+  "ar": "الإسراء",
+  "en": "Al-Isra"
+ },
+ "quran.surah.18.name": {
+  "ar": "الكهف",
+  "en": "Al-Kahf"
+ },
+ "quran.surah.19.name": {
+  "ar": "مريم",
+  "en": "Maryam"
+ },
+ "quran.surah.20.name": {
+  "ar": "طه",
+  "en": "Ta-Ha"
+ },
+ "quran.surah.21.name": {
+  "ar": "الأنبياء",
+  "en": "Al-Anbiya"
+ },
+ "quran.surah.22.name": {
+  "ar": "الحج",
+  "en": "Al-Hajj"
+ },
+ "quran.surah.23.name": {
+  "ar": "المؤمنون",
+  "en": "Al-Mu'minun"
+ },
+ "quran.surah.24.name": {
+  "ar": "النور",
+  "en": "An-Nur"
+ },
+ "quran.surah.25.name": {
+  "ar": "الفرقان",
+  "en": "Al-Furqan"
+ },
+ "quran.surah.26.name": {
+  "ar": "الشعراء",
+  "en": "Ash-Shu'ara"
+ },
+ "quran.surah.27.name": {
+  "ar": "النمل",
+  "en": "An-Naml"
+ },
+ "quran.surah.28.name": {
+  "ar": "القصص",
+  "en": "Al-Qasas"
+ },
+ "quran.surah.29.name": {
+  "ar": "العنكبوت",
+  "en": "Al-Ankabut"
+ },
+ "quran.surah.30.name": {
+  "ar": "الروم",
+  "en": "Ar-Rum"
+ },
+ "quran.surah.31.name": {
+  "ar": "لقمان",
+  "en": "Luqman"
+ },
+ "quran.surah.32.name": {
+  "ar": "السجدة",
+  "en": "As-Sajdah"
+ },
+ "quran.surah.33.name": {
+  "ar": "الأحزاب",
+  "en": "Al-Ahzab"
+ },
+ "quran.surah.34.name": {
+  "ar": "سبإ",
+  "en": "Saba"
+ },
+ "quran.surah.35.name": {
+  "ar": "فاطر",
+  "en": "Fatir"
+ },
+ "quran.surah.36.name": {
+  "ar": "يسٓ",
+  "en": "Ya-Sin"
+ },
+ "quran.surah.37.name": {
+  "ar": "الصافات",
+  "en": "As-Saffat"
+ },
+ "quran.surah.38.name": {
+  "ar": "صٓ",
+  "en": "Sad"
+ },
+ "quran.surah.39.name": {
+  "ar": "الزمر",
+  "en": "Az-Zumar"
+ },
+ "quran.surah.40.name": {
+  "ar": "غافر",
+  "en": "Ghafir"
+ },
+ "quran.surah.41.name": {
+  "ar": "فصلت",
+  "en": "Fussilat"
+ },
+ "quran.surah.42.name": {
+  "ar": "الشورى",
+  "en": "Ash-Shura"
+ },
+ "quran.surah.43.name": {
+  "ar": "الزخرف",
+  "en": "Az-Zukhruf"
+ },
+ "quran.surah.44.name": {
+  "ar": "الدخان",
+  "en": "Ad-Dukhan"
+ },
+ "quran.surah.45.name": {
+  "ar": "الجاثية",
+  "en": "Al-Jathiyah"
+ },
+ "quran.surah.46.name": {
+  "ar": "الأحقاف",
+  "en": "Al-Ahqaf"
+ },
+ "quran.surah.47.name": {
+  "ar": "محمد",
+  "en": "Muhammad"
+ },
+ "quran.surah.48.name": {
+  "ar": "الفتح",
+  "en": "Al-Fath"
+ },
+ "quran.surah.49.name": {
+  "ar": "الحجرات",
+  "en": "Al-Hujurat"
+ },
+ "quran.surah.50.name": {
+  "ar": "قٓ",
+  "en": "Qaf"
+ },
+ "quran.surah.51.name": {
+  "ar": "الذاريات",
+  "en": "Adh-Dhariyat"
+ },
+ "quran.surah.52.name": {
+  "ar": "الطور",
+  "en": "At-Tur"
+ },
+ "quran.surah.53.name": {
+  "ar": "النجم",
+  "en": "An-Najm"
+ },
+ "quran.surah.54.name": {
+  "ar": "القمر",
+  "en": "Al-Qamar"
+ },
+ "quran.surah.55.name": {
+  "ar": "الرحمن",
+  "en": "Ar-Rahman"
+ },
+ "quran.surah.56.name": {
+  "ar": "الواقعة",
+  "en": "Al-Waqi'ah"
+ },
+ "quran.surah.57.name": {
+  "ar": "الحديد",
+  "en": "Al-Hadid"
+ },
+ "quran.surah.58.name": {
+  "ar": "المجادلة",
+  "en": "Al-Mujadilah"
+ },
+ "quran.surah.59.name": {
+  "ar": "الحشر",
+  "en": "Al-Hashr"
+ },
+ "quran.surah.60.name": {
+  "ar": "الممتحنة",
+  "en": "Al-Mumtahanah"
+ },
+ "quran.surah.61.name": {
+  "ar": "الصف",
+  "en": "As-Saff"
+ },
+ "quran.surah.62.name": {
+  "ar": "الجمعة",
+  "en": "Al-Jumu'ah"
+ },
+ "quran.surah.63.name": {
+  "ar": "المنافقون",
+  "en": "Al-Munafiqun"
+ },
+ "quran.surah.64.name": {
+  "ar": "التغابن",
+  "en": "At-Taghabun"
+ },
+ "quran.surah.65.name": {
+  "ar": "الطلاق",
+  "en": "At-Talaq"
+ },
+ "quran.surah.66.name": {
+  "ar": "التحريم",
+  "en": "At-Tahrim"
+ },
+ "quran.surah.67.name": {
+  "ar": "الملك",
+  "en": "Al-Mulk"
+ },
+ "quran.surah.68.name": {
+  "ar": "القلم",
+  "en": "Al-Qalam"
+ },
+ "quran.surah.69.name": {
+  "ar": "الحاقة",
+  "en": "Al-Haqqah"
+ },
+ "quran.surah.70.name": {
+  "ar": "المعارج",
+  "en": "Al-Ma'arij"
+ },
+ "quran.surah.71.name": {
+  "ar": "نوح",
+  "en": "Nuh"
+ },
+ "quran.surah.72.name": {
+  "ar": "الجن",
+  "en": "Al-Jinn"
+ },
+ "quran.surah.73.name": {
+  "ar": "المزمل",
+  "en": "Al-Muzzammil"
+ },
+ "quran.surah.74.name": {
+  "ar": "المدثر",
+  "en": "Al-Muddaththir"
+ },
+ "quran.surah.75.name": {
+  "ar": "القيامة",
+  "en": "Al-Qiyamah"
+ },
+ "quran.surah.76.name": {
+  "ar": "الإنسان",
+  "en": "Al-Insan"
+ },
+ "quran.surah.77.name": {
+  "ar": "المرسلات",
+  "en": "Al-Mursalat"
+ },
+ "quran.surah.78.name": {
+  "ar": "النبإ",
+  "en": "An-Naba"
+ },
+ "quran.surah.79.name": {
+  "ar": "النازعات",
+  "en": "An-Nazi'at"
+ },
+ "quran.surah.80.name": {
+  "ar": "عبس",
+  "en": "Abasa"
+ },
+ "quran.surah.81.name": {
+  "ar": "التكوير",
+  "en": "At-Takwir"
+ },
+ "quran.surah.82.name": {
+  "ar": "الانفطار",
+  "en": "Al-Infitar"
+ },
+ "quran.surah.83.name": {
+  "ar": "المطففين",
+  "en": "Al-Mutaffifin"
+ },
+ "quran.surah.84.name": {
+  "ar": "الانشقاق",
+  "en": "Al-Inshiqaq"
+ },
+ "quran.surah.85.name": {
+  "ar": "البروج",
+  "en": "Al-Buruj"
+ },
+ "quran.surah.86.name": {
+  "ar": "الطارق",
+  "en": "At-Tariq"
+ },
+ "quran.surah.87.name": {
+  "ar": "الأعلى",
+  "en": "Al-A'la"
+ },
+ "quran.surah.88.name": {
+  "ar": "الغاشية",
+  "en": "Al-Ghashiyah"
+ },
+ "quran.surah.89.name": {
+  "ar": "الفجر",
+  "en": "Al-Fajr"
+ },
+ "quran.surah.90.name": {
+  "ar": "البلد",
+  "en": "Al-Balad"
+ },
+ "quran.surah.91.name": {
+  "ar": "الشمس",
+  "en": "Ash-Shams"
+ },
+ "quran.surah.92.name": {
+  "ar": "الليل",
+  "en": "Al-Layl"
+ },
+ "quran.surah.93.name": {
+  "ar": "الضحى",
+  "en": "Ad-Duha"
+ },
+ "quran.surah.94.name": {
+  "ar": "الشرح",
+  "en": "Ash-Sharh"
+ },
+ "quran.surah.95.name": {
+  "ar": "التين",
+  "en": "At-Tin"
+ },
+ "quran.surah.96.name": {
+  "ar": "العلق",
+  "en": "Al-Alaq"
+ },
+ "quran.surah.97.name": {
+  "ar": "القدر",
+  "en": "Al-Qadr"
+ },
+ "quran.surah.98.name": {
+  "ar": "البينة",
+  "en": "Al-Bayyinah"
+ },
+ "quran.surah.99.name": {
+  "ar": "الزلزلة",
+  "en": "Az-Zalzalah"
+ },
+ "quran.surah.100.name": {
+  "ar": "العاديات",
+  "en": "Al-Adiyat"
+ },
+ "quran.surah.101.name": {
+  "ar": "القارعة",
+  "en": "Al-Qari'ah"
+ },
+ "quran.surah.102.name": {
+  "ar": "التكاثر",
+  "en": "At-Takathur"
+ },
+ "quran.surah.103.name": {
+  "ar": "العصر",
+  "en": "Al-Asr"
+ },
+ "quran.surah.104.name": {
+  "ar": "الهمزة",
+  "en": "Al-Humazah"
+ },
+ "quran.surah.105.name": {
+  "ar": "الفيل",
+  "en": "Al-Fil"
+ },
+ "quran.surah.106.name": {
+  "ar": "قريش",
+  "en": "Quraysh"
+ },
+ "quran.surah.107.name": {
+  "ar": "الماعون",
+  "en": "Al-Ma'un"
+ },
+ "quran.surah.108.name": {
+  "ar": "الكوثر",
+  "en": "Al-Kawthar"
+ },
+ "quran.surah.109.name": {
+  "ar": "الكافرون",
+  "en": "Al-Kafirun"
+ },
+ "quran.surah.110.name": {
+  "ar": "النصر",
+  "en": "An-Nasr"
+ },
+ "quran.surah.111.name": {
+  "ar": "المسد",
+  "en": "Al-Masad"
+ },
+ "quran.surah.112.name": {
+  "ar": "الإخلاص",
+  "en": "Al-Ikhlas"
+ },
+ "quran.surah.113.name": {
+  "ar": "الفلق",
+  "en": "Al-Falaq"
+ },
+ "quran.surah.114.name": {
+  "ar": "الناس",
+  "en": "An-Nas"
+ }
+}
