@@ -1116,7 +1116,7 @@ body.light .jnd-city b{color:#0d2745}
 <header class="topbar">
   <div class="wrap topline">
     <div class="brand"><svg class="arch" viewBox="0 0 300 78" aria-hidden="true" preserveAspectRatio="none"><path d="M10 74V40C10 20 66 8 150 8s140 12 140 32v34" fill="none" stroke="url(#gGold2)" stroke-width="1.6" opacity=".85"/><path d="M18 74V41c0-16 50-27 132-27s132 11 132 27v33" fill="none" stroke="#7a5c22" stroke-width=".8" opacity=".5"/><path d="M150 3.2l4.6 4.8-4.6 4.8-4.6-4.8z" fill="url(#gGold)" stroke="#7a5c22" stroke-width=".9"/><circle cx="10" cy="40" r="2.6" fill="url(#gGold)" stroke="#7a5c22" stroke-width=".9"/><circle cx="290" cy="40" r="2.6" fill="url(#gGold)" stroke="#7a5c22" stroke-width=".9"/></svg>
-      <div class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quran"/></svg><h1>جنة القرءان</h1></div>
+      <div class="mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-quran"/></svg><h1 data-i18n="home.hero.brand">جنة القرءان</h1></div>
       <div class="sub"><i></i>الموسوعة الإسلامية الشاملة<i class="r"></i></div>
     </div>
     <div class="tools"><button type="button" id="btnModeHome" aria-label="الوضع النهاري" title="الوضع النهاري"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="22" height="22"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><button type="button" id="btnPalette" aria-label="لون الموقع" title="لون الموقع"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" width="24" height="24"><circle cx="12" cy="12" r="9.1"/><path d="M12 2.9a9.1 9.1 0 0 1 0 18.2z" fill="currentColor" stroke="none"/></svg></button>
@@ -1149,8 +1149,8 @@ body.light .jnd-city b{color:#0d2745}
       <div class="jn-ht-count" id="jnHeroCount">—</div>
     </div>
     <div class="jn-hwelcome">
-      <h2>مرحبا بك في <span>جنة القرءان</span></h2>
-      <p>موسوعة إسلامية رقمية شاملة .. للقرآن الكريم وعلومه .. والتفسير .. والحديث .. والعلوم الشرعية والمعرفة الإسلامية في مكان واحد</p>
+      <h2>مرحبا بك في <span data-i18n="home.hero.brand">جنة القرءان</span></h2>
+      <p data-i18n="home.hero.lead">موسوعة إسلامية رقمية شاملة .. للقرآن الكريم وعلومه .. والتفسير .. والحديث .. والعلوم الشرعية والمعرفة الإسلامية في مكان واحد</p>
       <a class="jn-hbtn" href="/quran/"><svg><use href="#i-quran"/></svg><span data-i18n="btn.start_reading">ابدأ القراءة</span></a>
     </div>
   </div>
@@ -1181,7 +1181,7 @@ body.light .jnd-city b{color:#0d2745}
         <div class="pt-head"><svg><use href="#i-mosque"/></svg>مواقيت الصلاة اليوم</div>
         <div class="pt-now"><span class="k" id="pName" data-i18n="prayer.isha">العشاء</span><span class="v" id="pTime">٠٧:١٩ م</span></div>
         <div class="pt-div"></div>
-        <div class="pt-rem"><svg><use href="#i-clock"/></svg><span>متبقى على <b id="pName2">الفجر</b></span></div>
+        <div class="pt-rem"><svg><use href="#i-clock"/></svg><span>متبقى على <b id="pName2" data-i18n="prayer.fajr">الفجر</b></span></div>
         <div class="pt-count" id="pCount">باقي ٠ س ٠ د</div>
          
         <div class="pt-row" id="pRow"></div>
@@ -1285,7 +1285,7 @@ body.light .jnd-city b{color:#0d2745}
 
 
 
-<a class="cta-hit" href="/quran/"><span class="sr" data-i18n="home.cta.quran_short">القرءان الكريم</span><span class="pill-lbl" aria-hidden="true">القرءان الكريم</span></a>
+<a class="cta-hit" href="/quran/"><span class="sr" data-i18n="home.cta.quran_short">القرءان الكريم</span><span class="pill-lbl" aria-hidden="true" data-i18n="home.cta.quran_short">القرءان الكريم</span></a>
 </div>
 <script>
 /* ٢٢ ديسمبر: وحدة القياس --u كانت 100vw، و100vw بتحسب شريط التمرير، فالمشهد كان بيكبر ١٥px
@@ -2123,5 +2123,6 @@ setInterval(cp,1000);})();
 </script>
 <script src="i18n/en.js" defer></script>
 <script src="i18n/apply.js" defer></script>
+<script src="js/i18n-v9.js" defer></script>
 </body>
 </html>
