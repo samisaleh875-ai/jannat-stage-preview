@@ -58,3 +58,28 @@ function run(){
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",function(){setTimeout(run,60);});else setTimeout(run,60);
 setTimeout(run,900);setTimeout(run,2000);
 })();
+
+
+(function(){
+'use strict';
+function isEn(){try{return localStorage.getItem('lg')==='en';}catch(e){return false;}}
+var CITY={"القاهرة": "Cairo", "الإسكندرية": "Alexandria", "الجيزة": "Giza", "العاشر من رمضان": "10th of Ramadan", "الزقازيق": "Zagazig", "المنصورة": "Mansoura", "طنطا": "Tanta", "بنها": "Banha", "شبرا الخيمة": "Shubra El Kheima", "دمياط": "Damietta", "بورسعيد": "Port Said", "الإسماعيلية": "Ismailia", "السويس": "Suez", "كفر الشيخ": "Kafr El Sheikh", "دمنهور": "Damanhour", "مرسى مطروح": "Marsa Matruh", "الفيوم": "Fayoum", "بني سويف": "Beni Suef", "المنيا": "Minya", "أسيوط": "Assiut", "سوهاج": "Sohag", "قنا": "Qena", "الأقصر": "Luxor", "أسوان": "Aswan", "الغردقة": "Hurghada", "شرم الشيخ": "Sharm El Sheikh", "مكة المكرمة": "Makkah", "المدينة المنورة": "Madinah", "الرياض": "Riyadh", "جدة": "Jeddah", "الدمام": "Dammam", "دبي": "Dubai", "أبوظبي": "Abu Dhabi", "الدوحة": "Doha", "الكويت": "Kuwait", "المنامة": "Manama", "مسقط": "Muscat", "عمّان": "Amman", "القدس": "Jerusalem", "غزة": "Gaza", "بيروت": "Beirut", "دمشق": "Damascus", "بغداد": "Baghdad", "الخرطوم": "Khartoum", "طرابلس": "Tripoli", "تونس": "Tunis", "الجزائر": "Algiers", "الرباط": "Rabat", "نواكشوط": "Nouakchott", "إستانبول": "Istanbul", "لندن": "London", "باريس": "Paris", "برلين": "Berlin", "نيويورك": "New York", "دسوق": "Desouq"};
+var UI={"الفجر": "Fajr", "الشروق": "Sunrise", "الظهر": "Dhuhr", "العصر": "Asr", "المغرب": "Maghrib", "العشاء": "Isha", "الجمعة": "Friday", "السبت": "Saturday", "الأحد": "Sunday", "الاثنين": "Monday", "الثلاثاء": "Tuesday", "الأربعاء": "Wednesday", "الخميس": "Thursday", "يناير": "January", "فبراير": "February", "مارس": "March", "أبريل": "April", "مايو": "May", "يونيو": "June", "يوليو": "July", "أغسطس": "August", "سبتمبر": "September", "أكتوبر": "October", "نوفمبر": "November", "ديسمبر": "December", "الأزرق Al-Mulkي": "Royal Blue", "الأخضر الوقور": "Emerald", "الرملي الدافئ": "Warm Sand", "Al-Lailي الداكن": "Midnight", "The seerah والتاريخ": "The Seerah and History", "The Holy Quran وTafsir": "The Holy Quran and Tafsir", "Adhkar والرقية": "Adhkar and Ruqyah", "Prayer ومواعيدها": "Prayer and Times", "Radio الإسلامية": "Islamic Radio", "Recitation check والتلاوات": "Recitation Check and Tilawat", "ش": "E", "ج": "N", "س": "S", "ص": "AM", "م": "PM", "هـ": "AH"};
+function digits(s){return s.replace(/[\u0660-\u0669]/g,function(c){return String('\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669'.indexOf(c));});}
+function fix(t){
+  if(CITY[t])return CITY[t];
+  if(UI[t])return UI[t];
+  var s=digits(t);
+  s=s.replace(/(^|[\s(])\u0635(?=$|[\s)])/g,'$1AM').replace(/(^|[\s(])\u0645(?=$|[\s)])/g,'$1PM');
+  Object.keys(UI).forEach(function(k){if(k.length>3&&s.indexOf(k)>=0)s=s.split(k).join(UI[k]);});
+  Object.keys(CITY).forEach(function(k){if(s.indexOf(k)>=0)s=s.split(k).join(CITY[k]);});
+  return s;
+}
+function run(){
+  if(!isEn())return;
+  var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),n,list=[];
+  while((n=w.nextNode())){if(/[\u0600-\u06FF\u0660-\u0669]/.test(n.nodeValue||''))list.push(n);}
+  list.forEach(function(n){var p=n.parentElement;if(!p)return;var tag=p.tagName;if(tag==='SCRIPT'||tag==='STYLE'||tag==='NOSCRIPT')return;var v=fix(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v;});
+}
+run();[200,700,1500,3000,5000].forEach(function(d){setTimeout(run,d);});
+})();
