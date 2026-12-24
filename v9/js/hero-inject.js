@@ -71,6 +71,7 @@ function go(){
   if(prayerOld&&pbox&&prayerOld.textContent.trim().length>3){pbox.appendChild(prayerOld);}else if(pbox){pbox.style.display='none';}
   old.parentNode.replaceChild(holder,old);
   var st=document.createElement('style');st.textContent=CSS;document.head.appendChild(st);
+  var hh=document.querySelector('.jnh2');if(hh){hh.style.overflow='hidden';}
   var w=document.querySelector('.jn-hwelcome');if(w){w.style.display='none';}
   var AR={t:'جنة القرءان',l1:'المصحف الشريف كاملاً بالرسم العثماني',l2:'التفسير، الأحاديث، الأذكار، والموسوعة الإسلامية',b:['القرآن','التفسير','الكتب','الأذكار','التلاوة','والمزيد']};
   var EN={t:'Jannat Al-Quran',l1:'The Holy Quran in the Uthmani script',l2:'Tafsir, Hadith, Adhkar and the Islamic Encyclopedia',b:['Quran','Tafsir','Books','Adhkar','Recitation','More']};
