@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFE9B4"/>
+      <stop offset="0.32" stop-color="#F5CE84"/>
+      <stop offset="0.68" stop-color="#DEA73F"/>
+      <stop offset="1" stop-color="#B8812A"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#FFD891"/>
+      <stop offset="1" stop-color="#C9902F"/>
+    </linearGradient>
+    <mask id="cut">
+      <rect x="0" y="0" width="256" height="256" fill="#fff"/>
+      <g fill="#000">
+        <path d="M74 208v-26c0-10 8-18 18-18s18 8 18 18v26z"/>
+        <path d="M110 208v-26c0-10 8-18 18-18s18 8 18 18v26z"/>
+        <path d="M146 208v-26c0-10 8-18 18-18s18 8 18 18v26z"/>
+      </g>
+    </mask>
+    <mask id="cres">
+      <rect x="0" y="0" width="256" height="256" fill="#fff"/>
+      <circle cx="124" cy="24" r="9" fill="#000"/>
+    </mask>
+  </defs>
+  <g transform="rotate(4 128 97)">
+    <rect x="58" y="72" width="150" height="34" rx="7" fill="url(#g2)"/>
+    <rect x="58" y="72" width="150" height="10" rx="5" fill="#FFE9B4" opacity="0.42"/>
+    <rect x="52" y="92" width="162" height="12" rx="5" fill="url(#g)"/>
+    <rect x="52" y="100" width="162" height="4" rx="2" fill="#8A5A16" opacity="0.35"/>
+  </g>
+  <g transform="rotate(-3 128 145)">
+    <rect x="50" y="124" width="164" height="34" rx="7" fill="url(#g)"/>
+    <rect x="50" y="124" width="164" height="10" rx="5" fill="#FFF0C9" opacity="0.5"/>
+    <rect x="44" y="144" width="176" height="12" rx="5" fill="url(#g2)"/>
+    <rect x="44" y="152" width="176" height="4" rx="2" fill="#8A5A16" opacity="0.3"/>
+  </g>
+  <g>
+    <rect x="42" y="176" width="176" height="34" rx="7" fill="url(#g2)"/>
+    <rect x="42" y="176" width="176" height="10" rx="5" fill="#FFE9B4" opacity="0.42"/>
+    <rect x="36" y="196" width="188" height="13" rx="6" fill="url(#g)"/>
+    <rect x="36" y="204" width="188" height="4" rx="2" fill="#8A5A16" opacity="0.35"/>
+  </g>
+</svg>

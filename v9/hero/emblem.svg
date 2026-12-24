@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 820" width="1024" height="820">
+  <defs>
+    <linearGradient id="gold" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFE9B4"/>
+      <stop offset="0.30" stop-color="#F6CE85"/>
+      <stop offset="0.62" stop-color="#E0A945"/>
+      <stop offset="1" stop-color="#BE8629"/>
+    </linearGradient>
+    <linearGradient id="gold2" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#FFDFA0"/>
+      <stop offset="0.45" stop-color="#EFC072"/>
+      <stop offset="1" stop-color="#C08B2C"/>
+    </linearGradient>
+    <mask id="cres">
+      <rect x="0" y="0" width="1024" height="820" fill="#fff"/>
+      <circle cx="524" cy="277" r="16" fill="#000"/>
+    </mask>
+  </defs>
+
+  <!-- outer ogee arch -->
+  <path d="M 116 606
+           L 116 442
+           C 116 330 196 250 300 212
+           C 372 186 452 154 512 86
+           C 572 154 652 186 724 212
+           C 828 250 908 330 908 442
+           L 908 606"
+        fill="none" stroke="url(#gold)" stroke-width="30" stroke-linejoin="miter" stroke-linecap="butt"/>
+
+  <!-- inner mihrab -->
+  <path d="M 408 556 L 408 452 C 408 400 442 372 476 344 C 492 330 504 316 512 300
+           C 520 316 532 330 548 344 C 582 372 616 400 616 452 L 616 556"
+        fill="none" stroke="url(#gold2)" stroke-width="15" stroke-linejoin="miter"/>
+  <circle cx="512" cy="281" r="17" fill="url(#gold2)" mask="url(#cres)"/>
+
+  <!-- open book -->
+  <g fill="url(#gold)">
+    <path d="M 512 556 C 424 520 306 512 196 532 L 30 674 C 176 644 376 668 512 752 Z"/>
+    <path d="M 512 556 C 600 520 718 512 828 532 L 994 674 C 848 644 648 668 512 752 Z"/>
+  </g>
+  <g fill="none" stroke="#FFF0C9" stroke-width="9" opacity="0.6" stroke-linecap="round">
+    <path d="M 512 556 C 424 520 306 512 196 532"/>
+    <path d="M 512 556 C 600 520 718 512 828 532"/>
+  </g>
+  <g fill="none" stroke="#8A5A16" stroke-width="7" opacity="0.3" stroke-linecap="round">
+    <path d="M 240 562 C 336 552 444 582 512 626"/>
+    <path d="M 784 562 C 688 552 580 582 512 626"/>
+  </g>
+  <g fill="none" stroke="#FFF0C9" stroke-width="7" opacity="0.35" stroke-linecap="round">
+    <path d="M 512 590 C 432 560 330 550 232 566"/>
+    <path d="M 512 590 C 592 560 694 550 792 566"/>
+  </g>
+  <path d="M 512 700 V 744" stroke="url(#gold2)" stroke-width="15" stroke-linecap="round"/>
+  <path d="M 74 470 V 528" stroke="url(#gold2)" stroke-width="12" stroke-linecap="round"/>
+  <path d="M 950 470 V 528" stroke="url(#gold2)" stroke-width="12" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFE9B4"/>
+      <stop offset="0.32" stop-color="#F5CE84"/>
+      <stop offset="0.68" stop-color="#DEA73F"/>
+      <stop offset="1" stop-color="#B8812A"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#FFD891"/>
+      <stop offset="1" stop-color="#C9902F"/>
+    </linearGradient>
+    <mask id="cut">
+      <rect x="0" y="0" width="256" height="256" fill="#fff"/>
+      <g fill="#000">
+        <path d="M74 208v-26c0-10 8-18 18-18s18 8 18 18v26z"/>
+        <path d="M110 208v-26c0-10 8-18 18-18s18 8 18 18v26z"/>
+        <path d="M146 208v-26c0-10 8-18 18-18s18 8 18 18v26z"/>
+      </g>
+    </mask>
+    <mask id="cres">
+      <rect x="0" y="0" width="256" height="256" fill="#fff"/>
+      <circle cx="124" cy="24" r="9" fill="#000"/>
+    </mask>
+  </defs>
+  <circle cx="128" cy="24" r="9" fill="url(#g2)" mask="url(#cres)"/>
+  <path d="M128 36v20" stroke="url(#g2)" stroke-width="8" stroke-linecap="round"/>
+  <path d="M62 126c0-40 30-70 66-70s66 30 66 70v6H62v-6z" fill="url(#g)"/>
+  <path d="M62 126c0-40 30-70 66-70" fill="none" stroke="#FFF0C9" stroke-width="4" opacity="0.45"/>
+  <rect x="54" y="130" width="148" height="12" rx="6" fill="url(#g2)"/>
+  <g mask="url(#cut)">
+    <rect x="48" y="146" width="160" height="66" rx="8" fill="url(#g)"/>
+    <rect x="48" y="146" width="160" height="66" rx="8" fill="none" stroke="url(#g2)" stroke-width="2" opacity="0.5"/>
+  </g>
+  <rect x="42" y="210" width="172" height="13" rx="6" fill="url(#g2)"/>
+</svg>

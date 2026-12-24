@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="g" x1="0.1" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#FFE9B4"/>
+      <stop offset="0.32" stop-color="#F5CE84"/>
+      <stop offset="0.68" stop-color="#DEA73F"/>
+      <stop offset="1" stop-color="#B8812A"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0" stop-color="#FFD891"/>
+      <stop offset="1" stop-color="#C9902F"/>
+    </linearGradient>
+    <mask id="cut">
+      <rect x="0" y="0" width="256" height="256" fill="#fff"/>
+      <g fill="#000">
+        <path d="M74 208v-26c0-10 8-18 18-18s18 8 18 18v26z"/>
+        <path d="M110 208v-26c0-10 8-18 18-18s18 8 18 18v26z"/>
+        <path d="M146 208v-26c0-10 8-18 18-18s18 8 18 18v26z"/>
+      </g>
+    </mask>
+    <mask id="cres">
+      <rect x="0" y="0" width="256" height="256" fill="#fff"/>
+      <circle cx="124" cy="24" r="9" fill="#000"/>
+    </mask>
+  </defs>
+  <path d="M128 78c-24-16-58-20-90-14v118c32-6 66-2 90 14V78z" fill="url(#g)"/>
+  <path d="M128 78c24-16 58-20 90-14v118c-32-6-66-2-90 14V78z" fill="url(#g2)"/>
+  <path d="M128 78c-24-16-58-20-90-14" fill="none" stroke="#FFF0C9" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+  <path d="M128 78c24-16 58-20 90-14" fill="none" stroke="#FFF0C9" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
+  <path d="M128 88v100" stroke="#8A5A16" stroke-width="4" opacity="0.4"/>
+  <g fill="#8A5A16" opacity="0.22">
+    <path d="M58 84c22-1 44 4 58 13v8c-14-9-36-14-58-13z"/>
+    <path d="M198 84c-22-1-44 4-58 13v8c14-9 36-14 58-13z"/>
+  </g>
+</svg>
