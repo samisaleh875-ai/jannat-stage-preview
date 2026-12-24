@@ -1939,7 +1939,7 @@ window.addEventListener('load',function(){setTimeout(apply,1500);setTimeout(appl
     var tz=2;
     try{ var f=new Intl.DateTimeFormat("en-US",{timeZone:window.__prayerTz||undefined,timeZoneName:"shortOffset"});
       var nm=f.formatToParts(d).filter(function(x){return x.type==="timeZoneName";})[0];
-      var mm=nm&&nm.value.match(GMT([+-])(\d{1,2})(?::(\d{2}))?/);
+      var mm=nm&&nm.value.match(/GMT([+-])(\d{1,2})(?::(\d{2}))?/);
       if(mm){ tz=(mm[1]==="-"?-1:1)*(+mm[2]+(+mm[3]||0)/60); }
     }catch(err){}
     var dhuhr=12+tz-lng/15-eqt;
