@@ -21,6 +21,7 @@ Object.keys(ar).forEach(function(k){var a=String(ar[k]||"").trim(),e=pack[k];if(
  var a=p.split("|")[0],e=p.split("|")[1]; if(map[a]===undefined){map[a]=e;keys.push(a);}
 });
 ["آية ١|Ayah 1","آية ٢|Ayah 2","آية ٣|Ayah 3","آية ٤|Ayah 4","آية ٥|Ayah 5","آية ٦|Ayah 6","آية ٧|Ayah 7","اكتب تدبرك في الآية|Write your reflection on this ayah","ملاحظتي على هذه الآية|My note on this ayah","تُحفظ في جهازك وحده، وتظهر كلها في «دفتر الآيات».|Saved on your device alone, and all shown in the Ayah Notebook.","دفتر الآيات ←|Ayah Notebook →","المكتبة والتطبيقات|Library and Apps","المكتبة|Library","الآية السابقة|Previous ayah","الآية التالية|Next ayah","انسخ الآية|Copy ayah","حكم تجويدي في الآية|Tajweed note on this ayah","روابط تخص الآية|Links for this ayah","مفيش نص لهذه الآية في الملف.|No text for this ayah in the file.","مفيش آية قريبة منها في المعنى بشكل واضح.|No clearly related ayah found.","مش قادر أجيب التلاوة دلوقتي — جرّب تحدّث الصفحة أو تفتحها على نت أقوى.|Can't load the recitation right now. Try refreshing the page or opening it on a stronger connection.","الآيات القريبة مختارة بالكلمات المشتركة بينها وبين الآية دي من نص المصحف.|Related ayahs are picked by words they share with this ayah in the Quran text.","مفيش في الآية دي نون ساكنة أو تنوين أو ميم ساكنة بحكم واضح من الحرف اللي بعدها.|This ayah has no noon sakinah, tanween or meem sakinah with a clear rule from the following letter.","أبتدئ قراءة القرآن باسم الله مستعينا به، (اللهِ) علم على الرب -تبارك وتعالى- المعبود بحق دون سواه، وهو أخص أسماء الله تعالى، ولا يسمى به غيره سبحانه. (الرَّحْمَنِ) ذي الرحمة العامة الذي وسعت رحمته جميع الخلق، (الرَّحِيمِ) بالمؤمنين، وهما اسمان من أسمائه تعالى، يتضمنان إثبات صفة الرحمة لله تعالى كما يليق بجلاله.|I begin reciting the Quran with the name of Allah, seeking His help. (Allah) is the name of the Lord, exalted, the one truly worshipped, and the most particular of His names. (Ar-Rahman) is the one of universal mercy whose mercy embraces all creation; (Ar-Rahim) is the one merciful to the believers."].forEach(function(p){var a=p.split("|")[0],e=p.split("|")[1];if(map[a]===undefined){map[a]=e;keys.push(a);}});
+["سورة آل عمران — الآية ١|Surah Al Imran — Ayah 1","سورة آل عمران — الآية 1|Surah Al Imran — Ayah 1","المكتبة والتطبيقات|Library and Apps","كل وابطي|All my links","الصوت: التلاوة مشاري راشد العفاسي من verses.quran.com، والموقع ما بيستضيفش أي ملف صوت.|Audio: recitation by Mishary Rashid Alafasy from verses.quran.com. The site does not host any audio file.","الصوت: Recitation مشاري راشد العفاسي من verses.quran.com، والموقع ما بيستضيفش أي ملف صوت.|Audio: recitation by Mishary Rashid Alafasy from verses.quran.com. The site does not host any audio file."].forEach(function(p){var a=p.split("|")[0],e=p.split("|")[1];if(map[a]===undefined){map[a]=e;keys.push(a);}});
 keys.sort(function(x,y){return y.length-x.length;});
 function norm(t){return String(t||"").replace(/\s+/g," ").trim();}
 var rev={};Object.keys(map).forEach(function(a){rev[norm(a)]=map[a];});
@@ -31,6 +32,7 @@ function latin(s){
  .replace(/[\u06F0-\u06F9]/g,function(d){return String(d.charCodeAt(0)-0x06F0);})
  .replace(/\s*ص\b/g," AM").replace(/\s*م\b/g," PM");
 }
+window.__jnTr=tr;
 var SKIP=/(^|\s)(ayah|hero-ayah|qtext|jnd-quran|arabic-only)(\s|$)/i;
 function ok(el){for(var n=el;n&&n.nodeType===1;n=n.parentElement){if(n.hasAttribute&&n.hasAttribute("data-no-i18n"))return false;var c=n.className;if(c&&typeof c==="string"&&SKIP.test(c))return false;}return true;}
 function fixCount(s){
@@ -87,7 +89,7 @@ function run(){
   if(!isEn())return;
   var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),n,list=[];
   while((n=w.nextNode())){if(/[\u0600-\u06FF\u0660-\u0669]/.test(n.nodeValue||''))list.push(n);}
-  list.forEach(function(n){var p=n.parentElement;if(!p)return;var tag=p.tagName;if(tag==='SCRIPT'||tag==='STYLE'||tag==='NOSCRIPT')return;var v=fix(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v;});
+  list.forEach(function(n){var p=n.parentElement;if(!p)return;var tag=p.tagName;if(tag==='SCRIPT'||tag==='STYLE'||tag==='NOSCRIPT')return;var v=n.nodeValue;if(window.__jnTr){v=window.__jnTr(v);}v=fix(v);if(v!==n.nodeValue)n.nodeValue=v;});
 }
 run();[200,700,1500,3000,5000].forEach(function(d){setTimeout(run,d);});
 var tmr=null;if(window.MutationObserver){new MutationObserver(function(){clearTimeout(tmr);tmr=setTimeout(run,120);}).observe(document.body,{subtree:true,childList:true,characterData:true});}
