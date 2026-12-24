@@ -68,14 +68,19 @@ function go(){
   old.parentNode.replaceChild(holder,old);
   var st=document.createElement('style');st.textContent=CSS;document.head.appendChild(st);
   var w=document.querySelector('.jn-hwelcome');if(w){w.style.display='none';}
-  var TXT={'.jnh2-l1':'المصحف الشريف كاملاً بالرسم العثماني','.jnh2-l2':'التفسير، الأحاديث، الأذكار، والموسوعة الإسلامية'};
-  var LBL=['القرآن','التفسير','الكتب','الأذكار','التلاوة','والمزيد'];
+  var AR={t:'جنة القرءان',l1:'المصحف الشريف كاملاً بالرسم العثماني',l2:'التفسير، الأحاديث، الأذكار، والموسوعة الإسلامية',b:['القرآن','التفسير','الكتب','الأذكار','التلاوة','والمزيد']};
+  var EN={t:'Jannat Al-Quran',l1:'The Holy Quran in the Uthmani script',l2:'Tafsir, Hadith, Adhkar and the Islamic Encyclopedia',b:['Quran','Tafsir','Books','Adhkar','Recitation','More']};
   function fix(){
-    Object.keys(TXT).forEach(function(k){var e=document.querySelector(k);if(e&&e.textContent!==TXT[k])e.textContent=TXT[k];});
-    document.querySelectorAll('.jnh2-b span').forEach(function(e,i){if(LBL[i]&&e.textContent!==LBL[i])e.textContent=LBL[i];});
-    var t=document.querySelector('.jnh2-title');if(t&&t.textContent!=='جنة القرءان')t.textContent='جنة القرءان';
+    var en=false;try{en=localStorage.getItem('lg')==='en';}catch(e){}
+    var L=en?EN:AR;
+    var t=document.querySelector('.jnh2-title');if(t&&t.textContent!==L.t)t.textContent=L.t;
+    var a=document.querySelector('.jnh2-l1');if(a&&a.textContent!==L.l1)a.textContent=L.l1;
+    var b=document.querySelector('.jnh2-l2');if(b&&b.textContent!==L.l2)b.textContent=L.l2;
+    document.querySelectorAll('.jnh2-b span').forEach(function(e,i){if(L.b[i]&&e.textContent!==L.b[i])e.textContent=L.b[i];});
   }
-  [0,60,250,700,1500].forEach(function(d){setTimeout(fix,d);});
+  [0,60,250,700,1500,3000].forEach(function(d){setTimeout(fix,d);});
+  var root=document.querySelector('.jnh2');
+  if(root&&window.MutationObserver){new MutationObserver(fix).observe(root,{subtree:true,childList:true,characterData:true});}
   window.__jnHeroDone=true;
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
