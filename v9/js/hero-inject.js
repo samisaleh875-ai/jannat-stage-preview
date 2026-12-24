@@ -2,7 +2,8 @@
 "use strict";
 if(window.__jnHero)return;window.__jnHero=true;
 var CSS=`<style>
-.jnh2{position:relative;overflow:hidden;background:#0B1A2E;display:flex;align-items:stretch;min-height:0;border-radius:0 0 20px 20px}
+.jnh2{position:relative;overflow:hidden;background:#0B1A2E;display:flex;align-items:stretch;min-height:0;border-radius:22px;max-width:1260px;margin:16px auto;border:1px solid rgba(201,162,39,.45);box-shadow:0 14px 40px rgba(4,12,26,.28)}
+html[data-theme="night"] .jnh2,body.night .jnh2,html[data-theme="dark"] .jnh2{border-radius:0;max-width:100%;margin:0 auto;border-color:transparent;box-shadow:none}
 .jnh2-orn{position:absolute;inset-block:0;inset-inline-end:0;width:min(34%,300px);z-index:1;pointer-events:none;
 background:url(hero/corner.png) no-repeat top left/contain,url(hero/corner.png) no-repeat bottom left/contain;opacity:.5;transform:scaleX(-1)}
 .jnh2-media{position:absolute;top:0;bottom:0;right:0;left:auto;width:45%;height:auto;max-width:45%;z-index:2;overflow:hidden}
@@ -32,7 +33,7 @@ box-shadow:0 0 0 1px rgba(226,193,118,.45) inset,0 0 14px rgba(120,180,255,.25),
 .jnh2-prayer .jn-htime{background:linear-gradient(180deg,#0b1e36,#08172c);border:1px solid rgba(226,193,118,.4);border-radius:16px;padding:14px 18px;color:#eef4fc}
 @media(max-width:1000px){.jnh2-b img{width:26px;height:26px}.jnh2-b span{font-size:12px}.jnh2-b{gap:6px;padding:8px 4px 6px}}
 @media(max-width:820px){
- .jnh2{flex-direction:column;min-height:0}
+ .jnh2{flex-direction:column;min-height:0;border-radius:18px;margin:10px auto;max-width:calc(100% - 16px)}
  .jnh2-media{position:relative;inset:auto;right:auto;left:auto;width:100%;height:200px;max-width:100%;order:2}
  .jnh2-archline{display:none}
  .jnh2-media img{-webkit-mask-image:none;mask-image:none;object-fit:cover;object-position:center 25%}
