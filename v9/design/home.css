@@ -1043,3 +1043,7 @@ html body .tiles a.tile svg.jn-ti{display:none!important;visibility:hidden!impor
 html body .tiles a.tile img.jn-ti{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;object-fit:cover!important;display:block!important;z-index:1!important}
 html body .tiles a.tile{position:relative!important;overflow:hidden!important;display:block!important}
 html body .tiles a.tile .jn-tl{position:absolute!important;bottom:0!important;left:0!important;right:0!important;height:auto!important;max-height:none!important;overflow:visible!important;padding:6px 8px 8px!important;background:linear-gradient(to top,rgba(5,15,31,.92),rgba(5,15,31,0))!important;font-size:clamp(12px,1.05vw,15px)!important;line-height:1.4!important;z-index:2!important}
+
+/* v9 card fix 3: توحيد ارتفاع الكروت عشان لوحة الاسم على نفس المستوى */
+html body .tiles a.tile{aspect-ratio:307/341!important;height:auto!important;display:block!important}
+html body .tiles a.tile .jn-tl{bottom:6px!important}
