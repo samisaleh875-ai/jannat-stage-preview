@@ -82,4 +82,6 @@ function run(){
   list.forEach(function(n){var p=n.parentElement;if(!p)return;var tag=p.tagName;if(tag==='SCRIPT'||tag==='STYLE'||tag==='NOSCRIPT')return;var v=fix(n.nodeValue);if(v!==n.nodeValue)n.nodeValue=v;});
 }
 run();[200,700,1500,3000,5000].forEach(function(d){setTimeout(run,d);});
+var tmr=null;if(window.MutationObserver){new MutationObserver(function(){clearTimeout(tmr);tmr=setTimeout(run,120);}).observe(document.body,{subtree:true,childList:true,characterData:true});}
+setInterval(run,2500);
 })();
