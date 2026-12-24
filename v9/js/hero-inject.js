@@ -36,7 +36,7 @@ box-shadow:0 0 0 1px rgba(226,193,118,.45) inset,0 0 14px rgba(120,180,255,.25),
  .jnh2-media:after{background:linear-gradient(180deg,#0B1A2E 0%,rgba(11,26,46,0) 55%)}
  .jnh2-arch{display:none}
  .jnh2-media img{object-fit:cover;object-position:center 22%}
- .jnh2-txt{order:1;padding:22px 14px 16px}
+ .jnh2-txt{order:1;padding:22px 14px 16px;width:100%;max-width:100%;overflow:visible;margin-inline-start:0}
  .jnh2-orn{width:130px;opacity:.35}
  .jnh2-b{min-width:calc(33.33% - 8px);padding:8px 4px}
  .jnh2-b img{width:24px;height:24px}
