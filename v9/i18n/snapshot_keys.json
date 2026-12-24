@@ -1,0 +1,132 @@
+{
+ "note": "Live/snapshot values. Do NOT bind these keys to data-i18n: they carry a city name, a frozen time, a counter or a baked number. Kept here only as a documented denylist.",
+ "count": 21,
+ "keys": [
+  {
+   "key": "home.hero.city",
+   "ar": "القاهرة",
+   "en": "Cairo",
+   "reason": "city name - replaced at runtime by the visitor city"
+  },
+  {
+   "key": "home.prayer.now_time",
+   "ar": "العشاء٠٧:١٩ م",
+   "en": "Isha 07:19 PM",
+   "reason": "frozen prayer time (Isha 07:19 PM)"
+  },
+  {
+   "key": "common.time_example",
+   "ar": "٠٧:١٩ م",
+   "en": "07:19 PM",
+   "reason": "frozen time"
+  },
+  {
+   "key": "common.clock_example",
+   "ar": "٨:١٧:٢٦",
+   "en": "8:17:26",
+   "reason": "frozen clock"
+  },
+  {
+   "key": "home.prayer.adhan_chip",
+   "ar": "أذان ——",
+   "en": "Adhan",
+   "reason": "runtime chip with a placeholder dash"
+  },
+  {
+   "key": "home.prayer.adhan_chip_short",
+   "ar": "أذان —",
+   "en": "Adhan",
+   "reason": "runtime chip with a placeholder dash"
+  },
+  {
+   "key": "home.hero.next_prayer",
+   "ar": "متبقي على الفجر",
+   "en": "Time left until Fajr",
+   "reason": "baked prayer name (Fajr)"
+  },
+  {
+   "key": "home.prayer.remaining_until",
+   "ar": "متبقى على الفجر",
+   "en": "Time left until Fajr",
+   "reason": "baked prayer name (Fajr)"
+  },
+  {
+   "key": "home.qibla.degrees",
+   "ar": "١٣٦°",
+   "en": "136°",
+   "reason": "baked degree number"
+  },
+  {
+   "key": "home.qibla.degrees_short",
+   "ar": "١٣٦",
+   "en": "136",
+   "reason": "baked degree number"
+  },
+  {
+   "key": "home.hijri.gregorian",
+   "ar": "الميلادي—",
+   "en": "Gregorian",
+   "reason": "placeholder dash for a live date"
+  },
+  {
+   "key": "footer.counts",
+   "ar": "٠زائر·٠اليوم·٠تحميل",
+   "en": "0 visitors · 0 today · 0 downloads",
+   "reason": "frozen counters (0 visitors, 0 today, 0 downloads)"
+  },
+  {
+   "key": "footer.visitors",
+   "ar": "زائر",
+   "en": "visitors",
+   "reason": "counter unit"
+  },
+  {
+   "key": "footer.today",
+   "ar": "اليوم",
+   "en": "today",
+   "reason": "counter unit"
+  },
+  {
+   "key": "tafsir.counts",
+   "ar": "زوار الموقع اليوم تحميلات التطبيق —·—·—",
+   "en": "Site visitors · today · app downloads —·—·—",
+   "reason": "frozen counters"
+  },
+  {
+   "key": "prayer_times.visitors",
+   "ar": "زائر",
+   "en": "visitors",
+   "reason": "counter unit"
+  },
+  {
+   "key": "prayer_times.today",
+   "ar": "اليوم",
+   "en": "today",
+   "reason": "counter unit"
+  },
+  {
+   "key": "home.prayer_times.in_city",
+   "ar": "بتوقيت القاهرة",
+   "en": "Cairo time",
+   "reason": "city name (Cairo time)"
+  },
+  {
+   "key": "prayer_times.city_note",
+   "ar": "المواقيت محسوبة لمدينة القاهرة افتراضيًا. يمكنك اختيار مدينتك أو السماح بتحديد موقعك للحصول على دقة أعلى.",
+   "en": "Times are calculated for Cairo by default. You can choose your own city, or allow location access for higher accuracy.",
+   "reason": "mentions the default city (Cairo)"
+  },
+  {
+   "key": "prayer_times.qibla_note",
+   "ar": "درجة من الشمال الحقيقي، في اتجاه عقارب الساعة. القبلة نحو الكعبة المشرفة في مكة المكرمة.",
+   "en": "degrees from true north, clockwise. The qibla is towards the Kaaba in Makkah.",
+   "reason": "starts with a live degree number"
+  },
+  {
+   "key": "prayer_times.qibla_note_dash",
+   "ar": "—درجة من الشمال الحقيقي، في اتجاه عقارب الساعة. القبلة نحو الكعبة المشرفة في مكة المكرمة.",
+   "en": "—degrees from true north, clockwise. The qibla is towards the Kaaba in Makkah.",
+   "reason": "starts with a live degree number"
+  }
+ ]
+}
