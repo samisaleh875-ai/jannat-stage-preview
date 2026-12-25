@@ -121,11 +121,15 @@
   };
 
   var mo = new MutationObserver(function () {
-    if (!collect()) { clear(); wrap(); load(); }
+    if (!collect()) { clear(); wrap(); if (!words) load(); else apply(); }
   });
   mo.observe(box, { childList: true, characterData: true, subtree: true });
 
   bind();
   wrap();
   load();
+
+  setInterval(function () {
+    if (!collect() && (box.textContent || "").trim()) { wrap(); if (!words) load(); else apply(); }
+  }, 400);
 })();
