@@ -30,7 +30,7 @@
   function collect() {
     var found = [].slice.call(box.querySelectorAll(".wc"));
     if (found.length) spans = found;
-    return spans.length;
+    return found.length;
   }
 
   function wrap() {
