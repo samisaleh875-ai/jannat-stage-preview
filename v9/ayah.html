@@ -53,7 +53,7 @@ html.bm .ayah{font-size:34px}
 <meta name="twitter:image" content="https://samisaleh875-ai.github.io/brand/jannat-v1/og.jpg">
 <link rel="canonical" href="https://samisaleh875-ai.github.io/ayah/">
 <link rel="stylesheet" href="https://samisaleh875-ai.github.io/brand/jannat-v1/reading.css?v=20261224a">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https://i.ytimg.com https://sami-counters.samisaleh875.workers.dev; font-src 'self' https://fonts.gstatic.com; media-src 'self' https://stream.zeno.fm https://*.zeno.fm https://*.surfernetwork.com https://backup.qurango.net https://cdn.mp3quran.net https://www.mp3quran.net https://verses.quran.com https://everyayah.com; connect-src 'self' https://jannat-counter.samisaleh875.workers.dev https://sami-counters.samisaleh875.workers.dev https://api.quran.com https://verses.quran.com https://api.alquran.cloud https://api.aladhan.com https://geocoding-api.open-meteo.com https://cdn.jsdelivr.net https://www.mp3quran.net https://cdn.mp3quran.net https://backup.qurango.net https://quranenc.com https://text.quran.ws https://*.quran.ws; frame-src https://www.youtube-nocookie.com https://www.youtube.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"></head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob: https://i.ytimg.com https://sami-counters.samisaleh875.workers.dev; font-src 'self' https://fonts.gstatic.com; media-src 'self' https://stream.zeno.fm https://*.zeno.fm https://*.surfernetwork.com https://backup.qurango.net https://cdn.mp3quran.net https://www.mp3quran.net; connect-src 'self' https://jannat-counter.samisaleh875.workers.dev https://sami-counters.samisaleh875.workers.dev https://api.quran.com https://verses.quran.com https://api.alquran.cloud https://api.aladhan.com https://geocoding-api.open-meteo.com https://cdn.jsdelivr.net https://www.mp3quran.net https://cdn.mp3quran.net https://backup.qurango.net https://quranenc.com https://text.quran.ws https://*.quran.ws; frame-src https://www.youtube-nocookie.com https://www.youtube.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"></head>
 <body><div class="wrap"><main>
 <section class="card" id="c-head">
   <div class="crumb"><a href="https://samisaleh875-ai.github.io/">جنة القرءان</a> › <a href="https://samisaleh875-ai.github.io/quran/">المصحف</a> › الآية كاملة</div>
@@ -65,9 +65,9 @@ html.bm .ayah{font-size:34px}
     <button class="b" id="bimg" type="button">صورة للمشاركة</button>
   </div>
   <div id="amsg" class="src" aria-live="polite"></div>
-  <div style="margin:8px 0;display:flex;gap:8px;align-items:center;flex-wrap:wrap"><button id="bdl" type="button" style="font-family:inherit;font-size:16px;font-weight:700;padding:8px 14px;border:0;border-radius:10px;background:#e6f4f6;color:#0c7f8a">تحميل صوت السورة للقراءة أوفلاين</button><span id="dlp" style="font-size:15px;color:#5b7784"></span></div>
-<audio id="aud" controls preload="metadata"></audio>
-  <div class="src" id="asrc">الصوت: تلاوة مشاري راشد العفاسي من verses.quran.com، والموقع ما بيستضيفش أي ملف صوت.</div>
+  <div style="display:none"><button id="bdl" type="button" style="font-family:inherit;font-size:16px;font-weight:700;padding:8px 14px;border:0;border-radius:10px;background:#e6f4f6;color:#0c7f8a">تحميل صوت السورة للقراءة أوفلاين</button><span id="dlp" style="font-size:15px;color:#5b7784"></span></div>
+<audio id="aud" controls preload="none" style="display:none" aria-hidden="true"></audio>
+  <div class="src" id="asrc" style="display:none"></div>
   <div class="nav">
     <button class="b" id="bprev" type="button">الآية السابقة</button>
     <select id="ssel" aria-label="السورة"></select>
@@ -226,11 +226,8 @@ function loadAyah(){
     $('atext').textContent=txt;
     renderTajweed(txt);
     var off=META.surahs[S-1].offset;
-    var au=$('aud');
-    var _q=jqAyahPath(off+A);au.src=_q?('https://verses.quran.com/Alafasy/mp3/'+_q.p+'.mp3'):'';
-    au.dataset.alt='https://cdn.islamic.network/quran/audio/128/ar.alafasy/'+(off+A)+'.mp3';
-    au.dataset.altused='0';
-    au.load();
+    /* التلاوة متشالة: مصدرها مش مرخّص للعرض العام. */
+    var au=$('aud'); if(au){ au.removeAttribute('src'); au.dataset.alt=''; au.dataset.altused='1'; }
   }).catch(function(){ $('atext').innerHTML='<span class="err">النص مش راضي يتحمّل. جرّب تحديث الصفحة.</span>'; });
 
   getJSON('/tafsir/s/'+s3+'.json').then(function(d){
@@ -357,6 +354,8 @@ getJSON('/ayah/meta.json').then(function(m){
     var btn=document.getElementById("bdl"), p=document.getElementById("dlp");
     if(!btn||!window.JQC) return;
     btn.onclick=async function(){
+      var pp=document.getElementById("dlp"); if(pp) pp.textContent="تحميل الصوت مش متاح.";
+      return;
       var S=+(new URLSearchParams(location.search).get("s")||1);
       if(!(S>=1&&S<=114)) return;
       var n=JQC[S-1], ok=0, bad=0;
