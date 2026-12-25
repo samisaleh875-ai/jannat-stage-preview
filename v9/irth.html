@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0B1A2E">
+<title>حاسبة الميراث — جنة القرءان</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+  :root{--navy:#0B1A2E;--navy2:#0d2733;--gold:#c9a227;--ink:#eaf0f6;--dim:#9fb0c3;--line:rgba(201,162,39,.28)}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--navy);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;line-height:1.8}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line)}
+  .bar b{color:var(--gold);font-size:17px}
+  .bar a{color:var(--dim);text-decoration:none;font-size:14px;border:1px solid var(--line);border-radius:10px;padding:5px 12px}
+  .wrap{max-width:760px;margin:0 auto;padding:20px 16px 60px}
+  h1{font-size:24px;margin:8px 0 6px;color:var(--gold)}
+  .lead{color:var(--dim);font-size:15px;margin:0 0 18px}
+  .card{background:var(--navy2);border:1px solid var(--line);border-radius:20px;padding:18px;margin:0 0 16px}
+  h2{font-size:17px;margin:0 0 4px;color:var(--ink)}
+  .sub{color:var(--dim);font-size:13px;margin:0 0 14px}
+  .row{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+  .row:last-child{border-bottom:0}
+  .row label{flex:1;font-size:14.5px}
+  .row input{width:110px;background:#0a1b2b;border:1px solid var(--line);border-radius:10px;color:var(--ink);
+             padding:9px 11px;font-size:15px;font-family:inherit;text-align:center}
+  .row input:focus{outline:none;border-color:var(--gold)}
+  .money{display:flex;align-items:center;gap:10px;margin:0 0 8px}
+  .money input{flex:1;background:#0a1b2b;border:1px solid var(--line);border-radius:10px;color:var(--ink);
+               padding:11px 13px;font-size:16px;font-family:inherit;text-align:center}
+  .out{display:flex;flex-direction:column;gap:0}
+  .line{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+  .line:last-child{border-bottom:0}
+  .line .who{font-size:14.5px}
+  .line .amt{color:var(--gold);font-weight:700;font-size:15.5px;white-space:nowrap}
+  .line .frac{color:var(--dim);font-size:12.5px;margin-inline-start:6px}
+  .note{font-size:13px;color:var(--dim);margin:12px 0 0}
+  .btn{background:transparent;color:var(--gold);border:1px solid var(--gold);border-radius:12px;padding:10px 20px;
+       font-family:inherit;font-size:14.5px;cursor:pointer}
+  .btns{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+  .warn{color:#f0c96b}
+  .sum{margin-top:8px;font-size:13.5px;color:var(--dim)}
+</style>
+</head>
+<body>
+<header class="bar"><b>جنة القرءان</b><a href="./">الرئيسية</a></header>
+<main class="wrap">
+  <h1>حاسبة الميراث</h1>
+  <p class="lead">قسّم التركة على الورثة حسب الفرائض. الحساب بيتم على جهازك، ومفيش أي بيانات بتطلع منه.</p>
+
+  <section class="card">
+    <h2>التركة</h2>
+    <p class="sub">اكتب صافي التركة بعد سداد الديون والوصية (ثلث أو أقل).</p>
+    <div class="money"><input id="estate" type="number" inputmode="decimal" min="0" step="any" value="0" placeholder="0"><span class="note" style="margin:0">ج.م</span></div>
+  </section>
+
+  <section class="card">
+    <h2>الورثة</h2>
+    <p class="sub">اكتب عدد كل وارث موجود. اللي مش موجود سيبه صفر.</p>
+    <div class="row"><label>الزوج</label><input id="husband" type="number" min="0" max="1" step="1" value="0"></div>
+    <div class="row"><label>الزوجة (أو الزوجات)</label><input id="wives" type="number" min="0" max="4" step="1" value="0"></div>
+    <div class="row"><label>الأب</label><input id="father" type="number" min="0" max="1" step="1" value="0"></div>
+    <div class="row"><label>الأم</label><input id="mother" type="number" min="0" max="1" step="1" value="0"></div>
+    <div class="row"><label>الأبناء (ذكور)</label><input id="sons" type="number" min="0" step="1" value="0"></div>
+    <div class="row"><label>البنات</label><input id="daughters" type="number" min="0" step="1" value="0"></div>
+  </section>
+
+  <section class="card">
+    <h2>التوزيع</h2>
+    <div class="out" id="out"></div>
+    <p class="sum" id="sum"></p>
+    <p class="note" id="status">لسه مفيش أرقام.</p>
+    <div class="btns"><button class="btn" type="button" id="reset">تصفير</button></div>
+  </section>
+
+  <p class="note">الحاسبة دي للحالات الشائعة: الزوج/الزوجة، الأب، الأم، الأبناء والبنات، ومعالجة العول والتعصيب. الحالات المركّبة (جد، إخوة، أولاد الابن، الحجب المعقّد) محتاجة فتوى أو محامي مواريث.</p>
+</main>
+
+<script>
+(function(){
+"use strict";
+var KEY="jn_irth_v1";
+var F=["estate","husband","wives","father","mother","sons","daughters"];
+var S={};F.forEach(function(k){S[k]=0;});
+
+function isEn(){try{return localStorage.getItem("lg")==="en";}catch(e){return false;}}
+var EN=isEn();
+
+function arDigits(s){return EN?String(s):String(s).replace(/[0-9]/g,function(d){return "٠١٢٣٤٥٦٧٨٩"[+d];});}
+function frac(n,d){return EN?(n+"/"+d):(arDigits(n)+"/"+arDigits(d));}
+function money(v){
+  var r=Math.round(v*100)/100;
+  var s=(Math.round(r)===r)?String(r):r.toFixed(2);
+  s=s.replace(/\B(?=(\d{3})+(?!\d))/g,",");
+  return arDigits(s)+(EN?" EGP":" ج.م");
+}
+function num(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)&&v>0?Math.floor(v):0;}
+
+function load(){try{var r=JSON.parse(localStorage.getItem(KEY)||"{}");F.forEach(function(k){if(typeof r[k]==="number")S[k]=r[k];});}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+function gcd(a,b){while(b){var t=b;b=a%b;a=t;}return a;}
+function lcm(a,b){return a/gcd(a,b)*b;}
+
+/* الحساب:
+   ١) الفرائض المحدّدة (زوج/زوجة، أم، أب مع الفرع، بنات بلا ابن).
+   ٢) لو مجموعها أكبر من ١ → عول: كل نصيب بيتقلّص بنفس النسبة.
+   ٣) لو فيه باقي → يروح للعصبة (الأب، أو الأبناء والبنات ٢:١). */
+function solve(){
+  var estate=num("estate");
+  var h=num("husband"), w=num("wives"), f=num("father"), m=num("mother"), s=num("sons"), d=num("daughters");
+  var hasKids=(s+d)>0;
+
+  if(estate<=0) return {rows:[],sum:0,note:EN?"Enter the estate value.":"اكتب قيمة التركة."};
+  if(h>0&&w>0) return {rows:[],sum:0,note:EN?"A husband and a wife cannot both be present.":"الزوج والزوجة مش موجودين مع بعض."};
+  if((h+w+f+m+s+d)===0) return {rows:[],sum:0,note:EN?"No heirs entered.":"مفيش ورثة متسجلين."};
+
+  var fixed=[];   /* {label, num, den} */
+  var asaba=null; /* "father" أو {sons,daughters} */
+
+  if(h) fixed.push({label:EN?"Husband":"الزوج", num:1, den:hasKids?4:2});
+  if(w) fixed.push({label:(EN?(w>1?"Wives":"Wife"):(w>1?"الزوجات":"الزوجة")), num:1, den:hasKids?8:4});
+  if(m) fixed.push({label:EN?"Mother":"الأم", num:1, den:hasKids?6:3});
+
+  if(f){
+    if(hasKids) fixed.push({label:EN?"Father":"الأب", num:1, den:6});
+    else asaba="father";
+  }
+
+  if(s>0){
+    asaba={sons:s, daughters:d};
+  } else if(d>0){
+    fixed.push({label:EN?(d===1?"Daughter":"Daughters"):(d===1?"البنت":"البنات"),
+                num:(d===1)?1:2, den:(d===1)?2:3});
+  }
+
+  /* جمع الفرائض بمقام مشترك */
+  var den=1;
+  fixed.forEach(function(x){ den=lcm(den,x.den); });
+  var sumFixed=0;
+  fixed.forEach(function(x){ x.share=x.num*(den/x.den); sumFixed+=x.share; });
+
+  var rows=[], total=0, awl=false, leftover=0;
+
+  if(sumFixed>=den){
+    /* عول: نقسم على مجموع الأسهم بدل المقام */
+    fixed.forEach(function(x){
+      var v=estate*x.share/sumFixed;
+      total+=v;
+      rows.push({label:x.label, amount:v, note:frac(x.num,x.den)});
+    });
+    awl = sumFixed>den;
+  } else {
+    fixed.forEach(function(x){
+      var v=estate*x.share/den;
+      total+=v;
+      rows.push({label:x.label, amount:v, note:frac(x.num,x.den)});
+    });
+    var remShare=den-sumFixed;      /* الباقي من المقام */
+    if(remShare>0){
+      var remVal=estate*remShare/den;
+      if(asaba==="father"){
+        var fr=rows.filter(function(r){return r.label===(EN?"Father":"الأب");})[0];
+        if(fr){ fr.amount+=remVal; fr.note=EN?"1/6 + remainder":"١/٦ + الباقي"; }
+        else rows.push({label:EN?"Father":"الأب", amount:remVal, note:EN?"remainder":"الباقي"});
+        total+= (fr?0:remVal);
+        if(fr) total+=remVal;
+      } else if(asaba){
+        var parts=asaba.sons*2+asaba.daughters;
+        var sonsVal=remVal*(asaba.sons*2)/parts;
+        var dVal=remVal*asaba.daughters/parts;
+        if(asaba.sons>0) rows.push({label:EN?"Sons":"الأبناء", amount:sonsVal, note:frac(asaba.sons*2,parts)});
+        if(asaba.daughters>0) rows.push({label:EN?"Daughters":"البنات", amount:dVal, note:frac(asaba.daughters,parts)});
+        total+=remVal;
+      } else {
+        rows.push({label:EN?"Remainder (needs a scholar)":"الباقي (محتاج فتوى)", amount:remVal, note:frac(remShare,den)});
+        leftover=remVal;
+      }
+    }
+  }
+
+  return {rows:rows, sum:total, note:"", awl:awl, leftover:leftover};
+}
+
+function render(){
+  var r=solve();
+  var box=document.getElementById("out");box.innerHTML="";
+  r.rows.forEach(function(x){
+    var el=document.createElement("div");el.className="line";
+    var who=document.createElement("span");who.className="who";who.textContent=x.label;
+    if(x.note){var fr=document.createElement("span");fr.className="frac";fr.textContent=x.note;who.appendChild(fr);}
+    var amt=document.createElement("span");amt.className="amt";amt.textContent=money(x.amount);
+    el.appendChild(who);el.appendChild(amt);box.appendChild(el);
+  });
+  document.getElementById("sum").textContent=r.rows.length?((EN?"Total distributed: ":"إجمالي الموزّع: ")+money(r.sum)):"";
+  var st=document.getElementById("status");
+  var msg=r.note;
+  if(!msg&&r.awl) msg=EN?"Shares exceeded the estate, so awl was applied proportionally.":"الأسهم زادت على التركة، فاتعمل عول بالتناسب.";
+  if(!msg&&r.leftover>0) msg=EN?"There is a remainder with no heir to take it, so it needs a scholar.":"فيه باقي ومفيش وارث ياخده، فمحتاج فتوى.";
+  if(!msg) msg=EN?"Check complex cases with a scholar.":"راجع الحالات المركّبة مع أهل العلم.";
+  st.textContent=msg;
+  st.className="note";
+}
+
+function sync(){
+  F.forEach(function(k){document.getElementById(k).value=S[k]||0;});
+  render();
+}
+function wire(){
+  F.forEach(function(k){
+    document.getElementById(k).addEventListener("input",function(){
+      var v=parseFloat(this.value);S[k]=isFinite(v)&&v>0?Math.floor(v):0;save();render();
+    });
+  });
+  document.getElementById("reset").addEventListener("click",function(){
+    F.forEach(function(k){S[k]=0;});save();sync();
+  });
+}
+load();sync();wire();
+})();
+</script>
+</script>
+<script src="js/i18n-v9.js" defer></script>
+</body>
+</html>
