@@ -62,6 +62,7 @@
   }
 
   function load() {
+    if (!spans.length) spans = [].slice.call(box.querySelectorAll(".wc"));
     var k = key();
     var ck = k.s + ":" + k.a;
     words = null; offset = 0; cur = -1;
@@ -94,7 +95,8 @@
   au.addEventListener("seeked", function () { clear(); apply(); });
   au.addEventListener("play", function () { if (!words) load(); });
   au.addEventListener("ended", clear);
-  au.addEventListener("emptied", function () { clear(); words = null; spans = []; });
+  au.addEventListener("emptied", function () { clear(); words = null; });
+  au.addEventListener("loadstart", function () { if (!spans.length) spans = [].slice.call(box.querySelectorAll(".wc")); });
 
   wrap(); load();
 })();
