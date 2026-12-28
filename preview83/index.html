@@ -1291,22 +1291,7 @@ b.addEventListener('click',function(){var t=r.getAttribute('data-theme')==='ligh
 <script src="fresh-check.js" defer></script>
 <style id="jn-fontslot-css">
 .jn-font-slot{display:inline-flex;align-items:center}
-html body .jn-bar{display:none!important}
-html body{padding-top:0!important}
-html body>header,html body>div>header,html header.sticky{top:0!important}
-.card .shot{padding:0!important}
 </style>
-<script src="/js/jn-bar.js" defer></script>
-<script id="jn-fontslot-move">
-document.addEventListener("DOMContentLoaded",function(){
-  try{
-    var b=document.getElementById("jnFontBtn"), slot=document.getElementById("jnFontSlot");
-    if(!b||!slot)return;
-    b.className="ibtn"; b.setAttribute("aria-label","الخطوط"); b.setAttribute("title","الخطوط");
-    b.innerHTML='<span aria-hidden="true" style="font-weight:700;font-size:15px;line-height:1">\u0623</span>';
-    slot.appendChild(b);
-  }catch(e){}
-});
-</script>
+<script src="/js/jn-fonts.js" defer></script>
 </body>
 </html>
