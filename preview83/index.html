@@ -1209,17 +1209,19 @@ var CITIES = [
  var el=document.getElementById("sami-counter");
  if(!el)return;
  var bs=el.querySelectorAll("b");
+ var cur={v:null,t:null,d:null};
  function num(n){
   var v=Number(n);
   if(!isFinite(v)||v<0)return "—";
   try{return v.toLocaleString("ar-EG");}catch(e){return A(v);}
  }
- function paint(v,t,d){
-  var any=false;
-  if(typeof v==="number"){bs[0].textContent=num(v);any=true;}
-  if(typeof t==="number"){bs[1].textContent=num(t);}
-  if(typeof d==="number"){bs[2].textContent=num(d);}
-  el.hidden=!any;
+ function bump(k,n){if(typeof n!=="number"||!isFinite(n)||n<0)return;if(cur[k]===null||n>cur[k])cur[k]=n;}
+ function paint(){
+  if(cur.v===null)return;
+  bs[0].textContent=num(cur.v);
+  if(cur.t!==null)bs[1].textContent=num(cur.t);
+  if(cur.d!==null)bs[2].textContent=num(cur.d);
+  el.hidden=false;
  }
  function vid(){
   try{var k="jn_vid_v1",v=localStorage.getItem(k);
@@ -1228,15 +1230,15 @@ var CITIES = [
   }catch(e){return "";}
  }
  function read(){
-  return fetch(SVC+"/?site="+SITE+"&t="+Date.now(),{cache:"no-store",mode:"cors"})
+  return fetch(SVC+"/api/count?site="+SITE+"&t="+Date.now(),{cache:"no-store",mode:"cors"})
    .then(function(r){return r.ok?r.json():null;})
    .then(function(o){
-    if(!o||typeof o.views!=="number")return;
-    paint(o.views,o.today,typeof o.downloads==="number"?o.downloads:o.dlTotal);
+    if(!o||o.error||typeof o.views!=="number")return;
+    bump("v",o.views);bump("t",o.today);bump("d",typeof o.downloads==="number"?o.downloads:o.dlTotal);paint();
    }).catch(function(){});
  }
  fetch("https://samisaleh875-ai.github.io/counters.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(o){
-  if(o&&typeof o.total==="number")paint(o.total,o.today,o.dl);
+  if(!o)return;bump("v",o.total);bump("t",o.today);bump("d",o.dl);paint();
  }).catch(function(){});
  var seen=false;
  try{seen=!!sessionStorage.getItem("jn_seen");}catch(e){}
