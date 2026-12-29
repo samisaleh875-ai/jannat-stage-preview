@@ -1,0 +1,45 @@
+name: noindex-all
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  fix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: add noindex
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import io, os, re, sys
+          META = '<meta name="robots" content="noindex,nofollow">'
+          total = 0; touched = 0
+          for dp, dn, fn in os.walk('.'):
+              dn[:] = [d for d in dn if d not in ('.git', 'node_modules')]
+              for f in fn:
+                  if not f.endswith('.html'):
+                      continue
+                  p = os.path.join(dp, f)
+                  total += 1
+                  t = io.open(p, encoding='utf-8', errors='replace').read()
+                  if 'name="robots"' in t and 'noindex' in t:
+                      continue
+                  m = re.search(r'<head[^>]*>', t, re.I)
+                  if not m:
+                      print('NO HEAD:', p); continue
+                  t2 = t[:m.end()] + META + t[m.end():]
+                  io.open(p, 'w', encoding='utf-8').write(t2)
+                  touched += 1
+          print('html files:', total, 'patched:', touched)
+          if touched == 0:
+              sys.exit(0)
+          PY
+          git config user.name 'site-bot'
+          git config user.email 'bot@users.noreply.github.com'
+          git add -A
+          git commit -m 'SEO: noindex,nofollow على كل صفحات المعاينة' || echo 'no change'
+          git push
