@@ -69,23 +69,23 @@ jobs:
               '<li><a href="./%s.html">%s</a> — <span dir="ltr">%s</span></li>' % (slug, label, path)
               for slug, path, label in PAGES)
           head = """<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>معاينة شبكة روابط الفوتر</title>
-<style>body{font-family:"Cairo",system-ui,Tahoma,sans-serif;background:#0f1b2a;color:#f3efe6;
-padding:28px 18px;line-height:2}a{color:#e0b552}h1{font-size:24px;margin:0 0 8px}
-li{margin:6px 0}code{background:#1b2c3d;padding:2px 6px;border-radius:6px}</style>
-<h1>معاينة: شبكة روابط الفوتر</h1>
-<p>الشبكة هي <code>nav class="flinks"</code> نفسها اللي في <code>/tafsir.html</code> —
-نفس الـ11 لينك ونفس الترتيب. مفيش أي حاجة تانية اتغيرت.</p>
-<ul>"""
+          <meta name="viewport" content="width=device-width,initial-scale=1">
+          <meta name="robots" content="noindex,nofollow"><title>معاينة شبكة روابط الفوتر</title>
+          <style>body{font-family:"Cairo",system-ui,Tahoma,sans-serif;background:#0f1b2a;color:#f3efe6;
+          padding:28px 18px;line-height:2}a{color:#e0b552}h1{font-size:24px;margin:0 0 8px}
+          li{margin:6px 0}code{background:#1b2c3d;padding:2px 6px;border-radius:6px}</style>
+          <h1>معاينة: شبكة روابط الفوتر</h1>
+          <p>الشبكة هي <code>nav class="flinks"</code> نفسها اللي في <code>/tafsir.html</code> —
+          نفس الـ11 لينك ونفس الترتيب. مفيش أي حاجة تانية اتغيرت.</p>
+          <ul>"""
           tail = """</ul>
-<p>الشريط اللي فوق كل صفحة خاص بالمعاينة بس ومش هينزل الموقع.</p></html>"""
+          <p>الشريط اللي فوق كل صفحة خاص بالمعاينة بس ومش هينزل الموقع.</p></html>"""
           open("footer-preview/index.html", "w", encoding="utf-8").write(head + rows + tail)
           print("done")
           PYEOF
 
-      - name: الكوميت
-        run: |
+                - name: الكوميت
+                  run: |
           set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
