@@ -15,7 +15,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: بناء المعاينة
+      - name: build and commit the preview
         run: |
           set -euo pipefail
           python3 - <<'PYEOF'
@@ -83,13 +83,11 @@ jobs:
           open("footer-preview/index.html", "w", encoding="utf-8").write(head + rows + tail)
           print("done")
           PYEOF
-
-                - name: الكوميت
-                  run: |
-          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A footer-preview
-          if git diff --cached --quiet; then echo "لا تغييرات"; exit 0; fi
-          git commit -m "معاينة: شبكة روابط الفوتر (flinks) على 6 صفحات"
+          if git diff --cached --quiet; then echo "no changes"; exit 0; fi
+          git commit -m "preview: flinks footer grid on 6 pages"
           git push
+
+          
