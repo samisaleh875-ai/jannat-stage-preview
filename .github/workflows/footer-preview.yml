@@ -1,8 +1,8 @@
 name: footer-preview
 
-# معاينة بلوك روابط الفوتر (flinks) ظاهر فوق الفوتر في 7 صفحات.
-# البلوك بيتحط قبل آخر <footer> في كل صفحة، بستايل كحلي/ذهبي.
-# وكمان بيشيل class="values" من فوتر /quran/.
+# معاينة بلوك روابط واحد (كحلي/ذهبي) في 7 صفحات، قبل الفوتر.
+# البلوك = اتحاد مجموعتين: أقسام الموقع + روابط الموقع.
+# في /quran/ بيشيل الفوتر القديم (.fbar و footer.values) بعد ما اتأكد إن كل لينك فيه متغطّي.
 # مفيش أي تعديل على الموقع الحيّ.
 on:
   workflow_dispatch:
@@ -32,48 +32,73 @@ jobs:
               ("en-taqweem", "/en/taqweem/", "التقويم — النسخة الإنجليزية"),
               ("tafsir",     "/tafsir/",     "التفسير"),
           ]
-          LINKS = [("/", "الرئيسية"), ("/about/", "حول المشروع"), ("/sections/", "الأقسام"),
-                   ("/favorites/", "المفضلة"), ("/masader/", "المصادر"),
-                   ("/privacy.html", "سياسة الخصوصية"), ("/terms.html", "الشروط والأحكام"),
-                   ("/copyright.html", "حقوق الملكية"), ("/contact.html", "اتصل بنا"),
-                   ("https://samisaleh875-ai.github.io/rawabti/", "روابطي"),
-                   ("/app/jannat-alquran.apk", "تطبيق الأندرويد")]
-          NAV = ('<nav class="flinks" aria-label="روابط الموقع">' + "".join(
-              '<a href="%s%s">%s</a>' % ("" if h.startswith("http") else BASE, h, t)
-              for h, t in LINKS) + "</nav>")
-          BLOCK = '<section class="flinks-wrap" aria-label="روابط الموقع">' + NAV + "</section>"
+          SECTIONS = [
+              ("/quran.html",  "القرءان الكريم كامل بالرسم العثماني"),
+              ("/tafsir.html", "تفسير القرءان الكريم"),
+              ("/adhkar.html", "أذكار الصباح والمساء"),
+              ("/hadith/",     "الحديث الشريف"),
+              ("/radio.html",  "إذاعة القرءان الكريم مباشر"),
+              ("/prayer.html", "مواقيت الصلاة واتجاه القبلة"),
+              ("/sections/",   "الأقسام"),
+              ("/favorites/",  "المفضلة"),
+              ("/masader/",    "المصادر"),
+          ]
+          SITE = [
+              ("/",              "الرئيسية"),
+              ("/about/",        "حول المشروع"),
+              ("/privacy.html",  "سياسة الخصوصية"),
+              ("/terms.html",    "الشروط والأحكام"),
+              ("/copyright.html","حقوق الملكية"),
+              ("/contact.html",  "اتصل بنا"),
+              ("https://samisaleh875-ai.github.io/rawabti/", "روابطي"),
+              ("/app/jannat-alquran.apk", "تطبيق الأندرويد"),
+              ("/apps/",         "تطبيق القرءان والقبلة"),
+          ]
+
+          def row(title, items):
+              a = "".join('<a href="%s%s">%s</a>' % ("" if h.startswith("http") else BASE, h, t)
+                          for h, t in items)
+              return '<div class="fl-row"><span class="fl-h">%s</span><nav class="flinks">%s</nav></div>' % (title, a)
+
+          BLOCK = ('<section class="flinks-wrap" aria-label="روابط الموقع">'
+                   + row("أقسام الموقع", SECTIONS) + row("الموقع", SITE) + "</section>")
           CSS = ("#pvbar{position:sticky;top:0;z-index:99999;background:#12232b;color:#f4efe2;"
                  "font:700 14px/1.6 system-ui,Tahoma,sans-serif;padding:8px 12px;text-align:center;direction:rtl}"
                  "#pvbar a{color:#e0b552;text-decoration:none;font-weight:800}"
-                 ".flinks-wrap{background:#0b2035;padding:16px 12px;margin:24px 0 0}"
-                 ".flinks-wrap .flinks{display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:center;"
-                 "max-width:760px;margin:0 auto}"
+                 ".flinks-wrap{background:#0b2035;padding:18px 12px;margin:24px 0 0}"
+                 ".flinks-wrap .fl-row{max-width:820px;margin:0 auto 10px}"
+                 ".flinks-wrap .fl-row:last-child{margin-bottom:0}"
+                 ".flinks-wrap .fl-h{display:block;color:#8fa7c0;font-weight:700;font-size:14px;"
+                 "letter-spacing:.4px;margin:0 0 2px;padding:0 4px}"
+                 ".flinks-wrap .flinks{display:flex;flex-wrap:wrap;gap:4px 16px}"
                  ".flinks-wrap .flinks a{color:#e0b552;font-weight:700;text-decoration:none;"
-                 "padding:6px 4px;font-size:16px;line-height:1.6}"
-                 "@media(max-width:420px){.flinks-wrap{padding:12px 8px}"
-                 ".flinks-wrap .flinks{gap:4px 12px}.flinks-wrap .flinks a{font-size:15px}}")
+                 "padding:5px 2px;font-size:16px;line-height:1.7}"
+                 "@media(max-width:420px){.flinks-wrap{padding:14px 10px}"
+                 ".flinks-wrap .flinks{gap:2px 12px}.flinks-wrap .flinks a{font-size:15px}}")
 
           os.makedirs("footer-preview", exist_ok=True)
           for slug, path, label in PAGES:
               s = urllib.request.urlopen(BASE + path).read().decode("utf-8", "replace")
               s = re.sub(r'(href|src)="/(?!/)', r'\1="' + BASE + '/', s)
               s = re.sub(r"url\(/(?!/)", "url(" + BASE + "/", s)
-              s = re.sub(r'<nav class="flinks".*?</nav>', '', s, count=1, flags=re.S)
+              removed = []
               if path == "/quran/":
-                  s = s.replace('<footer class="values"', "<footer", 1)
+                  s2 = re.sub(r'<footer class="values">.*?</footer>', '', s, count=1, flags=re.S)
+                  if s2 != s: removed.append("footer.values"); s = s2
+                  s2 = re.sub(r'<div class="fbar">.*?</div>\s*</div>', '', s, count=1, flags=re.S)
+                  if s2 != s: removed.append(".fbar"); s = s2
+              s = re.sub(r'<nav class="flinks".*?</nav>', '', s, count=1, flags=re.S)
               s = s.replace("</head>", "<style>" + CSS + "</style></head>", 1)
               idx = s.rfind("<footer")
               if idx > 0:
                   s = s[:idx] + BLOCK + s[idx:]
-                  how = "قبل آخر فوتر"
               else:
                   s = s.replace("</body>", BLOCK + "</body>", 1)
-                  how = "قبل </body>"
               bar = ('<div id="pvbar">معاينة — مش منشورة · ' + label +
                      ' · <a href="./">كل الصفحات</a> · <a href="' + BASE + path + '">الصفحة الحيّة</a></div>')
               s = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + bar, s, count=1)
               open("footer-preview/%s.html" % slug, "w", encoding="utf-8").write(s)
-              print(slug, "->", how)
+              print(slug, "-> removed:", ",".join(removed) or "لا شيء")
 
           rows = "".join('<li><a href="./%s.html">%s</a> — <span dir="ltr">%s</span></li>'
                          % (slug, label, path) for slug, path, label in PAGES)
@@ -85,11 +110,11 @@ jobs:
                        "color:#f3efe6;padding:28px 18px;line-height:2}a{color:#e0b552}"
                        "h1{font-size:24px;margin:0 0 8px}li{margin:6px 0}"
                        "code{background:#1b2c3d;padding:2px 6px;border-radius:6px}</style>"
-                       "<h1>معاينة: بلوك روابط الفوتر</h1>"
-                       "<p>بلوك ظاهر (كحلي/ذهبي) قبل الفوتر، فيه نفس الـ11 لينك بنفس ترتيب "
-                       "<code>/tafsir.html</code>.</p><ul>")
-          tail = ("</ul><p>الشريط اللي فوق خاص بالمعاينة بس. "
-                  "في /quran/ اتشال <code>class=\"values\"</code> من الفوتر كمان.</p></html>")
+                       "<h1>معاينة: بلوك روابط واحد</h1>"
+                       "<p>بلوك واحد كحلي/ذهبي بسطرين: <b>أقسام الموقع</b> و<b>الموقع</b>. "
+                       "بيجمع كل لينكات الفوتر القديم + لينكات التنقّل.</p><ul>")
+          tail = ("</ul><p>في /quran/ اتشال الفوتر القديم بالكامل بعد ما اتأكدنا إن كل لينك فيه "
+                  "بقى موجود في البلوك. الشريط اللي فوق خاص بالمعاينة بس.</p></html>")
           open("footer-preview/index.html", "w", encoding="utf-8").write(head_html + rows + tail)
           print("done")
           PYEOF
@@ -97,5 +122,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A footer-preview
           if git diff --cached --quiet; then echo "no changes"; exit 0; fi
-          git commit -m "preview: visible flinks block above footer on 7 pages"
+          git commit -m "preview: single merged flinks block on 7 pages"
           git push
