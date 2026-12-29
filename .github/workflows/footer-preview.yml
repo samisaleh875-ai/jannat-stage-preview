@@ -1,0 +1,95 @@
+name: footer-preview
+
+# يبني معاينة لشبكة روابط الفوتر (flinks) على 6 صفحات، في مجلد footer-preview/.
+# المعاينة بتنسخ الصفحة الحيّة وتضيف نفس الـnav اللي في /tafsir.html.
+# مفيش أي تعديل على الموقع الحيّ — المستودع ده معاينة بس.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: بناء المعاينة
+        run: |
+          set -euo pipefail
+          python3 - <<'PYEOF'
+          import urllib.request, re, os
+
+          BASE = "https://samisaleh875-ai.github.io"
+          PAGES = [
+              ("quran",      "/quran/",      "القرءان الكريم"),
+              ("hadith",     "/hadith/",     "الحديث الشريف"),
+              ("adhkar",     "/adhkar/",     "الأذكار"),
+              ("kids",       "/kids/",       "مسار الأطفال"),
+              ("apps",       "/apps/",       "التطبيقات"),
+              ("en-taqweem", "/en/taqweem/", "التقويم — النسخة الإنجليزية"),
+          ]
+          LINKS = [("/", "الرئيسية"), ("/about/", "حول المشروع"), ("/sections/", "الأقسام"),
+                   ("/favorites/", "المفضلة"), ("/masader/", "المصادر"),
+                   ("/privacy.html", "سياسة الخصوصية"), ("/terms.html", "الشروط والأحكام"),
+                   ("/copyright.html", "حقوق الملكية"), ("/contact.html", "اتصل بنا"),
+                   ("https://samisaleh875-ai.github.io/rawabti/", "روابطي"),
+                   ("/app/jannat-alquran.apk", "تطبيق الأندرويد")]
+          NAV = '<nav class="flinks" aria-label="روابط الموقع">' + "".join(
+              '<a href="%s%s">%s</a>' % ("" if h.startswith("http") else BASE, h, t) for h, t in LINKS) + "</nav>"
+          CSS = (".flinks{display:flex;flex-wrap:wrap;gap:4px 14px;justify-content:center;"
+                 "margin:10px auto 4px;max-width:640px}"
+                 ".flinks a{color:var(--brand,#0b2035);font-weight:700;text-decoration:none;"
+                 "padding:6px 4px;font-size:16px}")
+          BAR = ("#pvbar{position:sticky;top:0;z-index:99999;background:#12232b;color:#f4efe2;"
+                 "font:700 14px/1.6 system-ui,Tahoma,sans-serif;padding:8px 12px;text-align:center;direction:rtl}"
+                 "#pvbar a{color:#e0b552;text-decoration:none;font-weight:800}")
+
+          os.makedirs("footer-preview", exist_ok=True)
+          for slug, path, label in PAGES:
+              s = urllib.request.urlopen(BASE + path).read().decode("utf-8", "replace")
+              s = re.sub(r'(href|src)="/(?!/)', r'\1="' + BASE + '/', s)
+              s = re.sub(r"url\(/(?!/)", "url(" + BASE + "/", s)
+              s = s.replace("</head>", "<style>" + CSS + "</style></head>", 1)
+              if "</footer>" in s:
+                  s = s.replace("</footer>", NAV + "</footer>", 1)
+                  how = "جوه الفوتر الموجود"
+              else:
+                  s = s.replace("</body>", '<footer class="foot">' + NAV + "</footer></body>", 1)
+                  how = "فوتر جديد"
+              s = s.replace("</head>", "<style>" + BAR + "</style></head>", 1)
+              bar = ('<div id="pvbar">معاينة — مش منشور · ' + label +
+                     ' · <a href="./">كل الصفحات</a> · <a href="' + BASE + path + '">الصفحة الحيّة</a></div>')
+              s = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + bar, s, count=1)
+              open("footer-preview/%s.html" % slug, "w", encoding="utf-8").write(s)
+              print(slug, "->", how)
+
+          rows = "".join(
+              '<li><a href="./%s.html">%s</a> — <span dir="ltr">%s</span></li>' % (slug, label, path)
+              for slug, path, label in PAGES)
+          head = """<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>معاينة شبكة روابط الفوتر</title>
+<style>body{font-family:"Cairo",system-ui,Tahoma,sans-serif;background:#0f1b2a;color:#f3efe6;
+padding:28px 18px;line-height:2}a{color:#e0b552}h1{font-size:24px;margin:0 0 8px}
+li{margin:6px 0}code{background:#1b2c3d;padding:2px 6px;border-radius:6px}</style>
+<h1>معاينة: شبكة روابط الفوتر</h1>
+<p>الشبكة هي <code>nav class="flinks"</code> نفسها اللي في <code>/tafsir.html</code> —
+نفس الـ11 لينك ونفس الترتيب. مفيش أي حاجة تانية اتغيرت.</p>
+<ul>"""
+          tail = """</ul>
+<p>الشريط اللي فوق كل صفحة خاص بالمعاينة بس ومش هينزل الموقع.</p></html>"""
+          open("footer-preview/index.html", "w", encoding="utf-8").write(head + rows + tail)
+          print("done")
+          PYEOF
+
+      - name: الكوميت
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A footer-preview
+          if git diff --cached --quiet; then echo "لا تغييرات"; exit 0; fi
+          git commit -m "معاينة: شبكة روابط الفوتر (flinks) على 6 صفحات"
+          git push
